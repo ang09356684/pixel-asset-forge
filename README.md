@@ -20,7 +20,7 @@
 - [看成品、用在自己的遊戲](#看成品用在自己的遊戲)
 - [從一張圖做出新角色](#從一張圖做出新角色)
 - [新增或修改攻擊動畫](#新增或修改攻擊動畫)
-- [資料夾](#資料夾) · [不在 git 裡的東西](#不在-git-裡的東西) · [commit 之前](#commit-之前)
+- [資料夾](#資料夾)
 
 ## 安裝
 
@@ -223,29 +223,6 @@ $PY tools/export.py <角色>
 
 畫新的戰鬥場景：[`04-battle-scene.md`](.claude/skills/pixel-character/references/04-battle-scene.md)。
 
-## 不在 git 裡的東西
-
-這些只在你的電腦上，`.gitignore` 預設全部擋掉：
-
-| 資料夾 | 是什麼 | 要備份嗎 |
-|---|---|---|
-| `art/source/` | 你給的來源圖 | 要 |
-| `art/inbox/`、`clips/` | 從 Flow 下載的原圖和影片 | **要，沒辦法再做一次** |
-| `requests/<角色>.json` | 送出的紀錄和時間 | 做的時候才需要 |
-| `frames/`、`art/pixel/`、`art/master/`、`upload/`、`characters/`、`review/`、`rejected/` | 中間圖、檢查圖、被換掉的舊版 | 不用。做完的角色可以整個刪掉 |
-
-`frames/` 刪掉後跑 `zsh tools/prepare.sh` 就回來。
-
-## commit 之前
-
-`setup.sh` 會讓 git 在每次 commit 前自動跑 `zsh tools/check_private.sh`。它擋下信箱、家目錄路徑、帳號或專案網址、密碼、金鑰、點數紀錄，還有不是 GitHub noreply 的作者信箱。
-
-想再擋自己的名字、公司名，把字寫在 repo 外面的檔案，一行一個：
-
-```bash
-git config forge.privateWords ~/.config/my-private-words.txt
-```
-
-push 之前跑一次 `zsh tools/check_private.sh --history`，看整個歷史。
-
-別人的作品與授權：[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
+- 你的來源圖（`art/source/`）和從 Flow 下載的原圖、影片（`art/inbox/`、`clips/`）不會進 git，請自己備份。
+- commit 前會自動檢查有沒有個人資訊，有就擋下來。說明在 [`tools/check_private.sh`](tools/check_private.sh) 開頭。
+- 別人的作品與授權：[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。

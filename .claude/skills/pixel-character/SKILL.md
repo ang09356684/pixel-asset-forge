@@ -47,5 +47,6 @@ SK=$F/vendor/agent-sprite-forge/skills
 - 設定稿和母圖一定由 Flow 出，本機只做之後的修改。額度被擋就等。
 - 圖片請求一次 1 張，不合格才再送；一個角色大約 8 次。
 - 文件裡的「管理者」是負責驗收的人；一個人做就是自己放大看過、照標準判斷。
-- **帳號、密碼、信箱、姓名、餘額、送出時間不寫進任何會 commit 的檔。** commit 前跑 `zsh tools/check_private.sh`（`setup.sh` 已經設成自動跑）。
+- **帳號、密碼、信箱、姓名、餘額、送出時間不寫進任何會 commit 的檔。** commit 前跑 `zsh tools/check_private.sh`（`setup.sh` 已經設成自動跑），push 前加 `--history`。
+- **不能刪**：`art/source/`、`art/inbox/`、`clips/`，不在 git 裡，也沒辦法再做一次。角色做完後可以刪：`frames/`（`zsh tools/prepare.sh` 會做回來）、`art/pixel/`、`art/master/`、`upload/`、`characters/`、`review/`、`rejected/`。
 - 帳號、權限被擋、要接受條款：停下來告訴使用者。
