@@ -59,7 +59,13 @@ $PY tools/character.py check <新 slug>
 
 ### 2.3 附圖（來源圖站姿）
 
-送設定稿要附來源圖（沒有來源圖：跳過這一小節，看 2.7）。來源圖在 `art/source/`：玩家 `player/<slug>/character/`，敵人 `enemy/<slug>/idle/`。檔名見 `tools/old_art.py` 開頭；放在別處就設 `FORGE_OLD_ART`。玩家寫一份 `requests/<slug>-stage0.json`（抄 `requests/sniper-stage0.json`；露出皮膚要補布料抄 `dancer-stage0.json`；近戰抄 `assassin-stage0.json`）：
+送設定稿要附來源圖（沒有來源圖：跳過這一小節，看 2.7）。來源圖在 `art/source/`：玩家 `player/<slug>/character/`，敵人 `enemy/<slug>/idle/`。檔名見 `tools/old_art.py` 開頭；放在別處就設 `FORGE_OLD_ART`。
+
+```bash
+$PY -I tools/source_ref.py <slug>          # 玩家、敵人都可以；或在後面直接寫圖檔。→ art/refs/<slug>-rest-ref.png
+```
+
+原圖是小張的遊戲像素圖、有白邊、或要補布料時（只有玩家），改用下面這支，它還能量底色和站位。先寫一份 `requests/<slug>-stage0.json`（抄 `requests/sniper-stage0.json`；露出皮膚要補布料抄 `dancer-stage0.json`；近戰抄 `assassin-stage0.json`）：
 
 ```bash
 cd $F
@@ -70,17 +76,6 @@ $PY -I tools/old_player.py stage <slug>    # 來源圖放進舞台，印出離�
 
 - `key`：選 `nearest` 最大的那個底色，低於 70 不能用。設定檔的 `key` 和 `art/specs/<slug>.json` 的 `key` 要同一色，不同會報錯。身上有紫、粉紅就不用洋紅；有綠就不用綠。
 - `stage`：最後一欄（超出舞台）要全是 0；發射點那欄是負的，代表手或槍口伸進敵人身體，先改短再寫提示詞。
-
-敵人沒有這支工具，用這段（`requests/level2-standin.py` 的 `old`，只適合站姿在 `idle/frame_01.png` 的）：
-
-```bash
-cd $F
-$PY -c "
-import sys; sys.dont_write_bytecode=True; sys.path.insert(0,'requests'); from importlib import import_module; from PIL import Image
-i=import_module('level2-standin').old(sys.argv[1],'idle/frame_01.png'); i=i.crop(i.getbbox()); i=i.resize((i.width*5,i.height*5),0)
-o=Image.new('RGBA',(i.width+80,i.height+80),(255,255,255,255)); o.alpha_composite(i,(40,40)); o.convert('RGB').save(sys.argv[2]); print(sys.argv[2],o.size)
-" <slug> art/refs/<slug>-rest-ref.png
-```
 
 看附圖：沒有特效、沒有白邊、姿勢就是想要的站姿。**要改道具、寬度、露膚，先改附圖再送，比在提示詞寫句子有效**：出圖的寬度幾乎等於附圖，寫「衣襬不要張開」沒有用。遠程和長武器的玩家，身後要收到約 26 格（太寬人物會往右站，離敵人變近），設定稿出來後照 3.1 收；近戰和短武器不用收。
 

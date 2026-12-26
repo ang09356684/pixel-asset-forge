@@ -487,7 +487,7 @@ npx vitest run src/pixel/defeat.test.ts
 
 | # | 指令 | 時間 | 怎麼讀 |
 |---|---|---|---|
-| 1 | `npm test` | 15 秒 | 合約測試，連暫時的特效表一起測。要全過。例外見下方。加 `STANDIN=` 時也跑 `strike.test.ts`（打中的畫面和扣血同一格） |
+| 1 | `npm test` | 約 1 分鐘；邊改邊測只跑 `npx vitest run src/pixel/playerAttackFx.test.ts`（敵人是 `enemyAttackFx`），3 秒 | 合約測試，連暫時的特效表一起測。要全過。例外見下方。加 `STANDIN=` 時也跑 `strike.test.ts`（打中的畫面和扣血同一格） |
 | 2 | `npm run check` | 10 秒 | 沒有輸出 |
 | 3 | `npx vite-node preview/preview_player.ts -- face <out> player=<slug>` | 1 秒 | 自己的臉被蓋住多少，分兩欄：`effect` 是自己的特效，一直量到畫完；`enemy's body` 是敵人的身體，只有近戰有，列上寫了 `inFront` 就是 0，後面括號是沒寫會變多少。任一欄 25 % 起報錯，會寫是哪隻敵人；實際要接近 0。打開圖看框有沒有框對臉 |
 | 4 | `npx vite-node preview/clearance.ts -- <slug>` | 2 秒 | 施法、射擊離每隻敵人幾 px，由近到遠；最後一行是最高點和自己的臉 |

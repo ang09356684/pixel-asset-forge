@@ -2198,7 +2198,7 @@ def requests(spec: Spec, root: Path, names: list[str], dry: bool) -> None:
     if not made:
         print("nothing new to prepare (every request of the spec exists already; a retake needs a higher `round`)")
         return
-    print(f"\n{len(made)} request(s) prepared at {stamp}. Send them in Flow in this order (plan section 5), all before downloading:")
+    print(f"\n{len(made)} request(s) prepared at {stamp}. Send them in Flow in this order (references/02-flow-images.md, 4), all before downloading:")
     for i, m in enumerate(made, 1):
         print(f" {i}. {m['id']}\n      設定：{m['flow']}\n      附圖（在 Flow 用檔名搜尋）：{', '.join(Path(u).name for u in m['upload']) or '無'}"
               f"\n      提示詞（單行，整段貼上）：{m['flat']}")

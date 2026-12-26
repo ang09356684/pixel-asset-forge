@@ -61,11 +61,17 @@ npm run view        # 開瀏覽器：選玩家、敵人、背景、速度，看�
 站姿的圖放在 `art/source/player/ranger/character/frame_01.png`（敵人是 `art/source/enemy/<名字>/idle/frame_01.png`）。然後抄一個最像的角色：
 
 ```bash
-$PY -I tools/new_spec.py huntress ranger      # 沒有圖、只有想法：後面加 --no-picture --key green
-$PY tools/character.py check ranger           # 隨時可以跑：還缺什麼
+$PY -I tools/source_ref.py ranger                  # 附給 Flow 的圖：去掉透明邊、放大。圖上不要有特效和文字
+$PY -I tools/new_spec.py huntress ranger           # 做法的設定檔 specs/ranger.json
+cp art/specs/huntress.json art/specs/ranger.json   # 長相的描述，設定稿照這份畫
+$PY tools/character.py check ranger                # 隨時可以跑：還缺什麼
 ```
 
-打開 `specs/ranger.json`，把 `TO BE WRITTEN` 的地方寫完（長相、每個姿勢在做什麼）。欄位說明在 [`specs/README.md`](specs/README.md)。
+- `art/specs/ranger.json`：改成這個角色的長相（英文），`identity_ref.path` 改成 `../refs/ranger-rest-ref.png`。
+- `specs/ranger.json`：把 `TO BE WRITTEN` 的地方寫完（武器、每個姿勢在做什麼）。欄位說明在 [`specs/README.md`](specs/README.md)。
+- 兩份的 `key`（去背用的底色）要同一色，選身上沒有的：洋紅、綠或藍。
+
+沒有圖、只有想法：不用跑第一行，`new_spec.py` 後面加 `--no-picture --key green`，照 [`02b-no-old-picture.md`](.claude/skills/pixel-character/references/02b-no-old-picture.md) 寫描述。
 
 抄哪一個：空手或丟東西 `ninja`、長杖 `summoner`、弓 `huntress`、槍 `sniper`、近戰 `assassin`；敵人近戰 `goblin_2`、施法 `fire_mage`、四隻腳 `chimera`。
 
@@ -153,9 +159,9 @@ $PY tools/gallery.py                # 總覽
 
    顏色只能從 `src/pixel/fx/color.ts` 的 `RAMPS` 拿，要新的就在那裡加一組。
 3. 開著 `npm run view` 邊改邊看，存檔就更新。
-4. `npm run check`，再 `$PY tools/film.py <角色>` 重錄動圖。
+4. `npm run check`（約一分鐘；只測特效：`npx vitest run src/pixel/playerAttackFx.test.ts`），再 `$PY tools/film.py <角色>` 重錄動圖。
 
-測試會擋：碰到打中才該有的白光太早出現、和別人太像、蓋住臉、超出舞台。怎麼設計、每個數字的理由：[`05-attack-effects.md`](.claude/skills/pixel-character/references/05-attack-effects.md)。
+測試會擋：還沒打中就閃白光、和別人太像、蓋住臉、超出舞台。怎麼設計、每個數字的理由：[`05-attack-effects.md`](.claude/skills/pixel-character/references/05-attack-effects.md)。
 
 敵人的擊倒特效在 `src/pixel/defeat.ts`，現成 10 種，選一種加一組顏色就好。
 
