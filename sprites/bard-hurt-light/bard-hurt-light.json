@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/bard-hurt_from_master.py",
+ "kind": "pose",
+ "name": "bard-hurt-light",
+ "masterAt": [
+  1,
+  0
+ ],
+ "anchor": [
+  25.0,
+  82
+ ],
+ "size": [
+  56,
+  83
+ ],
+ "cells": 2237,
+ "madeFrom": "the master: head 3, shoulders 2, lute, hands and belt 1 to the left; eyes shut"
+}

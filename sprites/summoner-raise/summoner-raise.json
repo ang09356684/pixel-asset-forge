@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/summoner-fix_attack.py",
+ "kind": "pose",
+ "name": "summoner-raise",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  32.0,
+  85
+ ],
+ "size": [
+  62,
+  86
+ ],
+ "cells": 3377,
+ "madeFrom": "read picture, staff 9 and hand 4 cells down"
+}

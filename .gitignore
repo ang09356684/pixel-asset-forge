@@ -1,0 +1,45 @@
+# Everything is left out unless it is named here. Raw pictures, videos, in-between frames and check pictures stay on your computer:
+# README, "What is not in git".
+/*
+!/.gitignore
+!/.claude/
+!/README.md
+!/THIRD_PARTY_NOTICES.md
+!/requirements.txt
+!/setup.sh
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/index.html
+!/src/
+!/preview/
+/preview/zz_*
+!/tools/
+!/specs/
+!/requests/
+# what was sent to Flow, when and how often: only on your computer
+/requests/*.json
+!/requests/*-stage0.json
+!/requests/*-lean.json
+!/requests/*-design.json
+!/requests/*-candidates.json
+!/requests/*-walk_*.json
+!/requests/scene-*.json
+!/sprites/
+/sprites/*/*-review.png
+!/sets/
+/sets/*/*/package/
+/sets/*/*/review.png
+/sets/*/*/strip.png
+/sets/*/*/selection.json
+!/game-ready/
+!/effects/
+!/art/
+/art/*
+!/art/specs/
+!/art/refs/
+!/art/parts/
+__pycache__/
+.DS_Store
+.claude/settings.local.json

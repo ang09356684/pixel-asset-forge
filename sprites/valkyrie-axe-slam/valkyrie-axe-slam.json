@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/valkyrie-fix_attack.py",
+ "kind": "pose",
+ "name": "valkyrie-axe-slam",
+ "masterAt": [
+  -3,
+  -14
+ ],
+ "anchor": [
+  25.5,
+  68
+ ],
+ "size": [
+  103,
+  70
+ ],
+ "cells": 3449,
+ "madeFrom": "slam, take 1, holes closed, the master's colours; 31 columns forward, 0 rows off the ground"
+}

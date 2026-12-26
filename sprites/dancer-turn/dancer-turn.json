@@ -1,0 +1,177 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dancer-turn",
+ "size": [
+  67,
+  85
+ ],
+ "cells": 2945,
+ "colours": 53,
+ "palette": [
+  "#1c110c",
+  "#1e130f",
+  "#35191a",
+  "#422020",
+  "#482040",
+  "#4e234a",
+  "#4f2a23",
+  "#593342",
+  "#613429",
+  "#622d63",
+  "#702948",
+  "#72396f",
+  "#764132",
+  "#783e76",
+  "#7a2e50",
+  "#854a82",
+  "#884b38",
+  "#965d90",
+  "#9747a2",
+  "#9d4170",
+  "#9e5b3c",
+  "#a06ea5",
+  "#a374a7",
+  "#a44576",
+  "#a54b4e",
+  "#ac663f",
+  "#b283b5",
+  "#b56e43",
+  "#ba6480",
+  "#bc5481",
+  "#bc784a",
+  "#bd60b2",
+  "#c8834a",
+  "#cba0d0",
+  "#ce5888",
+  "#d36dba",
+  "#d3924e",
+  "#d6d2d7",
+  "#db77c3",
+  "#dc7cc4",
+  "#dc80c4",
+  "#e09e82",
+  "#e16793",
+  "#e3a858",
+  "#e3c0ee",
+  "#eeb28b",
+  "#efc36b",
+  "#f5779b",
+  "#fdcc9f",
+  "#fefefe",
+  "#ff90b6",
+  "#ffd59c",
+  "#ffe2b7"
+ ],
+ "feet": {
+  "middle": 36.0,
+  "row": 83
+ },
+ "anchor": [
+  35.0,
+  84
+ ],
+ "change": "She is in the middle of a fast turn on one foot, and her body is seen from the front as on the first figure. Squares are counted from her middle, the vertical line through the middle of her belt. She stands on the toes of ONE foot, straight under her middle: the heel is raised, only the front of that shoe touches the ground line, and the knee of that leg is softly bent under the skirt, so that her belt and the top of her head are exactly as high above the ground line as on the first figure, NOT higher. The other leg is bent and its foot rests against the side of the standing knee. The turn has thrown the long skirt open into a wide, even bell all round her: from the belt it slants out to both sides, its golden hem is a flat waving oval that reaches about 23 squares to the left and about 23 squares to the right of her middle, about 20 squares above the ground line, and below the hem only the two lilac trouser legs, gathered at the ankles, and the shoes are seen. The lighter front panel of the skirt is seen a little to the right of her middle. Her trunk is upright. The arm on the viewer's left is raised in a round arch: its elbow is out to the side at the height of her eyes, and its open bare hand is a little to the left of the gold comb, at the height of the comb and NOT higher than the highest point of the first figure. The arm on the viewer's right is opened to the right at the height of her chest, softly bent, and its wrist with the pink bow is about 21 squares to the right of her middle",
+ "masterAt": [
+  10,
+  2
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2523,
+  "cells": 2523,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 17024,
+  "flatUnshifted": 17024,
+  "cells": 17024
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 84
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 86.0
+  },
+  "x": 0.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 25.5,
+   "pose": 35.5
+  },
+  "front": 31.5,
+  "back": 35.5,
+  "topCell": 85,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "15,0,35,25",
+  "without": [
+   "15,0,20,3"
+  ],
+  "likeness": 0.749,
+  "turnForward": 0.0,
+  "at": [
+   10,
+   -1
+  ],
+  "byHand": false,
+  "clearedAround": 22
+ },
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 11,
+  "bareCells": 18,
+  "lineCellsAdded": 20,
+  "closed": true,
+  "offset": [
+   0,
+   -1
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dancer-turn-take1-onkey.png",
+  "sha256": "44af0ba946406479765e9d91c8c43d224bff402e6af5fa3c6e9e25612c3e3104"
+ },
+ "files": {
+  "sprite": "dancer-turn.png",
+  "review": "dancer-turn-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "spellblade_attack",
+ "frames": {
+  "path": "frames/spellblade-attack-final",
+  "sha256": "0998f7a6bd4e45055339ad9861ea63a502fbcc4ad2cd2e79ec6d93a26db6bf7a"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  63,
+  26,
+  175,
+  132
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#121015",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0012,
+  0.423,
+  0.7282,
+  0.7514,
+  0.3382,
+  0.4857,
+  0.3378,
+  0.2885,
+  0.3227,
+  0.2726,
+  0.1333,
+  0.0012
+ ],
+ "clipDrift": [
+  0.0,
+  0.4307,
+  0.7302,
+  0.7531,
+  0.3382,
+  0.4825,
+  0.3378,
+  0.2885,
+  0.3244,
+  0.2751,
+  0.1394,
+  0.0
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2457,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 188,
+   "cells": 2480,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 171,
+   "cells": 2471,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 180,
+   "cells": 2445,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 17,
+   "cells": 2467,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 160,
+   "cells": 2456,
+   "videoFrame": 5
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 10,
+   "cells": 2429,
+   "videoFrame": 6
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 3,
+   "cells": 2361,
+   "videoFrame": 7
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 57,
+   "cells": 2310,
+   "videoFrame": 8
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 80,
+   "cells": 2395,
+   "videoFrame": 9
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 93,
+   "cells": 2431,
+   "videoFrame": 10
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2457,
+   "videoFrame": 11
+  }
+ ],
+ "durationsMs": [
+  40,
+  50,
+  50,
+  50,
+  130,
+  40,
+  40,
+  120,
+  60,
+  50,
+  50,
+  60
+ ],
+ "totalMs": 740,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "hit",
+   "atMs": 360
+  }
+ ],
+ "frameSize": [
+  112,
+  106
+ ],
+ "anchor": [
+  61.5,
+  104.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1679,
+  1603,
+  1143,
+  2332,
+  1962,
+  1868,
+  793,
+  1571,
+  967,
+  934,
+  936,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

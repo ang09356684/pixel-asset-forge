@@ -1,0 +1,134 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "sorceress-cast",
+ "size": [
+  74,
+  86
+ ],
+ "cells": 3214,
+ "colours": 47,
+ "palette": [
+  "#0e0807",
+  "#1c1417",
+  "#241a1d",
+  "#302024",
+  "#382b39",
+  "#432c4f",
+  "#452e2a",
+  "#4d3a4a",
+  "#57342e",
+  "#5a3386",
+  "#5a4659",
+  "#6236a2",
+  "#654276",
+  "#684137",
+  "#6e41bd",
+  "#6f4b7b",
+  "#744d43",
+  "#805b4e",
+  "#845493",
+  "#936c9a",
+  "#94552e",
+  "#a3879a",
+  "#a4745e",
+  "#a83252",
+  "#a9527c",
+  "#b17037",
+  "#b7886e",
+  "#b94846",
+  "#bd54d6",
+  "#c1a4ae",
+  "#c66296",
+  "#c6967f",
+  "#cb8e49",
+  "#d678e3",
+  "#df667e",
+  "#dfb499",
+  "#e0a554",
+  "#e4d5d2",
+  "#e697db",
+  "#e8c2a4",
+  "#ef92a2",
+  "#f1c364",
+  "#f8b6bd",
+  "#fddc84",
+  "#fee6fe",
+  "#fee8ce",
+  "#fefdfb"
+ ],
+ "feet": {
+  "middle": 34.5,
+  "row": 84
+ },
+ "anchor": [
+  35.0,
+  85
+ ],
+ "change": "she casts a spell toward the right: her forward arm (the arm on the viewer's right, the one that holds the golden staff) is raised and stretched out toward the upper right, the hand at the height of her chin well in front of her body, holding the staff tilted forward so that its gold head with the violet crystal points up and forward toward the upper right, ahead of and a little above her hat brim; her rear arm (on the viewer's left) is raised a little in front of her chest with the palm open; her chest and face still turn toward the right; the staff keeps exactly its length and design; her feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 2681,
+  "cells": 3132,
+  "share": 0.856
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 2687,
+  "cellsTaken": 491,
+  "newCells": 221,
+  "cellsEmptied": 139
+ },
+ "masterCellsKept": 2862,
+ "masterCells": 3132,
+ "masterKeptShare": 0.9138,
+ "newColours": 1,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   14,
+   8,
+   7
+  ],
+  "specks": 4,
+  "bareCells": 4,
+  "lineCellsAdded": 4,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/sorceress-cast-take2.jpg",
+  "sha256": "0162523992a265d201c034ab4446da84701e487c361d16e3aeabcd345d111193"
+ },
+ "files": {
+  "sprite": "sorceress-cast.png",
+  "review": "sorceress-cast-review.png"
+ }
+}

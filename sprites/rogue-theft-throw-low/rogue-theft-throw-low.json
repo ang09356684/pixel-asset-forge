@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/rogue-fix_steal.py",
+ "kind": "pose",
+ "name": "rogue-theft-throw-low",
+ "masterAt": [
+  -1,
+  -14
+ ],
+ "anchor": [
+  26.0,
+  72
+ ],
+ "size": [
+  83,
+  72
+ ],
+ "cells": 2235,
+ "madeFrom": "the same, the body one row lower"
+}

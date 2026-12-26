@@ -1,0 +1,169 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "undead_knight-follow",
+ "size": [
+  79,
+  82
+ ],
+ "cells": 3010,
+ "colours": 47,
+ "palette": [
+  "#000000",
+  "#000209",
+  "#0e0e0f",
+  "#121213",
+  "#1b1a1e",
+  "#231922",
+  "#231f24",
+  "#282328",
+  "#2b292c",
+  "#2c1d28",
+  "#312d30",
+  "#382433",
+  "#383236",
+  "#3f393a",
+  "#423431",
+  "#433948",
+  "#452e50",
+  "#473e3d",
+  "#492d42",
+  "#4e3931",
+  "#4f3146",
+  "#4f4440",
+  "#514a48",
+  "#563a64",
+  "#56504d",
+  "#5e3e6c",
+  "#5e5a5a",
+  "#605653",
+  "#665d58",
+  "#6a467a",
+  "#6c635e",
+  "#76685e",
+  "#786e68",
+  "#81776e",
+  "#8626b8",
+  "#8a8c8c",
+  "#8b8279",
+  "#929191",
+  "#94877a",
+  "#9e9184",
+  "#aa9c8e",
+  "#b5a997",
+  "#c1b49c",
+  "#d4caac",
+  "#dcdddb",
+  "#ded4b4",
+  "#f8f0d8"
+ ],
+ "feet": {
+  "middle": 53.0,
+  "row": 80
+ },
+ "anchor": [
+  53.5,
+  81
+ ],
+ "change": "he has just finished a fast downward slash toward the left: his upper body leans forward toward the left over the horse's mane, his sword arm (the arm on the viewer's left) is stretched forward over the horse's head, so that his fist is just in front of the horse's forehead, and the sword points steeply DOWN toward the lower left in the empty space in front of the horse's nose, not covering the horse's face, its tip at the height of the horse's nose or a little lower; the place beside the horse's ears where the sword stood before is now empty background; the sword keeps exactly its size, curve and design: one straight double-edged sword with a plain dark steel blade with pale edges and a short spiked dark-iron crossguard, exactly as long as it is now (about twenty-one pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the sword was held before; the horse does not move at all: its head, ears, neck, mane, body, all four legs, tail, bridle, chest strap and saddle cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, head and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps facing left with the same bare skull face under the same spiked crown; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  18,
+  -2
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.0,
+   0.3
+  ],
+  "equal": 2303,
+  "cells": 2854,
+  "share": 0.8069
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2312,
+  "cellsTaken": 888,
+  "newCells": 372,
+  "cellsEmptied": 220,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2340,
+ "masterCells": 2854,
+ "masterKeptShare": 0.8199,
+ "newColours": 7,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 21,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 2,
+  "bareCells": 5,
+  "lineCellsAdded": 6,
+  "closed": true,
+  "offset": [
+   0,
+   -1
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/undead_knight-follow-take1-onkey.png",
+  "sha256": "f476babe407e30d67e76d88b4c4670d6eb0c657642c6574bd4ca3c9278eb0b5a"
+ },
+ "files": {
+  "sprite": "undead_knight-follow.png",
+  "review": "undead_knight-follow-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  20,
+  -2
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/undead_knight-follow-g1/undead_knight-follow.png",
+  "guard": [
+   16,
+   22
+  ],
+  "tip": [
+   1,
+   40
+  ],
+  "shift": [
+   2,
+   -2
+  ],
+  "keepTip": 9.0,
+  "width": 5.0,
+  "lengthBefore": 23.4,
+  "lengthAfter": 20.6,
+  "cellsCleared": 48,
+  "cellsMoved": 36,
+  "cropMoved": [
+   2,
+   0
+  ]
+ }
+}

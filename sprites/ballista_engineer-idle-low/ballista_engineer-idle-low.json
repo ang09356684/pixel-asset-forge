@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "ballista_engineer-idle-low",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "anchor": [
+  22.0,
+  81
+ ],
+ "size": [
+  60,
+  82
+ ],
+ "cells": 2498,
+ "madeFrom": "sprites/ballista_engineer/ballista_engineer.png by requests/ballista_engineer-lean.json"
+}

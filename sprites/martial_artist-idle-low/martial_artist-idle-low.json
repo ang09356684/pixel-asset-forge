@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "martial_artist-idle-low",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "anchor": [
+  24.5,
+  82
+ ],
+ "size": [
+  51,
+  82
+ ],
+ "cells": 2308,
+ "madeFrom": "sprites/martial_artist/martial_artist.png by requests/martial_artist-lean.json"
+}

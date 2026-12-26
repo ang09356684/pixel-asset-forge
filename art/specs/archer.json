@@ -1,0 +1,24 @@
+{
+  "name": "archer",
+  "subject": "a young elf archer woman, full body",
+  "identity": "long ash-blond hair tied in a high ponytail that falls down her back, loose bangs, a small dark feather ornament on top of her head, pointed elf ears, calm focused face with brown eyes; a forest-green hooded cloak with a tattered leaf-like hem and gold embroidered trim over a layered green and olive tunic; brown leather shoulder guard, bracers and gloves with gold fittings; a brown leather belt with pouches and a round gold buckle; dark green trousers; brown leather boots with gold toe caps and cuffs; a brown leather quiver of arrows on her back; she holds an ornate recurve longbow of dark wood with gold filigree in her forward hand",
+  "pose": "relaxed ready stance: standing upright, feet shoulder-width apart and flat on the ground, the bow held upright and lowered at her side in the forward hand, the rear arm relaxed and slightly bent, no arrow in her hands",
+  "recap": "young elf archer woman with a long ash-blond high ponytail, a forest-green hooded cloak with gold trim, brown leather gear and an ornate dark-wood and gold recurve longbow",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "identity_ref": {
+    "path": "../refs/archer-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky)",
+    "copy": "face, hairstyle, body proportions, costume, colours, equipment and the bow design"
+  },
+  "opaque_parts": "hair, cloak, bow and bowstring",
+  "extra_bans": [
+    "no arrow nocked on the bow",
+    "no magic glow, sparkles or particles",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

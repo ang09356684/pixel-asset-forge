@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "hacker-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  26.0,
+  86
+ ],
+ "size": [
+  69,
+  86
+ ],
+ "cells": 2906,
+ "madeFrom": "sprites/hacker/hacker.png by requests/hacker-lean.json"
+}

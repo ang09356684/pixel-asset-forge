@@ -1,0 +1,181 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "steamwright",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 85,
+ "master": {
+  "path": "sprites/steamwright/steamwright.png",
+  "size": [
+   54,
+   85
+  ],
+  "anchor": [
+   24.0,
+   85.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    58,
+    85
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    240,
+    100,
+    60
+   ],
+   "anchor": [
+    24.0,
+    85.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/steamwright-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    55,
+    85
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    25.0,
+    85.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/steamwright-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    54,
+    85
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    24.0,
+    85.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/steamwright-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    52,
+    44
+   ],
+   [
+    52,
+    44
+   ],
+   [
+    54,
+    39
+   ],
+   [
+    52,
+    38
+   ],
+   [
+    52,
+    44
+   ],
+   [
+    52,
+    44
+   ]
+  ],
+  "emittersGiven": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "ramp": "steel",
+  "offsetsFromAnchor": [
+   [
+    28.5,
+    -40.5
+   ],
+   [
+    28.5,
+    -40.5
+   ],
+   [
+    30.5,
+    -45.5
+   ],
+   [
+    28.5,
+    -46.5
+   ],
+   [
+    28.5,
+    -40.5
+   ],
+   [
+    28.5,
+    -40.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/steamwright-px"
+}

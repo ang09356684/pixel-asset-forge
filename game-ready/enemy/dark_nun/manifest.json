@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "dark_nun",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 76,
+ "master": {
+  "path": "sprites/dark_nun/dark_nun.png",
+  "size": [
+   54,
+   76
+  ],
+  "anchor": [
+   28.5,
+   76.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    73,
+    77
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    160,
+    100,
+    90
+   ],
+   "anchor": [
+    47.5,
+    77.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/dark_nun-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    54,
+    76
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    28.5,
+    76.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/dark_nun-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    54,
+    76
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "anchor": [
+    28.5,
+    76.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/dark_nun-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    15,
+    18
+   ],
+   [
+    15,
+    18
+   ],
+   [
+    15,
+    18
+   ],
+   [
+    8,
+    23
+   ],
+   [
+    8,
+    23
+   ],
+   [
+    8,
+    23
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "arcane",
+  "offsetsFromAnchor": [
+   [
+    -32.0,
+    -58.5
+   ],
+   [
+    -32.0,
+    -58.5
+   ],
+   [
+    -32.0,
+    -58.5
+   ],
+   [
+    -39.0,
+    -53.5
+   ],
+   [
+    -39.0,
+    -53.5
+   ],
+   [
+    -39.0,
+    -53.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/dark_nun-px"
+}

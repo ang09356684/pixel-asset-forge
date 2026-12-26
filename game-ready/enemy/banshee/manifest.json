@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "banshee",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 69,
+ "master": {
+  "path": "sprites/banshee/banshee.png",
+  "size": [
+   40,
+   69
+  ],
+  "anchor": [
+   30.5,
+   69.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    56,
+    69
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    100,
+    380,
+    160,
+    90,
+    90
+   ],
+   "anchor": [
+    46.5,
+    69.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 160,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 540,
+     "frame": 3
+    }
+   ],
+   "source": "sets/banshee-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    46,
+    69
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    36.5,
+    69.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/banshee-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    40,
+    71
+   ],
+   "columns": 4,
+   "frames": 4,
+   "durationsMs": [
+    400,
+    260,
+    400,
+    260
+   ],
+   "anchor": [
+    30.5,
+    71.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/banshee-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    12,
+    19
+   ],
+   [
+    12,
+    19
+   ],
+   [
+    3,
+    14
+   ],
+   [
+    4,
+    13
+   ],
+   [
+    12,
+    19
+   ],
+   [
+    12,
+    19
+   ]
+  ],
+  "emittersGiven": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "ramp": "frost",
+  "offsetsFromAnchor": [
+   [
+    -34.0,
+    -49.5
+   ],
+   [
+    -34.0,
+    -49.5
+   ],
+   [
+    -43.0,
+    -54.5
+   ],
+   [
+    -42.0,
+    -55.5
+   ],
+   [
+    -34.0,
+    -49.5
+   ],
+   [
+    -34.0,
+    -49.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/banshee-px"
+}

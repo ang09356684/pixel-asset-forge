@@ -1,0 +1,245 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "zombie",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "blue",
+ "promptLog": "requests/zombie-index-pending.json",
+ "subject": "thin hunched undead man with a very big bald forehead, long stringy dark grey hair at the back of the head, small orange-red eyes in black sockets, a wide open mouth, pale grey-olive skin with visible ribs, long bony arms, a rope belt and a ragged grey-brown kilt, with two empty hands",
+ "design": {
+  "spec": "requests/zombie-design.json",
+  "ref": "requests/zombie-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 72,
+  "beside": "sprites/banshee/banshee.png",
+  "rulerColors": 32,
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same bald forehead, the same long stringy dark grey hair, the same orange-red eyes in black sockets and the same open mouth with crooked teeth",
+  "weapon": null,
+  "unarmed": "殭屍空手，用兩隻手往前抓；污漬由遊戲用程式畫",
+  "keep": [
+   "both hands stay empty, with four long separate fingers and a thumb on each",
+   "the rope belt, the ragged kilt, both legs and both bare feet stay exactly as they are now, in exactly the same place",
+   "the head keeps exactly its size and its hair does not stream out"
+  ],
+  "noAdded": "no weapon, no knife, no third arm, no extra hand, no cloth and no chain is added anywhere",
+  "noEffects": "there is no trail, no smear, no slime, no blood splash, no dust, no glow and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：伸手",
+   "room": "15,6,6,3",
+   "tip": [
+    1,
+    24
+   ],
+   "motion": "he notices someone in front of him and gropes for them with ONE hand: his forward arm (the arm on the viewer's left) is RAISED in front of him with the elbow bent, the elbow in front of his chest below his chin and the forearm pointing up and forward to the left, so that the open hand is in the empty space to the left of his nose, at the height of his nose and his mouth, no higher than his eyes; there is an empty gap between the hand and his face, as wide as his hand; the wrist is bent and the long fingers hang forward, spread apart with empty gaps between them; the arms do not grow: the forward arm (on the viewer's left) is, from the shoulder to the fingertips, only a little longer than his head is high from the chin to the top of the bald head; his other arm (on the viewer's right) with its hand stays exactly where it is now; his head, his body, his hips and both legs do not move; the place in front of his front knee where the forward hand was before is now empty",
+   "take": 1
+  },
+  "windup": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：蓄力",
+   "room": "9,6,9,3",
+   "tip": [
+    1,
+    32
+   ],
+   "motion": "he pulls BOTH hands back to his chest to seize someone in front of him: his upper body and his head lean BACK toward the right together, only about a quarter as far as his open mouth is wide, while his hips, both legs and both feet stay where they are; both elbows are bent and pulled back beside his ribs, both forearms are LEVEL in front of his chest and his belly and point to the left; both open hands are in front of his chest, BELOW his chin and ABOVE his rope belt, one a little above the other, the upper one straight below the tip of his nose; the fingers of both hands are spread wide apart like hooks with empty gaps between them and point to the left, and no fingertip is farther to the left than his front foot; no hand and no arm covers his face or his mouth; the mouth is open even wider; nothing reaches farther to the right than his elbow does now; the arms do not grow: the forward arm (on the viewer's left) is, from the shoulder to the fingertips, only a little longer than his head is high from the chin to the top of the bald head; the place in front of his front knee and the place in front of his rear thigh where the hands were before are now empty",
+   "take": 1
+  },
+  "strike": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "room": "28,6,6,3",
+   "tip": [
+    1,
+    25
+   ],
+   "motion": "he lunges and SEIZES someone who stands in front of him at the left with BOTH hands at once: his upper body and his head lean FORWARD toward the left together, only about half as far as his open mouth is wide, while his hips, both legs and both feet stay where they are; BOTH arms are stretched out toward the left side by side, LEVEL, just below his chin, at the height of his collar bones and his upper ribs, the elbows almost straight; the arms do not grow: the forward arm (on the viewer's left) is, from the shoulder to the fingertips, only a little longer than his head is high from the chin to the top of the bald head; the hand of the forward arm is the part of the picture that is farthest to the LEFT: it is in the empty space to the left of his chin, and its wrist is as far to the left of the tip of his nose as his face is wide from the nose to the ear; the other arm (on the viewer's right) passes in front of his chest, a little LOWER than the forward arm, and its wrist is straight below the tip of his nose, so that its hand is clearly behind the forward hand and does not cover it; both hands are wide OPEN with the palms turned to the person he seizes: four long fingers and a thumb on each hand, spread wide apart with empty gaps between them, only their tips bent like hooks; no hand and no arm covers his face or his open mouth, and no hand is higher than his chin; the mouth is wide open; the place in front of his front knee and the place in front of his rear thigh where the hands were before are now empty",
+   "take": 1
+  },
+  "follow": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：往下拖",
+   "room": "21,6,6,3",
+   "tip": [
+    1,
+    40
+   ],
+   "motion": "he has seized someone in front of him with both hands and drags them DOWN: his upper body and his head lean FORWARD toward the left together, only about half as far as his open mouth is wide, while his hips, both legs and both feet stay where they are; BOTH arms are stretched forward and DOWN toward the lower left, side by side, the elbows almost straight; the hand of the forward arm (on the viewer's left) is the part of the picture that is farthest to the LEFT: it is in the empty space in front of his front knee, clearly farther to the left than the toes of his front foot, at the height of his rope belt and the upper half of his kilt; the hand of the other arm (on the viewer's right) is a little LOWER and farther back, above the toes of his front foot, and does not cover the forward hand; both hands are half closed with bent fingers that can still be told apart, no hand is lower than his front knee; the arms do not grow: the forward arm (on the viewer's left) is, from the shoulder to the fingertips, only a little longer than his head is high from the chin to the top of the bald head; no hand and no arm covers his face; the mouth is half open with the teeth showing; the place in front of his rear thigh where the other hand was before is now empty",
+   "take": 1
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/zombie-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": false,
+   "points": 10,
+   "request": {
+    "extra": "He walks in place toward the LEFT with a slow, stiff, dragging shuffle of very SHORT steps at an even pace: when a foot is set down in front, its heel lands right beside the toes of the other foot, so that there is no gap between the two feet and they are clearly closer together than in the first frame; the feet are never as far apart as in the first frame while he walks. He keeps exactly the same three-quarter view facing left as in the first frame for the whole clip and never turns toward the camera or away. His two thin bare legs step in turn: the front leg and the back leg swing forward and back one after the other, both at the same slow pace, the feet are lifted only a very little and one foot is always flat on the ground line; the rear foot never kicks up behind him. Both legs and both feet keep exactly the pale grey-olive skin colours of the first frame for the whole clip: the leg that passes behind the other one stays just as light as in the first frame and never turns darker, brown or black. He does not run and does not lean farther forward than in the first frame. Both long arms hang as in the first frame and swing only a little: the forward hand (on the viewer's left) never reaches farther forward than in the first frame, and the other elbow never goes farther back than in the first frame; both hands stay empty with long separate fingers. The big head nods a very little with every step, the mouth stays wide open; the stringy hair hangs down behind his neck and does not stream out; the ragged kilt sways a little and never blows back. No dust, no slime, no stones, no shadow, no ground line and no effects appear."
+   }
+  },
+  "walk-body": {
+   "file": "clips/zombie-walk-t01-veo31lite.mp4",
+   "job": "jobs/zombie-px-walk",
+   "frames": "frames/zombie-walk-legs"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    820,
+    760,
+    520,
+    150,
+    150,
+    760
+   ],
+   "eyes": "13,10:14,10:13,11:14,11:8,11:9,11",
+   "lid": "#5f5640"
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk-body",
+   "loop": "cycle",
+   "pick": [
+    40,
+    42,
+    45,
+    47,
+    49,
+    67,
+    70,
+    73,
+    76,
+    79
+   ],
+   "ms": [
+    106,
+    165,
+    106,
+    106,
+    117,
+    120,
+    117,
+    113,
+    113,
+    137
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,24,12,4"
+   },
+   "jumpOk": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 130
+    },
+    {
+     "pose": "windup",
+     "ms": 270
+    },
+    {
+     "pose": "strike",
+     "ms": 100,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 190
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,24,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--near",
+   "8",
+   "--walk-stride",
+   "35"
+  ]
+ }
+}

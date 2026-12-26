@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/valkyrie-fix_attack.py",
+ "kind": "pose",
+ "name": "valkyrie-axe-coil",
+ "masterAt": [
+  0,
+  -9
+ ],
+ "anchor": [
+  28.5,
+  73
+ ],
+ "size": [
+  73,
+  75
+ ],
+ "cells": 3143,
+ "madeFrom": "coil, take 1, shaft as long as the master's, lining; 12 columns forward, 0 rows off the ground"
+}

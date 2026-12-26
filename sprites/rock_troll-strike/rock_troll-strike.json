@@ -1,0 +1,169 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "rock_troll-strike",
+ "size": [
+  79,
+  83
+ ],
+ "cells": 3342,
+ "colours": 50,
+ "palette": [
+  "#000000",
+  "#090806",
+  "#18140f",
+  "#1e1812",
+  "#231e15",
+  "#2a2418",
+  "#322a1c",
+  "#34302c",
+  "#393022",
+  "#393419",
+  "#403526",
+  "#45401c",
+  "#463b2b",
+  "#4c402f",
+  "#504620",
+  "#524635",
+  "#584c3a",
+  "#584e1c",
+  "#5e5822",
+  "#5f523d",
+  "#645742",
+  "#664f18",
+  "#6a5d48",
+  "#6c6427",
+  "#71624c",
+  "#796b53",
+  "#7c7228",
+  "#807058",
+  "#867762",
+  "#867828",
+  "#8c7d66",
+  "#8e883a",
+  "#907e48",
+  "#968670",
+  "#9c914e",
+  "#9e8e76",
+  "#9f9b3a",
+  "#a49680",
+  "#a69670",
+  "#ac9d88",
+  "#b7a685",
+  "#b8a892",
+  "#bba963",
+  "#c0b19b",
+  "#c2b660",
+  "#c9b9a3",
+  "#d2c2ac",
+  "#daccb4",
+  "#e7dac0",
+  "#fcf4eb"
+ ],
+ "feet": {
+  "middle": 62.0,
+  "row": 82
+ },
+ "anchor": [
+  51.0,
+  83
+ ],
+ "change": "he throws one heavy straight stone punch through the empty air, forward and DOWN toward the lower left: his upper body and his head lean FORWARD, so that his whole head moves from where it is now about 4 squares to the LEFT and about 3 squares DOWN; his forward arm (the arm on the viewer's left) is now STRAIGHT and slopes from the shoulder down toward the lower left, halfway between level and straight down; the forward hand is closed to a fist, and the middle of the fist moves from where the middle of that hand is now about 15 squares to the LEFT and about 7 squares UP, so that it is far in front of him in the empty space, exactly as high as his WAIST, clearly lower than his chest and clearly higher than his knees; the knuckles point to the lower left and are the part of the picture that is farthest to the LEFT; it is NOT a blow on the ground: the fist is far above the ground; the arm does not cover his face; the arm does not grow: from the shoulder to the knuckles it is exactly as long as it is now, about 30 squares, never longer, and just as thick; the fist is about 12 squares wide; his mouth stays closed, grim; the place in front of his front thigh where the forward forearm and hand were before is now empty background, and nobody and nothing else is in the picture; both hands stay empty; a closed fist is one big block of stone with four thick fingers and a thumb; his other arm (on the viewer's right) with its great shoulder boulder hangs at his side exactly where it is now; every boulder keeps its shape, its size and its place on the body, and the moss stays in the same few patches; both legs and both stone feet stay exactly as they are now, in exactly the same place; no weapon, no rock in the hand, no third arm, no extra hand, no horns and no clothes are added anywhere; he keeps facing left with the same bald cracked stone head with the same heavy brow, the same small pale eye, the same wide closed mouth and the same massive chin; there is no trail, no flying stones, no dust, no cracks in the ground, no glow and no particles anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  18,
+  -1
+ ],
+ "lattice": {
+  "cell": 11.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2472,
+  "cells": 3242,
+  "share": 0.7625
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2495,
+  "cellsTaken": 1122,
+  "newCells": 388,
+  "cellsEmptied": 288,
+  "extraGroups": [
+   {
+    "cells": 176,
+    "emptied": 0,
+    "box": [
+     40,
+     16,
+     57,
+     44
+    ]
+   },
+   {
+    "cells": 22,
+    "emptied": 0,
+    "box": [
+     36,
+     32,
+     44,
+     39
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2508,
+ "masterCells": 3242,
+ "masterKeptShare": 0.7736,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 0,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/rock_troll-strike-take1-onkey.png",
+  "sha256": "f492d9c43a67c9f450ab4e590dc381483d31b76880e425c6b9a953caa7ae546e"
+ },
+ "files": {
+  "sprite": "rock_troll-strike.png",
+  "review": "rock_troll-strike-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "fixed": {
+  "tool": "requests/rock_troll-fix_poses.py",
+  "from": "art/pixel/rock_troll-strike-g1",
+  "leanTop": -3,
+  "outlineCells": 0
+ }
+}

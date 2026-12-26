@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/ogre-hurt_from_master.py",
+ "kind": "pose",
+ "name": "ogre-hurt",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  47.0,
+  84
+ ],
+ "size": [
+  77,
+  84
+ ],
+ "cells": 3721,
+ "madeFrom": "the master: head 5-3, chin and shoulder 2-1 to the right; eyes shut"
+}

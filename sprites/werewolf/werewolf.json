@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "werewolf",
+ "size": [
+  67,
+  80
+ ],
+ "cells": 2922,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#131314",
+  "#181719",
+  "#1c1918",
+  "#212123",
+  "#271c17",
+  "#2a2b2e",
+  "#303033",
+  "#39241c",
+  "#3e3e41",
+  "#42281d",
+  "#431919",
+  "#454548",
+  "#4a1b1c",
+  "#4a4a4c",
+  "#4e3022",
+  "#525254",
+  "#563525",
+  "#582421",
+  "#622422",
+  "#633c29",
+  "#676667",
+  "#6c6c6c",
+  "#6f442e",
+  "#762523",
+  "#767573",
+  "#775f4a",
+  "#7b4e34",
+  "#7e2724",
+  "#8a8887",
+  "#8c5c3e",
+  "#8c7053",
+  "#976543",
+  "#979491",
+  "#99463c",
+  "#a06e4b",
+  "#a28564",
+  "#a39e9a",
+  "#a49073",
+  "#ae7953",
+  "#b99b76",
+  "#bc8860",
+  "#cc9768",
+  "#ceb28b",
+  "#d0a375",
+  "#d5bc96",
+  "#ead2aa",
+  "#fab963"
+ ],
+ "feet": {
+  "middle": 55.5,
+  "row": 78
+ },
+ "anchor": [
+  36.0,
+  79
+ ],
+ "key": "green",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    0.6
+   ],
+   "equal": 3018,
+   "cells": 3018,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 15604,
+   "flatUnshifted": 15604,
+   "cells": 15616
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 25,
+   "bareCells": 32,
+   "lineCellsAdded": 39,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 70,
+ "masterHeightRows": 79,
+ "solesBelowMasters": 0.0,
+ "warnings": [
+  "the redrawn body is 70 rows tall, its ruler's 79: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/werewolf-redraw-take1-onkey.png",
+  "sha256": "5ab571beba9860088b41e620330ea0d4fa64b12408f9040cf5fef8f99cccb14a"
+ },
+ "files": {
+  "sprite": "werewolf.png",
+  "how": "werewolf-how.png",
+  "review": "werewolf-review.png",
+  "grounds": "werewolf-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   66,
+   80
+  ],
+  "colours": 23,
+  "targetHeight": 80,
+  "heightAsked": 80,
+  "heightMade": 80,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  56.0,
+  79
+ ],
+ "anchorNote": "set by requests/werewolf-anchor.py: midway between the two feet (the reader takes the rear one)"
+}

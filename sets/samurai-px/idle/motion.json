@@ -1,0 +1,135 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "samurai_idle",
+ "frames": {
+  "path": "frames/samurai-idle-final",
+  "sha256": "855bfeec95803feca3bc616f34bf64832aa8fb24f713b5e4f23e62d216adf774"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  3,
+  2,
+  60,
+  87
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": null,
+ "closedOutline": false,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0,
+  0.0639,
+  0.0,
+  0.0067,
+  0.0,
+  0.0639
+ ],
+ "clipDrift": [
+  0.0,
+  0.0639,
+  0.0,
+  0.0067,
+  0.0,
+  0.0639
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2396,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2371,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2396,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2396,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2396,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2371,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  640,
+  600,
+  420,
+  120,
+  260,
+  600
+ ],
+ "totalMs": 2640,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  57,
+  85
+ ],
+ "anchor": [
+  30.0,
+  84.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  959,
+  959,
+  17,
+  17,
+  959,
+  959
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

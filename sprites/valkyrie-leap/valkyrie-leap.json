@@ -1,0 +1,191 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "valkyrie-leap",
+ "size": [
+  87,
+  85
+ ],
+ "cells": 3329,
+ "colours": 67,
+ "palette": [
+  "#1e130f",
+  "#1e3a43",
+  "#214854",
+  "#25525c",
+  "#2f272a",
+  "#31170c",
+  "#32262a",
+  "#33180f",
+  "#342a2e",
+  "#352b2c",
+  "#362726",
+  "#38626a",
+  "#3a2722",
+  "#443738",
+  "#476175",
+  "#4a777a",
+  "#4f454c",
+  "#4f8180",
+  "#542321",
+  "#554b51",
+  "#566b7d",
+  "#583d2e",
+  "#60869c",
+  "#6a302d",
+  "#6c432c",
+  "#6e6972",
+  "#74492e",
+  "#7d4f31",
+  "#807b84",
+  "#878390",
+  "#88b2c6",
+  "#8a3839",
+  "#8b93a5",
+  "#8f5d37",
+  "#943f3e",
+  "#969ba9",
+  "#974c1d",
+  "#9f6a37",
+  "#a74e49",
+  "#a86153",
+  "#b3adb3",
+  "#b9813c",
+  "#bcb6ba",
+  "#be5c4f",
+  "#c28a40",
+  "#c46454",
+  "#cdc5c0",
+  "#ce6e5a",
+  "#cf9845",
+  "#d5d0c8",
+  "#daa341",
+  "#e08265",
+  "#e2ae4c",
+  "#e3dad0",
+  "#e4660a",
+  "#ecbc57",
+  "#ecf1f8",
+  "#ed8a68",
+  "#f3a680",
+  "#f7bd94",
+  "#fac79f",
+  "#faf3e0",
+  "#fcd672",
+  "#fdfdfc",
+  "#ffc222",
+  "#ffe3c2",
+  "#ffe48d"
+ ],
+ "feet": {
+  "middle": 31.5,
+  "row": 81
+ },
+ "anchor": [
+  22.5,
+  95
+ ],
+ "change": "She LEAPS, both feet are off the ground, and BOTH legs are folded up under her like a person who jumps over a high fence. Her front thigh (on the viewer's right) is raised until it is LEVEL and points to the right, the knee is as high as her belt, and the shin hangs down from the knee. Her rear leg (on the viewer's left) is folded as well: the thigh points down and a little to the right, the knee is bent at a right angle, and the shin points BACK to the left, almost level, so that the boot is behind her hips. NEITHER leg is stretched, and no foot is far below her body: from her belt to the lowest boot is only about 30 squares, much shorter than on the first figure, where it is about 41 squares. Because the legs are folded, her belt is only about 3 squares higher above the ground line than on the first figure, and so is her head. Her upper body is upright, and her shoulders are turned back to the left. On the first figure only one hand holds the axe; here BOTH hands hold it, and no hand is empty. Both arms are pulled back to the left at the height of her chest, elbows bent, and both fists close around the MIDDLE of the shaft, one beside her rear shoulder and one in front of her breastplate, about 14 squares apart and well BELOW her chin. The shaft slopes only a little, about 10 degrees: the axe head is at the far LEFT behind her back, a little higher than her belt, and the shaft rises from there across her chest to the small golden point, which is about 20 squares in FRONT of her breastplate on the right and lower than her chin. The blade hangs DOWN from the shaft behind her back, its curved cutting edge points down and to the left. The whole axe stays lower than her chin. Her head is upright, she looks to the right and a little down; nothing covers her face",
+ "masterAt": [
+  -6,
+  13
+ ],
+ "lattice": {
+  "cell": 13.025,
+  "offset": [
+   -0.41,
+   -2.0
+  ],
+  "equal": 3087,
+  "cells": 3087,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   -3.0,
+   0.5
+  ],
+  "flat": 15229,
+  "flatUnshifted": 14082,
+  "cells": 15232
+ },
+ "stand": {
+  "asked": {
+   "lift": 14,
+   "top": 97
+  },
+  "measured": {
+   "lift": 11.96,
+   "top": 96.96
+  },
+  "x": 10.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 28.5,
+   "pose": 32.5
+  },
+  "front": 64.5,
+  "back": 22.5,
+  "topCell": 97,
+  "lowestCell": 12
+ },
+ "head": {
+  "box": "11,0,41,23",
+  "without": [
+   "11,14,18,23"
+  ],
+  "likeness": 0.725,
+  "turnForward": 0.0,
+  "at": [
+   29,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 5
+ },
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 6,
+  "bareCells": 13,
+  "lineCellsAdded": 13,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/valkyrie-leap-r2-take1-onkey.png",
+  "sha256": "96c5a8d79fc09f3b0ef4fa20ba965e64a9f51ed2b2b423bac0991142d0fe2503"
+ },
+ "files": {
+  "sprite": "valkyrie-leap.png",
+  "review": "valkyrie-leap-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

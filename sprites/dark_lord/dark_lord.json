@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "dark_lord",
+ "size": [
+  70,
+  75
+ ],
+ "cells": 2538,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#0a0a0a",
+  "#0e0e0d",
+  "#1a100f",
+  "#1c1616",
+  "#221a1a",
+  "#261010",
+  "#291f1f",
+  "#2b2727",
+  "#352e2d",
+  "#382721",
+  "#3a1515",
+  "#3d393c",
+  "#42312c",
+  "#451716",
+  "#4c3732",
+  "#4e423e",
+  "#504b4b",
+  "#595453",
+  "#5c2623",
+  "#5f3e34",
+  "#63605e",
+  "#641a18",
+  "#664d46",
+  "#6e6965",
+  "#725b56",
+  "#741f1d",
+  "#7a746f",
+  "#7d201e",
+  "#805242",
+  "#807b76",
+  "#8c6556",
+  "#8f8a85",
+  "#966c5a",
+  "#9e8682",
+  "#a09691",
+  "#a67664",
+  "#a9a29c",
+  "#ae2c26",
+  "#ae9182",
+  "#b8aea8",
+  "#c0a28c",
+  "#c23027",
+  "#c8c0b9",
+  "#d1362e",
+  "#d4d0cb",
+  "#e0dcd6",
+  "#e43c2c"
+ ],
+ "feet": {
+  "middle": 38.5,
+  "row": 74
+ },
+ "anchor": [
+  39.0,
+  75
+ ],
+ "key": "magenta",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.1,
+    -0.15
+   ],
+   "equal": 2672,
+   "cells": 2672,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.5
+   ],
+   "flat": 15354,
+   "flatUnshifted": 15355,
+   "cells": 15360
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 6,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 38,
+   "bareCells": 10,
+   "lineCellsAdded": 13,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 72,
+ "masterHeightRows": 71,
+ "solesBelowMasters": 1.04,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/dark_lord-redraw-take1-onkey.png",
+  "sha256": "856e902a12b902ae1661f0ccd8d1b0c019b43a9807d080cad48c18ff209da434"
+ },
+ "files": {
+  "sprite": "dark_lord.png",
+  "how": "dark_lord-how.png",
+  "review": "dark_lord-review.png",
+  "grounds": "dark_lord-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   68,
+   75
+  ],
+  "colours": 15,
+  "targetHeight": 76,
+  "heightAsked": 76,
+  "heightMade": 75,
+  "lowered": []
+ }
+}

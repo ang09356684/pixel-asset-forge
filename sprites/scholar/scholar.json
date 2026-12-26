@@ -1,0 +1,187 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "scholar",
+ "size": [
+  52,
+  84
+ ],
+ "cells": 2430,
+ "colours": 67,
+ "palette": [
+  "#181312",
+  "#1e130f",
+  "#261d1a",
+  "#2a2523",
+  "#2e5054",
+  "#2f211a",
+  "#304144",
+  "#312e2d",
+  "#333438",
+  "#385a5e",
+  "#39261c",
+  "#3a6063",
+  "#3f3a38",
+  "#422c1f",
+  "#447474",
+  "#46403f",
+  "#4c4744",
+  "#4e3323",
+  "#4e5457",
+  "#586063",
+  "#593826",
+  "#605044",
+  "#607870",
+  "#62412b",
+  "#685648",
+  "#6e482f",
+  "#726053",
+  "#754f32",
+  "#7c5636",
+  "#806a5a",
+  "#865d39",
+  "#876848",
+  "#884e36",
+  "#887c70",
+  "#90623c",
+  "#91725a",
+  "#9a6246",
+  "#9a8570",
+  "#9e7143",
+  "#a59078",
+  "#a87c49",
+  "#aa6e50",
+  "#ac9981",
+  "#b08550",
+  "#b57a58",
+  "#baa48a",
+  "#bc8a6a",
+  "#bf9256",
+  "#c6b094",
+  "#c79e64",
+  "#d0bb9e",
+  "#d2a869",
+  "#d7c3a4",
+  "#d89d79",
+  "#d8b072",
+  "#debc86",
+  "#dfcaa9",
+  "#e9b18a",
+  "#e9daba",
+  "#f1e5cb",
+  "#f2be97",
+  "#f6c69e",
+  "#f8ead0",
+  "#f9d4ae"
+ ],
+ "feet": {
+  "middle": 21.5,
+  "row": 82
+ },
+ "anchor": [
+  22.0,
+  83
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   6.5,
+   6.5
+  ],
+  "lattice": {
+   "cell": 6.5,
+   "offset": [
+    0.0,
+    0.0
+   ],
+   "equal": 2413,
+   "cells": 2415,
+   "share": 0.9992
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 17359,
+   "flatUnshifted": 17359,
+   "cells": 17408
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 4,
+   "bareCells": 84,
+   "lineCellsAdded": 105,
+   "closed": true,
+   "offset": [
+    0,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 0.9992,
+ "heightRows": 83,
+ "masterHeightRows": 80,
+ "solesBelowMasters": 0.0,
+ "warnings": [
+  "the redrawn body is 83 rows tall, its ruler's 80: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/scholar-redraw-take3-onkey.png",
+  "sha256": "b87d2f87e789a75a15b9160891363c463a8e512b6363de28c5be7ccb05e18a83"
+ },
+ "files": {
+  "sprite": "scholar.png",
+  "how": "scholar-how.png",
+  "review": "scholar-review.png",
+  "grounds": "scholar-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   52,
+   81
+  ],
+  "colours": 28,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 81,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  22.0,
+  83
+ ],
+ "anchorNote": "set by requests/scholar-master_fix.py: midway between the two feet",
+ "fixed": "requests/scholar-master_fix.py: hair in three greys, the rule 2 cells shorter, its face cleaned and ticked"
+}

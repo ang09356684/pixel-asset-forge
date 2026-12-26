@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "hacker",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 86,
+ "master": {
+  "path": "sprites/hacker/hacker.png",
+  "size": [
+   70,
+   86
+  ],
+  "anchor": [
+   26.0,
+   86.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    70,
+    86
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    220,
+    100,
+    90
+   ],
+   "anchor": [
+    26.0,
+    86.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/hacker-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    70,
+    86
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    26.0,
+    86.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/hacker-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    70,
+    86
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    26.0,
+    86.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/hacker-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    55,
+    27
+   ],
+   [
+    55,
+    27
+   ],
+   [
+    55,
+    27
+   ],
+   [
+    57,
+    27
+   ],
+   [
+    57,
+    27
+   ],
+   [
+    57,
+    27
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "nature",
+  "offsetsFromAnchor": [
+   [
+    29.5,
+    -58.5
+   ],
+   [
+    29.5,
+    -58.5
+   ],
+   [
+    29.5,
+    -58.5
+   ],
+   [
+    31.5,
+    -58.5
+   ],
+   [
+    31.5,
+    -58.5
+   ],
+   [
+    31.5,
+    -58.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/hacker-px"
+}

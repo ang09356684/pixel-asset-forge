@@ -1,0 +1,280 @@
+{
+  "schema": "forge.character.v1",
+  "slug": "boar",
+  "side": "enemy",
+  "facing": "left",
+  "type": "melee",
+  "walks": true,
+  "key": "green",
+  "promptLog": "requests/boar-index-pending.json",
+  "subject": "big heavy brown pig-man on two legs with a boar head, a red-pink nose disc, two white curved tusks, a red eye and a stiff dark-brown mane of bristles, one spiked steel pauldron on his rear shoulder, a bare belly, a belt with a white skull buckle and a torn dark red cloth, holding one broad saw-toothed cleaver low in front of him",
+  "design": {
+    "spec": "requests/boar-design.json",
+    "ref": "requests/boar-rest-ref.png",
+    "take": 1
+  },
+  "master": {
+    "height": 76,
+    "beside": "sprites/ogre/ogre.png",
+    "rulerColors": 32,
+    "take": 1
+  },
+  "prompt": {
+    "pronoun": "he",
+    "identity": "the same boar head with the same red-pink nose disc, the same two white tusks, the same red eye and the same dark mane of bristles",
+    "weapon": {
+      "noun": "cleaver",
+      "design": "a broad, nearly straight, dull grey-brown iron blade whose front end is cut off at a slant with one pale-steel edge, the upper corner farthest forward, a smooth upper edge, irregular saw teeth only along the lower edge, one orange-red rust spot, a small dark crossguard and a short brown grip",
+      "lengthCells": 22,
+      "lengthFrom": "the crossguard",
+      "heldIn": "his forward hand (the hand on the viewer's left)"
+    },
+    "keep": [
+      "the spiked pauldron stays only on his rear shoulder (on the viewer's right), the same size",
+      "the belt with its white skull buckle, the torn dark red cloth, the ragged hide, both legs and both bare feet stay exactly as they are now, in exactly the same place",
+      "the cleaver is NEVER lifted above his chest: in the whole attack it stays between his chest and his knees"
+    ],
+    "noAdded": "no second weapon, no shield, no cape and no extra armour is added anywhere, and nothing is added on his front shoulder"
+  },
+  "poses": {
+    "raise": {
+      "weapon": "moves",
+      "changed": "groups",
+      "label": "攻擊：起手（刀往下收）",
+      "room": "8,6,8,3",
+      "tip": [
+        5,
+        73
+      ],
+      "motion": "he begins to pull his cleaver back for a level cut: his forward arm (the arm on the viewer's left, the one that holds the cleaver) hangs down in front of him with the elbow a little bent, so that the fist is in the empty space just to the left of his front thigh, LOWER than the skull buckle, and the cleaver hangs DOWN from the fist, its front end pointing down and a little toward the RIGHT, in front of his front shin, just above the ground and never lower than the soles of his feet; the cleaver does not grow: from the crossguard to its front end it is only as long as his head is from the nose disc to the ear, never longer; his upper body turns a very little toward the right and his head sinks a little; his other arm (on the viewer's right) stays at his side where it is now; the cleaver is NOT raised",
+      "given": true
+    },
+    "windup": {
+      "weapon": "moves",
+      "changed": "groups",
+      "label": "攻擊：蓄力（刀收到身體後側）",
+      "room": "6,6,16,3",
+      "tip": [
+        57,
+        54
+      ],
+      "motion": "he has pulled his cleaver back to his rear side, ready for one long LEVEL cut at the height of the belt: his upper body turns and leans BACK a little, so that his whole head moves from where it is now about 2 squares to the RIGHT; his forward arm (the arm on the viewer's left, the one that holds the cleaver) lies bent ACROSS THE FRONT OF HIS BELLY, on the side toward the viewer, painted ON TOP of the belly and the belt: the elbow is to the left of the skull buckle, the forearm with its dark-iron bracer goes from there to the RIGHT, nearly level, and covers the buckle, and the fist moves from where it is now about 24 squares to the RIGHT, at the same height as now, so that it is in front of the ragged hide on his rear hip; the cleaver points BACK from the fist, to the RIGHT, nearly level and a very little downward, in front of his rear thigh, seen from the side with its whole blade, its saw teeth pointing down; its front end is only about 3 squares farther to the right than the rightmost part of the figure is now, never farther; the whole cleaver is LOWER than both his elbows and lower than his belly: it is NOT raised, NOT over his head and NOT over his shoulder, and there is NOTHING above his mane; his other arm (on the viewer's right) moves out of the way: its elbow is pushed back and that fist is a little higher than now, behind the cleaver; he keeps looking left, with the teeth clenched; the place in front of his front knee where the cleaver was before is now empty background; the cleaver does not grow: from the crossguard to its front end it is exactly as long as it is now, about 21 squares, never longer",
+      "take": 1,
+      "given": true
+    },
+    "strike": {
+      "weapon": "moves",
+      "changed": "groups",
+      "label": "攻擊：命中＝hit",
+      "room": "20,6,6,3",
+      "tip": [
+        1,
+        47
+      ],
+      "motion": "his long LEVEL cut lands in the side of someone who stands in front of him at the left, at the height of the belt: his upper body leans FORWARD a little, so that his whole head moves from where it is now about 3 squares to the LEFT and about 2 squares DOWN; his forward arm (the arm that holds the cleaver, on the viewer's left) is BENT and not stretched out: the upper arm hangs down close to his ribs, the elbow is bent at a RIGHT ANGLE in front of his belly, and the forearm with its dark-iron bracer is LEVEL and points straight to the left, so that the fist moves from where it is now about 5 squares to the LEFT and about 7 squares UP: the fist is then in the empty space straight below the nose disc, at the height of the upper edge of his belt, with at least 5 empty squares between the fist and his chin; the cleaver lies LEVEL, seen from the side with its whole blade, its saw teeth pointing down, and it continues the line of the forearm to the left, so that forearm, fist and cleaver make one straight LEVEL line at the height of his waist; the upper corner of its front end is about 8 squares farther to the LEFT and about 15 squares HIGHER than it is now, and it is the part of the picture that is farthest to the left; it is a flat cut from the side, NOT a chop from above and NOT a blow on the ground; his other arm (on the viewer's right) hangs at his side exactly where it is now; his mouth is open in a roar; the place in front of his front knee where the cleaver was before is now empty background; the cleaver does not grow: from the crossguard to its front end it is exactly as long as it is now, about 21 squares, never longer",
+      "take": 1,
+      "given": true
+    },
+    "follow": {
+      "weapon": "moves",
+      "changed": "groups",
+      "label": "攻擊：拉鋸（兩手握柄往回拉）",
+      "room": "12,6,6,3",
+      "tip": [
+        1,
+        42
+      ],
+      "motion": "his cleaver is stuck in someone who stands in front of him at the left, and he pulls it back toward himself like a man with a SAW, with BOTH HANDS on the grip: his forward arm (the arm on the viewer's left) is bent, its elbow close to his ribs, and its fist moves from where it is now only about 2 squares to the RIGHT and about 2 squares UP; his other arm (on the viewer's right) reaches ACROSS THE FRONT OF HIS BELLY, on the side toward the viewer, painted ON TOP of the belly: its elbow is bent and stays near his rear hip, the forearm with its dark-iron bracer goes from there to the LEFT, nearly level, and covers most of the skull buckle, and that fist moves from where it is now about 30 squares to the LEFT and about 3 squares UP, so that it holds the grip right behind the first fist and the two fists touch each other; the cleaver lies LEVEL, seen from the side with its whole blade, its saw teeth pointing down, and points straight to the left from the two fists, at the height of his belt; the upper corner of its front end stays exactly as far to the LEFT as it is now, but about 11 squares HIGHER; there is only ONE cleaver and he has only TWO arms and TWO hands: no arm and no hand is left hanging at his rear side; his whole head moves only about 1 square to the RIGHT and his teeth are clenched; the place beside his rear thigh where his other fist was before shows the ragged hide and the thigh behind it, and the place in front of his front knee where the cleaver was before is now empty background; the cleaver does not grow: from the crossguard to its front end it is exactly as long as it is now, about 21 squares, never longer",
+      "take": 1,
+      "given": true
+    },
+    "push": {
+      "weapon": "moves",
+      "changed": "groups",
+      "label": "攻擊：拉鋸往前推（收勢圖的兩手和刀前移約 4 格，程式改，不送圖片）",
+      "given": true,
+      "tip": [
+        1,
+        42
+      ]
+    },
+    "hurt-light": {
+      "weapon": "still",
+      "changed": "groups",
+      "label": "受傷：輕（母圖改，不送圖片）",
+      "given": true
+    },
+    "hurt": {
+      "weapon": "still",
+      "changed": "groups",
+      "label": "受傷：重（母圖改，不送圖片）",
+      "given": true
+    }
+  },
+  "clips": {
+    "walk": {
+      "file": "clips/boar-walk-t01-veo31lite.mp4",
+      "stripGroundLine": true,
+      "measure": true,
+      "points": 10,
+      "request": {
+        "extra": "He walks in place toward the LEFT with heavy, SHORT, stamping steps at an even pace: when a foot is set down in front, its heel lands right beside the toes of the other foot, so that there is no gap between the two feet and they are clearly closer together than in the first frame; the feet are never as far apart as in the first frame while he walks. Both legs and both bare feet keep exactly the brown skin colours of the first frame for the whole clip: the leg that passes behind the other one never turns darker or black. The torn dark red cloth, the ragged hide, the leather straps, the shin guards and the bracers keep exactly the colours of the first frame for the whole clip. He keeps exactly the same three-quarter view facing left as in the first frame for the whole clip and never turns toward the camera or away. His two short thick legs step in turn: the front leg and the back leg swing forward and back one after the other, the knees bend, and one bare foot is always flat on the ground line; the rear foot never kicks up behind him. He walks on two legs like a man, does not run, never goes down on four legs and does not lean farther forward than in the first frame. His forward hand (on the viewer's left) grips the same saw-toothed cleaver for the whole clip: the cleaver stays LOW and keeps pointing forward and a little down in front of him exactly as in the first frame, swings only a very little with the step, is never lifted, never reaches farther forward than in the first frame, never touches the ground and never changes its length, its slanted front end or its teeth. His other arm swings a little at his side with an empty fist and never goes farther back than in the first frame. The boar head stays level and keeps its shape, with both white tusks; the mane of bristles, the pauldron on his rear shoulder, the belt and the white skull buckle keep their shape; the torn dark red cloth sways a little. No cape, no dust, no stones, no shadow, no ground line and no effects appear."
+      }
+    },
+    "walk-body": {
+      "file": "clips/boar-walk-t01-veo31lite.mp4",
+      "job": "jobs/boar-px-walk",
+      "frames": "frames/boar-walk-body"
+    }
+  },
+  "actions": {
+    "idle": {
+      "kind": "program",
+      "loop": "cycle",
+      "sequence": "b,d,b,bk,b,d",
+      "ms": [
+        720,
+        660,
+        400,
+        120,
+        190,
+        660
+      ],
+      "eyes": "33,19:32,20:33,20",
+      "lid": "#804f33"
+    },
+    "walk": {
+      "kind": "clip",
+      "clip": "walk-body",
+      "loop": "cycle",
+      "pick": [
+        96,
+        98,
+        100,
+        102,
+        104,
+        83,
+        85,
+        87,
+        89,
+        91
+      ],
+      "ms": [
+        86,
+        86,
+        86,
+        86,
+        96,
+        86,
+        86,
+        96,
+        96,
+        96
+      ]
+    },
+    "attack": {
+      "kind": "compose",
+      "loop": "oneshot",
+      "base": {
+        "room": "30,12,18,4"
+      },
+      "jumpOk": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "frames": [
+        {
+          "pose": "master",
+          "ms": 60
+        },
+        {
+          "pose": "raise",
+          "ms": 100
+        },
+        {
+          "pose": "windup",
+          "ms": 260
+        },
+        {
+          "pose": "strike",
+          "ms": 90,
+          "event": "hit"
+        },
+        {
+          "pose": "follow",
+          "ms": 90
+        },
+        {
+          "pose": "push",
+          "ms": 70
+        },
+        {
+          "pose": "follow",
+          "ms": 100
+        },
+        {
+          "pose": "master",
+          "ms": 90
+        }
+      ]
+    },
+    "hurt": {
+      "kind": "compose",
+      "loop": "oneshot",
+      "base": {
+        "room": "30,12,18,4"
+      },
+      "frames": [
+        {
+          "pose": "master",
+          "ms": 40
+        },
+        {
+          "pose": "hurt-light",
+          "ms": 70
+        },
+        {
+          "pose": "hurt",
+          "ms": 150
+        },
+        {
+          "pose": "hurt-light",
+          "ms": 80
+        },
+        {
+          "pose": "master",
+          "ms": 80
+        }
+      ]
+    }
+  },
+  "game": {
+    "style": "melee",
+    "extraArgs": [
+      "--walk-stride",
+      "47"
+    ]
+  }
+}

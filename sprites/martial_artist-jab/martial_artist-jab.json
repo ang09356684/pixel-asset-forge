@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "martial_artist-jab",
+ "size": [
+  78,
+  79
+ ],
+ "cells": 2513,
+ "colours": 42,
+ "palette": [
+  "#174044",
+  "#1e130f",
+  "#1f6c6c",
+  "#227d76",
+  "#235a5f",
+  "#244a51",
+  "#245057",
+  "#24857b",
+  "#3f231d",
+  "#512e20",
+  "#5d3721",
+  "#673d23",
+  "#78452b",
+  "#80492c",
+  "#805c3c",
+  "#8b653d",
+  "#8f7356",
+  "#90693f",
+  "#967b5e",
+  "#985a36",
+  "#9a6f40",
+  "#9d8266",
+  "#b88f56",
+  "#b97c2a",
+  "#bb945c",
+  "#bba484",
+  "#bc7548",
+  "#c6882c",
+  "#cab694",
+  "#cf7a16",
+  "#d4972f",
+  "#d68560",
+  "#da8e68",
+  "#ddba86",
+  "#dea434",
+  "#dfe6ef",
+  "#e7a074",
+  "#eebc43",
+  "#f4c751",
+  "#f8efd3",
+  "#fed09b",
+  "#fffdf8"
+ ],
+ "feet": {
+  "middle": 29.5,
+  "row": 78
+ },
+ "anchor": [
+  25.5,
+  79
+ ],
+ "change": "He takes a long step forward and throws a STRAIGHT PUNCH with his FRONT arm (the arm whose open hand is raised on the first figure). The front foot (on the viewer's right) is flat on the ground, the front knee is bent above it and carries most of his weight. The rear foot (on the viewer's left) is about 40 squares behind the front foot and pushes: the rear leg is almost straight, only the toes are on the ground and the heel is lifted. His hips are about 5 squares lower than on the first figure and nearer to the front foot. His upper body leans FORWARD to the right, about 14 degrees from upright, and the shoulder of the punching arm is pushed far forward. The front arm is stretched out STRAIGHT and level to the right at the height of his shoulder, its upper edge just below his chin; its hand is a closed FIST, and this fist is the part of the figure that is farthest to the RIGHT, about 12 squares in front of the toes of his front foot. The rear arm is pulled back: its elbow points to the left behind his back, and its fist is at his waist, beside the sash. His head is upright and he looks to the right along the arm; nothing covers his face",
+ "masterAt": [
+  1,
+  -4
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2352,
+  "cells": 2352,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 17530,
+  "flatUnshifted": 17530,
+  "cells": 17536
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 78
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 79.0
+  },
+  "x": 4.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 24.5,
+   "pose": 30.0
+  },
+  "front": 52.5,
+  "back": 25.5,
+  "topCell": 79,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "13,0,36,24",
+  "without": [
+   "13,13,16,24",
+   "13,22,20,24",
+   "28,24,36,24"
+  ],
+  "likeness": 0.743,
+  "turnForward": 0.0,
+  "at": [
+   20,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 11
+ },
+ "newColours": 4,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 1,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/martial_artist-jab-take1-onkey.png",
+  "sha256": "2cc92decd2f1668bf1108ab472902a60541fe378ae1672282bbd8829e15e7df4"
+ },
+ "files": {
+  "sprite": "martial_artist-jab.png",
+  "review": "martial_artist-jab-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

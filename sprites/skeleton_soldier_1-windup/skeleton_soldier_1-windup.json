@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/skeleton_soldier_1-fix_poses.py",
+ "kind": "pose",
+ "name": "skeleton_soldier_1-windup",
+ "masterAt": [
+  -4,
+  7
+ ],
+ "anchor": [
+  35.5,
+  79
+ ],
+ "size": [
+  66,
+  79
+ ],
+ "cells": 2114,
+ "madeFrom": "art/pixel/skeleton_soldier_1-windup-g1, sword cut shorter: 5 cuts"
+}

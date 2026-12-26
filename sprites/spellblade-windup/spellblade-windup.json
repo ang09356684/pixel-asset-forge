@@ -1,0 +1,143 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "spellblade-windup",
+ "size": [
+  71,
+  88
+ ],
+ "cells": 2479,
+ "colours": 48,
+ "palette": [
+  "#0e3574",
+  "#108ae8",
+  "#121015",
+  "#17161b",
+  "#1c1a20",
+  "#1c263f",
+  "#1e2a44",
+  "#293952",
+  "#2b3e61",
+  "#324a73",
+  "#3a2925",
+  "#456894",
+  "#494e62",
+  "#4a709d",
+  "#50576c",
+  "#565c70",
+  "#583427",
+  "#59493e",
+  "#5c88bc",
+  "#666c7e",
+  "#6a402b",
+  "#6ca2d2",
+  "#75482e",
+  "#777d8b",
+  "#83685c",
+  "#868f9a",
+  "#905836",
+  "#979ca9",
+  "#9e643c",
+  "#aa7041",
+  "#ac8e70",
+  "#b0afb0",
+  "#c08850",
+  "#c1bfbd",
+  "#c4a688",
+  "#c8ae90",
+  "#c9c8c6",
+  "#cd9651",
+  "#daa45e",
+  "#dadad5",
+  "#e79e78",
+  "#e8b666",
+  "#f3f4f3",
+  "#f4c676",
+  "#faf3de",
+  "#fdd688",
+  "#feddb6",
+  "#fef2cf"
+ ],
+ "feet": {
+  "middle": 53.0,
+  "row": 88
+ },
+ "anchor": [
+  53.5,
+  89
+ ],
+ "change": "she raises her sword for a big diagonal slash: her rear arm (the arm on the viewer's left, the one that holds the sword) lifts the sword up and back so that her sword hand is just above and behind her rear shoulder, and the straight blade points up and back toward the upper left corner, rising above her head; her forward arm (on the viewer's right) bends and comes up in front of her chest; her upper body twists back a little toward the left; the sword keeps exactly its length and design (a slender silver blade with a gold crossguard); she keeps facing right with the same face; her feet stay where they are; nothing else changes",
+ "masterAt": [
+  8,
+  7
+ ],
+ "lattice": {
+  "cell": 18.0,
+  "offset": [
+   -0.5,
+   0.0
+  ],
+  "equal": 1919,
+  "cells": 2454,
+  "share": 0.782
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 1924,
+  "cellsTaken": 845,
+  "newCells": 341,
+  "cellsEmptied": 318
+ },
+ "masterCellsKept": 1950,
+ "masterCells": 2454,
+ "masterKeptShare": 0.7946,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   18,
+   16,
+   21
+  ],
+  "specks": 0,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/spellblade-windup-take2.jpg",
+  "sha256": "ca2f6fc2c965c38fe3aebf601f2f020be3d3be70fe6573410fe8f7bbd3f1c44b"
+ },
+ "files": {
+  "sprite": "spellblade-windup.png",
+  "review": "spellblade-windup-review.png"
+ },
+ "bladeTrim": {
+  "from": "art/pixel/spellblade-windup-t2/spellblade-windup.png",
+  "rule": "cleared x+y<10 and pasted the original tip cap (x+y<6) moved by (+2,+2): blade 2 diagonal steps (about 3 px) shorter, to match the stance sword length (26.9)",
+  "cropOffset": [
+   2,
+   2
+  ]
+ }
+}

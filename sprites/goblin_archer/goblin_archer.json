@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "goblin_archer",
+ "size": [
+  55,
+  57
+ ],
+ "cells": 1736,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#14120e",
+  "#191612",
+  "#2a231b",
+  "#382d1f",
+  "#3e3c2a",
+  "#422d1f",
+  "#444730",
+  "#4a3120",
+  "#4a4e35",
+  "#503c24",
+  "#505637",
+  "#523520",
+  "#554127",
+  "#565a42",
+  "#5a4f37",
+  "#5d643e",
+  "#613c22",
+  "#656b49",
+  "#674429",
+  "#6f7652",
+  "#715932",
+  "#72634a",
+  "#744b2d",
+  "#76664d",
+  "#767e57",
+  "#7f5030",
+  "#825a33",
+  "#82884f",
+  "#866f56",
+  "#898e52",
+  "#8a5f36",
+  "#946e34",
+  "#949662",
+  "#9b9c62",
+  "#9c663c",
+  "#a2aa6e",
+  "#a39a78",
+  "#a46b3a",
+  "#a88259",
+  "#aa7344",
+  "#b08a5f",
+  "#b17e3f",
+  "#b88a4b",
+  "#c2a178",
+  "#c8aa82",
+  "#e4d4a7",
+  "#e8c685"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 56
+ },
+ "anchor": [
+  30.5,
+  57
+ ],
+ "key": "blue",
+ "howZoom": 16,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   14.625,
+   14.625
+  ],
+  "lattice": {
+   "cell": 14.625,
+   "offset": [
+    0.2,
+    -0.1
+   ],
+   "equal": 1716,
+   "cells": 1716,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    3.0,
+    0.0
+   ],
+   "flat": 12873,
+   "flatUnshifted": 12302,
+   "cells": 12882
+  },
+  "key": [
+   0,
+   0,
+   254
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 6,
+   "bareCells": 20,
+   "lineCellsAdded": 37,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 57,
+ "masterHeightRows": 56,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/goblin_archer-redraw-take1.jpg",
+  "sha256": "6f9bd4ecd79e5f25351ab90b5a89039b3d8b099a071b15eb6d602e60ef81e4bf"
+ },
+ "files": {
+  "sprite": "goblin_archer.png",
+  "how": "goblin_archer-how.png",
+  "review": "goblin_archer-review.png",
+  "grounds": "goblin_archer-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   52,
+   56
+  ],
+  "colours": 16,
+  "targetHeight": 56,
+  "heightAsked": 56,
+  "heightMade": 56,
+  "lowered": []
+ }
+}

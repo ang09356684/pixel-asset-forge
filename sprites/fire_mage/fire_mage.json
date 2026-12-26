@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "fire_mage",
+ "size": [
+  52,
+  72
+ ],
+ "cells": 1836,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#160f0e",
+  "#191210",
+  "#221e1f",
+  "#241412",
+  "#2c1f1b",
+  "#343032",
+  "#393335",
+  "#3c1714",
+  "#40241d",
+  "#441816",
+  "#501915",
+  "#522e21",
+  "#5e1714",
+  "#5e241e",
+  "#623422",
+  "#66281e",
+  "#741c16",
+  "#76362c",
+  "#7e3b22",
+  "#811d17",
+  "#8a3718",
+  "#8c2016",
+  "#8c4325",
+  "#952415",
+  "#9f2816",
+  "#9f3e14",
+  "#a2563e",
+  "#aa2c17",
+  "#ad6045",
+  "#af7558",
+  "#b54916",
+  "#be3213",
+  "#c07556",
+  "#c66118",
+  "#c88460",
+  "#ce3e14",
+  "#d7741a",
+  "#d84a0d",
+  "#da6317",
+  "#e18221",
+  "#e7ad82",
+  "#e98e26",
+  "#eb962a",
+  "#efbe90",
+  "#f5ac39",
+  "#f8bb3f",
+  "#fccb5b"
+ ],
+ "feet": {
+  "middle": 22.5,
+  "row": 70
+ },
+ "anchor": [
+  23.0,
+  71
+ ],
+ "key": "magenta",
+ "howZoom": 13,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   16.225,
+   16.225
+  ],
+  "lattice": {
+   "cell": 16.225,
+   "offset": [
+    0.12,
+    1.35
+   ],
+   "equal": 1795,
+   "cells": 1795,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    -8.0,
+    0.5
+   ],
+   "flat": 9575,
+   "flatUnshifted": 9371,
+   "cells": 10506
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 1,
+    "darkened": 14
+   },
+   "keyTinted": 2,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 1,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 18,
+   "bareCells": 47,
+   "lineCellsAdded": 61,
+   "closed": true,
+   "offset": [
+    1,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 71,
+ "masterHeightRows": 71,
+ "solesBelowMasters": 0.03,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/fire_mage-redraw-take1-onkey.png",
+  "sha256": "6e711d17fefd01a41cb1ad3bc16a7672f162da52da3bc7b9898d031ae52725f0"
+ },
+ "files": {
+  "sprite": "fire_mage.png",
+  "how": "fire_mage-how.png",
+  "review": "fire_mage-review.png",
+  "grounds": "fire_mage-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   46,
+   72
+  ],
+  "colours": 15,
+  "targetHeight": 72,
+  "heightAsked": 72,
+  "heightMade": 72,
+  "lowered": []
+ }
+}

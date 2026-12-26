@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "hellhound-windup",
+ "size": [
+  78,
+  73
+ ],
+ "cells": 2962,
+ "colours": 45,
+ "palette": [
+  "#000000",
+  "#120e0d",
+  "#201513",
+  "#251c1a",
+  "#2c2220",
+  "#332a28",
+  "#363130",
+  "#38100d",
+  "#403634",
+  "#45130f",
+  "#4a4040",
+  "#511610",
+  "#53322e",
+  "#534a4a",
+  "#5f160f",
+  "#655754",
+  "#6f160e",
+  "#703c34",
+  "#73615e",
+  "#742218",
+  "#767576",
+  "#7b4c41",
+  "#83392d",
+  "#84675d",
+  "#851207",
+  "#8e7469",
+  "#941b0c",
+  "#9d3726",
+  "#a81806",
+  "#ab6e5a",
+  "#be3311",
+  "#c11404",
+  "#d61601",
+  "#d8390b",
+  "#d8581e",
+  "#e56b45",
+  "#ea2a00",
+  "#f34101",
+  "#f86004",
+  "#fd6e06",
+  "#fe8306",
+  "#fea207",
+  "#fecc17",
+  "#fee426",
+  "#ffb40a"
+ ],
+ "feet": {
+  "middle": 41.0,
+  "row": 71
+ },
+ "anchor": [
+  41.5,
+  72
+ ],
+ "change": "it throws its head up and back, ready to bite someone in front of it: all four paws stay flat on the ground in exactly the same places as now; the front legs are straight, the neck is stretched UP, so that the head is high above the shoulders; the muzzle points to the LEFT, level or a very little upward, and the mouth is WIDE OPEN: the gap between the upper and the lower teeth is as high as the whole head behind the eye, with short teeth along both jaws and a flat orange-red inside; the nose is right above the far front paw, not farther to the left than now; the horns point back to the upper right over the mane and are no higher than they are now; the hips, both hind legs and the tail stay exactly as they are now, and the tail does not swing out to the right; all four legs and all four paws are there and stand on the ground; no leg is lifted, none is used as an arm, and the beast never rears up; the net of orange cracks, the plates of rock and the spikes of the mane keep their number, their shape and their places on the body; all four legs stay lighter grey than the flank, each keeps its one long orange crack, and the two legs on the far side stay only a little darker than the two near ones, with a clear edge; no second head, no fifth leg, no second tail, no wings and no collar are added anywhere; it keeps facing left with the same long wolf-like head of dark grey rock with the same heavy brow, the same small yellow-orange eye and the same two upright horns, and the same mane of solid glowing lava spikes; there is no fire, no flame, no ball of light in the mouth, no smoke, no sparks, no trail, no dust and no particles anywhere; inside the open mouth there is only a flat orange-red colour; its feet stay where they are; nothing else changes",
+ "masterAt": [
+  1,
+  1
+ ],
+ "lattice": {
+  "cell": 22.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "equal": 2262,
+  "cells": 2877,
+  "share": 0.7862
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2275,
+  "cellsTaken": 780,
+  "newCells": 210,
+  "cellsEmptied": 126,
+  "extraGroups": [
+   {
+    "cells": 23,
+    "emptied": 0,
+    "box": [
+     37,
+     27,
+     46,
+     35
+    ]
+   },
+   {
+    "cells": 31,
+    "emptied": 0,
+    "box": [
+     27,
+     38,
+     37,
+     48
+    ]
+   },
+   {
+    "cells": 11,
+    "emptied": 0,
+    "box": [
+     33,
+     47,
+     39,
+     54
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2307,
+ "masterCells": 2877,
+ "masterKeptShare": 0.8019,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 2,
+  "bareCells": 3,
+  "lineCellsAdded": 3,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/hellhound-windup-take1-onkey.png",
+  "sha256": "3348bee0ef812cf47a9e405541f7d95b6001e75802cb9b79de4f8492f922d6be"
+ },
+ "files": {
+  "sprite": "hellhound-windup.png",
+  "review": "hellhound-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

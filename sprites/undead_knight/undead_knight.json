@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "undead_knight",
+ "size": [
+  61,
+  84
+ ],
+ "cells": 2854,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#000209",
+  "#0e0e0f",
+  "#121213",
+  "#1b1a1e",
+  "#231922",
+  "#231f24",
+  "#282328",
+  "#2b292c",
+  "#2c1d28",
+  "#312d30",
+  "#382433",
+  "#383236",
+  "#3f393a",
+  "#423431",
+  "#433948",
+  "#452e50",
+  "#473e3d",
+  "#492d42",
+  "#4e3931",
+  "#4f3146",
+  "#4f4440",
+  "#514a48",
+  "#563a64",
+  "#56504d",
+  "#5e3e6c",
+  "#5e5a5a",
+  "#605653",
+  "#665d58",
+  "#6a467a",
+  "#6c635e",
+  "#76685e",
+  "#786e68",
+  "#81776e",
+  "#8626b8",
+  "#8a8c8c",
+  "#8b8279",
+  "#929191",
+  "#94877a",
+  "#9e9184",
+  "#aa9c8e",
+  "#b5a997",
+  "#c1b49c",
+  "#ccbfae",
+  "#d4caac",
+  "#dcdddb",
+  "#ded4b4",
+  "#f8f0d8"
+ ],
+ "feet": {
+  "middle": 33.0,
+  "row": 82
+ },
+ "anchor": [
+  33.5,
+  83
+ ],
+ "key": "magenta",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.5,
+    -0.0
+   ],
+   "equal": 3009,
+   "cells": 3009,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 16244,
+   "flatUnshifted": 16244,
+   "cells": 16256
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 29,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 19,
+   "bareCells": 35,
+   "lineCellsAdded": 46,
+   "closed": true,
+   "offset": [
+    0,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 83,
+ "masterHeightRows": 81,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/undead_knight-redraw-take1-onkey.png",
+  "sha256": "8e564fc8d1694a46fec3e4da4a857097988f2f2f409f8f23acc70060ff7a540a"
+ },
+ "files": {
+  "sprite": "undead_knight.png",
+  "how": "undead_knight-how.png",
+  "review": "undead_knight-review.png",
+  "grounds": "undead_knight-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   61,
+   83
+  ],
+  "colours": 13,
+  "targetHeight": 84,
+  "heightAsked": 84,
+  "heightMade": 83,
+  "lowered": []
+ }
+}

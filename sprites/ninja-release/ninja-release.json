@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/ninja-fix_attack.py",
+ "kind": "pose",
+ "name": "ninja-release",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  33.0,
+  82
+ ],
+ "size": [
+  61,
+  83
+ ],
+ "cells": 2417,
+ "madeFrom": "6 columns out of the sleeve, the bare-looking patch from the master"
+}

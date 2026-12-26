@@ -1,0 +1,135 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "goblin_archer_hurt",
+ "frames": {
+  "path": "frames/goblin_archer-hurt-fixed",
+  "sha256": "aaee763ecfcb6c28b6dabc0dca6cd078706f86f02e6da687dc71fb9de2e8fba8"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  15,
+  17,
+  18,
+  17,
+  0
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  56,
+  35,
+  119,
+  95
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": false,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0,
+  0.7552,
+  0.7218,
+  0.5847,
+  0.7218,
+  0.0
+ ],
+ "clipDrift": [
+  0.0,
+  0.7753,
+  0.7454,
+  0.5795,
+  0.7454,
+  0.0
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1736,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 171,
+   "cells": 1802,
+   "videoFrame": 15
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 168,
+   "cells": 1796,
+   "videoFrame": 17
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 9,
+   "cells": 1794,
+   "videoFrame": 18
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 168,
+   "cells": 1796,
+   "videoFrame": 17
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1736,
+   "videoFrame": 0
+  }
+ ],
+ "durationsMs": [
+  40,
+  70,
+  60,
+  120,
+  70,
+  60
+ ],
+ "totalMs": 420,
+ "loopPolicy": "oneshot",
+ "events": [],
+ "frameSize": [
+  63,
+  60
+ ],
+ "anchor": [
+  32.5,
+  59.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1707,
+  1348,
+  1424,
+  1424,
+  1634,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

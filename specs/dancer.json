@@ -1,0 +1,445 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "dancer",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a slim adult young woman dancer with chestnut-brown hair in one high ponytail and a gold hair comb, a closed high-necked orchid-violet dance costume with long pale lilac sleeves, a long violet skirt over pale lilac trousers and a bright pink silk ribbon over her elbows, both hands empty",
+ "key": "green",
+ "promptLog": "requests/dancer-index-pending.json",
+ "design": {
+  "spec": "art/specs/dancer.json",
+  "ref": "art/refs/dancer-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "take": 1,
+  "request": "art/pixel/dancer-ask-h83",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/spellblade/spellblade.png",
+  "words": {
+   "size": "the framing of the FIRST image is kept: nothing is zoomed in, cropped or moved to the middle, the first figure stays small in the lower LEFT corner, two squares from the left edge, and the upper third of the picture stays completely empty; counted in squares, the whole second figure is {rows} squares tall from the top of the ponytail to the soles and about {columns} squares wide, and her head from the top of the head (without the ponytail and the comb) to the chin is about 20 squares tall",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible below the fringe, and each eye is at least TWO squares tall: a dark amber-brown pupil two squares tall with one square of eye white beside it, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; no lock of hair and no part of the outline crosses a pupil.",
+   "more": "The hair has the chestnut brown of the SECOND image and is never black: exactly three clearly different browns, a very dark brown in the gaps between the locks, a chestnut brown on the locks and a light golden brown as a band of sheen across the fringe and along the ponytail, so that the single locks can be told apart. The costume is closed: bodice, collar and sleeves are cloth, no skin is seen between the chin and the hands. The violet of the skirt has three clear steps, the sleeves and the trousers are a pale lilac that is at least TWO steps lighter than the skirt. The ribbon is one unbroken band at least THREE squares wide in a bright pink that differs clearly from the violet, with one light and one dark pink. The belt clasp is ONE round disc in a very pale gold, at least FOUR squares wide and clearly lighter than the belt around it. EACH bracelet is one solid gold band TWO squares high. Each hand is one clear shape of skin with one dark line between it and the sleeve. The bodice over the belly is ONE plain violet patch in two or three violets, without a dot, a dent or a fold in its middle."
+  },
+  "head": {
+   "box": "15,0,35,25",
+   "without": [
+    "15,0,20,3"
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "arcane",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--master",
+   "$WS/sprites/dancer/dancer.png"
+  ]
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same fair face with the same two open amber-brown eyes, the same chestnut-brown hair in its high ponytail with the gold comb, the violet flower and the forehead gem",
+  "weapon": null,
+  "unarmed": "兩手一直是空的；綢帶由特效畫。手肘上的短綢帶和手腕的粉紅結是衣服的一部分",
+  "keep": [
+   "the ponytail keeps its design and its size and stays in exactly the same place",
+   "the closed bodice, the belt, the skirt, the trousers and both shoes stay exactly as they are now, in exactly the same place, no skin is seen between the chin and the hands"
+  ],
+  "noAdded": "no fan, no wand, no object in her hands, no second ribbon, no third arm and no extra ornament is added anywhere",
+  "noEffects": "there is no ribbon flying through the air, no magic circle, no glow, no light, no orb, no music notes, no petals, no sparkles and no particles anywhere",
+  "swing": "the high ponytail, and the one pink ribbon behind her back with its two loose ends",
+  "looks": "her costume is the first figure's, piece by piece: the closed violet bodice with its gold trim and high neck, the gold belt, the long violet skirt with the golden hem, the wide lilac trousers gathered in gold at the ankles, the brown shoes, the lilac sleeves closed at the wrists with a gold band and the pink bow at one wrist; the trousers cover both legs down to the ankles, no skin is seen between the chin and the hands, and it is a graceful, dignified stage dance"
+ },
+ "poses": {
+  "dance-dip": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    28,
+    41
+   ],
+   "label": "跳舞 1：蹲一下（raise 的身體低 3 格）"
+  },
+  "dance-knee": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    27,
+    44
+   ],
+   "label": "跳舞 2：抬膝、雙手過頭"
+  },
+  "dance-knee-up": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    27,
+    45
+   ],
+   "label": "跳舞 3：同上，身體高 1 格＝cast_start"
+  },
+  "dance-turn-left": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    33,
+    46
+   ],
+   "label": "跳舞 4：轉（turn 翻面）"
+  },
+  "dance-back-left": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    36,
+    41
+   ],
+   "label": "跳舞 5：轉，背面（翻面）"
+  },
+  "dance-back": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    31,
+    41
+   ],
+   "label": "跳舞 6：轉，背面"
+  },
+  "dance-turn": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    37,
+    46
+   ],
+   "label": "跳舞 7：轉，正面"
+  },
+  "dance-throw": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    61,
+    27
+   ],
+   "label": "跳舞 8：甩開手臂＝hit（綢帶由特效畫）"
+  },
+  "dance-hold": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    61,
+    27
+   ],
+   "label": "跳舞 9：同上，身體低 1 格"
+  },
+  "dance-dip-back": {
+   "given": true,
+   "weapon": "none",
+   "emitter": [
+    28,
+    41
+   ],
+   "label": "跳舞 10：收回（同第 1 張）"
+  },
+  "raise": {
+   "emitter": [
+    46,
+    29
+   ],
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "施法：抬手（來回共用）"
+  },
+  "cast": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    47,
+    29
+   ],
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：後手舉過頭、前手伸出＝cast_start（綢帶由特效畫）",
+   "room": "10,14,14,3",
+   "motion": "she strikes a dance pose: her rear arm (the arm on the viewer's left) is raised in a soft curve high up beside her head, a little to the left of the ponytail, with the elbow slightly bent, its open bare hand points up and the fingertips are about as high as the top of the ponytail, not higher; her forward arm (the arm on the viewer's right) is stretched out in front of her to the right at the height of her chest, almost straight and NOT longer than her rear arm, with the pink bow at its wrist, its open bare hand points to the right and its wrist is about twenty-five pixels to the right of the middle between her feet; the lilac sleeves follow the arms and stay closed at the wrists; the ribbon still lies behind her back, its two short ends hang down close to her hips; nothing covers her face, and there is a wide empty gap between her forward hand and her face; nothing is left in the place beside her hip where her rear hand was before; her head, face, eyes, hair and comb stay exactly as they are now, in exactly the same place"
+  },
+  "release": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    48,
+    28
+   ],
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：前手甩出去、後手往後收＝hit",
+   "room": "10,8,20,3",
+   "motion": "she has just thrown something forward with a sweep of her arm: her forward arm (the arm on the viewer's right) is stretched out completely STRAIGHT to the right at the height of her shoulder, its flat open hand points to the right with the fingers together, its wrist with the pink bow is about twenty-eight pixels to the right of the middle between her feet, the arm is NOT longer than her rear arm; her rear arm (the arm on the viewer's left) is swept back and down behind her, the elbow bent, its bare hand close behind her hip and not further to the left than her ponytail; she stands upright, her upper body does not move; the lilac sleeves follow the arms and stay closed at the wrists; the ribbon still lies behind her back, its two short ends hang down close to her hips; nothing covers her face; her head, face, eyes, hair and comb stay exactly as they are now, in exactly the same place"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  },
+  "turn": {
+   "take": 1,
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊：單腳轉圈，正面，裙襬張開（鏡像後也用在轉過去的那一格）",
+   "stand": {
+    "lift": 0,
+    "top": 84,
+    "x": 0,
+    "wide": 57
+   },
+   "motion": "She is in the middle of a fast turn on one foot, and her body is seen from the front as on the first figure. Squares are counted from her middle, the vertical line through the middle of her belt. She stands on the toes of ONE foot, straight under her middle: the heel is raised, only the front of that shoe touches the ground line, and the knee of that leg is softly bent under the skirt, so that her belt and the top of her head are exactly as high above the ground line as on the first figure, NOT higher. The other leg is bent and its foot rests against the side of the standing knee. The turn has thrown the long skirt open into a wide, even bell all round her: from the belt it slants out to both sides, its golden hem is a flat waving oval that reaches about 23 squares to the left and about 23 squares to the right of her middle, about 20 squares above the ground line, and below the hem only the two lilac trouser legs, gathered at the ankles, and the shoes are seen. The lighter front panel of the skirt is seen a little to the right of her middle. Her trunk is upright. The arm on the viewer's left is raised in a round arch: its elbow is out to the side at the height of her eyes, and its open bare hand is a little to the left of the gold comb, at the height of the comb and NOT higher than the highest point of the first figure. The arm on the viewer's right is opened to the right at the height of her chest, softly bent, and its wrist with the pink bow is about 21 squares to the right of her middle.",
+   "swing": "the ponytail swings out behind her head to the left in one wide curve; the pink ribbon stays at her waist and its two loose ends stand out from there, one to the left and one to the right",
+   "detail": [
+    "nothing covers her face, and there is a wide empty gap between each arm and her face",
+    "the raised arm is in front of the ponytail and is seen whole, from the shoulder to the fingertips",
+    "there are only two arms, two legs and one ponytail, and there is no third figure",
+    "no hand, no hair and no ribbon is further than 26 squares to the left of her middle"
+   ]
+  },
+  "back": {
+   "take": 1,
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊：單腳轉圈，背面（鏡像後用兩次）",
+   "stand": {
+    "lift": 0,
+    "top": 80,
+    "x": 0,
+    "wide": 56,
+    "head": false
+   },
+   "identity": "she is seen from behind and no face, no eye and no forehead gem is seen, with the same chestnut-brown hair in its high ponytail with the gold comb",
+   "motion": "She is in the middle of a fast turn on one foot, and she is seen FROM BEHIND: we see the back of her head, her back and the back of her skirt, and NO face at all. Squares are counted from her middle, the vertical line through the middle of her belt. She stands on the toes of ONE foot, straight under her middle: the heel is raised, only the front of that shoe touches the ground line, and the knee of that leg is softly bent under the skirt, so that her belt and the top of her head are exactly as high above the ground line as on the first figure, NOT higher. The other leg is bent and its foot rests against the side of the standing knee. The turn has thrown the long skirt open into a wide, even bell all round her: from the belt it slants out to both sides, its golden hem is a flat waving oval that reaches about 23 squares to the left and about 23 squares to the right of her middle, about 20 squares above the ground line, and below the hem only the two lilac trouser legs, gathered at the ankles, and the shoes are seen. The back of the skirt is plain violet with folds, without the lighter front panel. Her trunk is upright, the back of the bodice is closed, plain violet cloth up to the neck with a thin gold edge, and the belt is a plain gold band without a clasp. The arm on the viewer's left is raised in a round arch: its elbow is out to the side at the height of her ears, and its open bare hand is beside the top of her head, at the height of the gold comb and NOT higher than the highest point of the first figure. The arm on the viewer's right is opened to the right at the height of her shoulder blades, softly bent, and its wrist with the pink bow is about 21 squares to the right of her middle. Her head is as large as on the first figure, covered by the same chestnut-brown hair, with the gold comb at the root of the ponytail",
+   "swing": "the ponytail falls from the comb over the back of her head and swings out to the left behind the raised arm in one wide curve; the pink ribbon runs across her back from one arm to the other, and its two loose ends stand out from there, one to the left and one to the right",
+   "detail": [
+    "there are only two arms, two legs and one ponytail, and there is no third figure",
+    "no hand, no hair and no ribbon is further than 26 squares to the left of her middle"
+   ]
+  },
+  "knee": {
+   "take": 1,
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊：預備，抬膝、雙手舉過頭",
+   "stand": {
+    "lift": 0,
+    "top": 84,
+    "x": -1.5,
+    "wide": 53
+   },
+   "motion": "The moment before a turn, she balances on one leg. Squares are counted from her middle, the vertical line through the middle of her belt. The foot on the viewer's left stands under her middle on the ground line flat, and that leg is straight, so that her belt and the top of her head are as high above the ground line as on the first figure. Her other knee (on the viewer's right) is lifted in front of her to the right, almost as high as her belt and about 18 squares to the right of her middle; the shin hangs down from it, a little back towards the standing leg, and the toe points down, about 12 squares above the ground line. The skirt lies over the lifted thigh and falls from it, and its rear part hangs down behind the standing leg to the ankle. Her trunk is upright. BOTH arms are raised in one wide, open arch around her head: each elbow is out to the side at the height of her eyes, about 18 squares from her middle, and the forearms curve up and a little inwards. The two open bare hands end beside the top of her head, one on each side of it: the hand on the viewer's left is in FRONT of the ponytail and is seen whole, the hand on the viewer's right has empty space between it and her hair. Their fingertips are as high as the gold comb, NOT higher than the highest point of the first figure",
+   "swing": "the ponytail hangs down behind her as on the first figure; the pink ribbon lies behind her back as on the first figure, and its two loose ends swing only a little out beside her hips, no further out than her elbows",
+   "detail": [
+    "nothing covers her face, and there is a wide empty gap between each arm and her face",
+    "there are only two arms, two legs and one ponytail, and there is no third figure",
+    "no hand, no hair and no ribbon is further than 26 squares to the left of her middle"
+   ]
+  },
+  "throw": {
+   "take": 1,
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊：甩開手臂、後腳往後伸＝hit（綢帶由特效畫）",
+   "stand": {
+    "lift": 0,
+    "top": 80,
+    "x": -3,
+    "wide": 65
+   },
+   "motion": "The end of her dance: she has come out of the turn and flings one arm out in a held final pose. Squares are counted from her middle, the vertical line through the middle of her belt. Her weight is on the leg on the viewer's right, its knee bent, its foot flat on the ground line, the toe about 7 squares to the right of her middle. The other leg is stretched out behind her to the left, and only its toe touches the ground line, about 24 squares to the left of her middle. It is a light, upright dance step and NOT a deep lunge: the bent knee lowers her whole body, her head too, by only three squares. The long skirt still swings back to the left, its hem reaches from the rear shin to the front ankle, and the lilac trouser leg is seen between the hem and the rear shoe. Her trunk is upright and proud. The arm on the viewer's right is stretched out to the right at the height of her chest, almost straight and NOT longer than her other arm, its wrist with the pink bow about 22 squares to the right of her middle, its open bare hand pointing to the right with the palm up. The arm on the viewer's left is stretched out behind her to the left and up, its elbow softly bent, its open bare hand as high as her eyes, above the toe of the rear foot or only a little further out, about 29 squares to the left of her middle; the wrist of this arm has only its gold band, and no pink bow",
+   "swing": "the ponytail and the loose ends of the pink ribbon swing out behind her to the left, the ponytail above the rear arm and the ribbon below it; they do not cover that arm, and their tips are no further out than the rear hand",
+   "detail": [
+    "nothing covers her face, and there is a wide empty gap between each arm and her face",
+    "there are only two arms, two legs and one ponytail, and there is no third figure",
+    "no part of the second figure is further than 30 squares to the left of her middle"
+   ]
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "14,16,34,8"
+   },
+   "jumpOk": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     10
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60,
+     "emitter": [
+      27,
+      44
+     ]
+    },
+    {
+     "pose": "dance-dip",
+     "ms": 70
+    },
+    {
+     "pose": "dance-knee",
+     "ms": 90
+    },
+    {
+     "pose": "dance-knee-up",
+     "ms": 112,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "dance-turn-left",
+     "ms": 67
+    },
+    {
+     "pose": "dance-back-left",
+     "ms": 67
+    },
+    {
+     "pose": "dance-back",
+     "ms": 67
+    },
+    {
+     "pose": "dance-turn",
+     "ms": 67
+    },
+    {
+     "pose": "dance-throw",
+     "ms": 220,
+     "event": "hit"
+    },
+    {
+     "pose": "dance-hold",
+     "ms": 170
+    },
+    {
+     "pose": "dance-dip-back",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80,
+     "emitter": [
+      27,
+      44
+     ]
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

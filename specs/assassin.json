@@ -1,0 +1,224 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "assassin",
+ "side": "player",
+ "facing": "right",
+ "type": "melee",
+ "walks": false,
+ "subject": "a slim young assassin with short tousled dark plum-violet hair, a thin braid with a violet tassel, a dark grey scarf, a charcoal-grey leather coat with gold edges and pointed tails with a violet lining, holding one short straight steel dagger in each hand",
+ "key": "green",
+ "promptLog": "requests/assassin-index-pending.json",
+ "design": {
+  "spec": "art/specs/assassin.json",
+  "ref": "art/refs/assassin-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "take": 1,
+  "request": "art/pixel/assassin-ask-h83",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/necromancer/necromancer.png",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the small tuft on top of the hair to the soles and about {columns} squares wide, the top of the hair of the second figure lies on the same horizontal line as the top of the hair of the first figure, NOTHING of the second figure lies in the upper third of the picture, and his head from the top of the hair to the chin is about 22 squares tall",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible to the left and to the right of the long middle lock, and each eye is at least TWO squares tall: a violet pupil two squares tall with one square of eye white beside it, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; the mouth and the chin are free, there is no mask; no lock of hair and no part of the outline crosses a pupil.",
+   "more": "The hair has the dark plum violet of the SECOND image and is never pure black: exactly three clearly different violets, a very dark violet in the gaps between the locks, a medium plum on the locks and a light grey-violet as a band of sheen across the fringe, so that the single locks can be told apart. The leather coat is charcoal GREY in three clear steps and never pure black, the trousers are at least ONE clear step lighter than the coat, and the violet lining is seen as solid violet patches at least THREE squares wide. The belt buckle is ONE round ring in a very pale gold, at least FOUR squares wide and clearly lighter than the belt around it. EACH of the two daggers is one straight unbroken blade TWO squares wide, one square nearly white and one square pale grey, with a gold crossguard at least FOUR squares wide; one dark line, one square wide, separates each hand from the coat behind it. In ONE place the second figure is narrower than the first figure: the braid with its violet tassel hangs close to the back and ends about TWO squares nearer to the body than on the first figure."
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same fair face without a mask, with the same two open violet eyes, the same tousled dark plum-violet hair with its long middle lock and the small tuft on top",
+  "weapon": {
+   "noun": "pair of daggers",
+   "design": "two equal short straight daggers, one in each hand, each with a narrow double-edged blade of pale steel, a small gold crossguard, a short dark brown grip and a round gold pommel",
+   "lengthCells": 21,
+   "lengthFrom": "each pommel",
+   "heldIn": "his two hands, one dagger in each"
+  },
+  "keep": [
+   "the scarf, the tied tuft of hair and the thin braid with its violet tassel keep their design, their size and their place",
+   "the belt, the front panel, the coat tails, the trousers and both boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no third dagger, no sword, no mask, no hood, no third arm and no second figure is added anywhere",
+  "noEffects": "there is no glow, no light, no smoke, no shadow, no slash line, no motion lines, no sparkles and no particles anywhere"
+ },
+ "poses": {
+  "dash": {
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "攻擊：衝過去（windup 前傾）"
+  },
+  "windup": {
+   "take": 1,
+   "given": true,
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：兩臂張開蓄力",
+   "room": "16,10,16,3",
+   "motion": "he winds up for a double cut with both arms OPEN: his forward arm (the arm on the viewer's right) is raised and strongly BENT, its elbow about seventeen pixels to the right of the middle between his feet and as high as the middle of his chest, its fist straight above that elbow, about twenty pixels to the right of the middle between his feet and as high as his scarf, and its dagger points steeply UP and only a little to the right, its point a little lower than the top of his hair; between this dagger and his face there is a wide clear empty gap, and nothing of this arm or its dagger is further than twenty-seven pixels to the right of the middle between his feet; his rear arm (the arm on the viewer's left) is stretched out to the LEFT and a little down, its fist about twenty-four pixels to the left of the middle between his feet and as high as the lower edge of his chest, and its dagger points UP and to the left; the braid and its tassel are seen above that arm and are not covered; between the two arms his chest and his whole face are free, nothing covers them; nothing is left in the places beside his hips where the hands and the daggers were before; his head, face, eyes and hair stay exactly as they are now, in exactly the same place"
+  },
+  "strike": {
+   "take": 1,
+   "given": true,
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：兩刀一上一下往前合攏、不相碰＝hit（交叉的刀光由特效畫）",
+   "room": "8,8,30,3",
+   "motion": "his double cut lands on an enemy who stands in front of him at the right: BOTH arms reach FORWARD to the right, one above the other, and the two blades close in on the enemy from above and from below like a pair of jaws: the hand of his forward arm (the arm on the viewer's right) is the UPPER one, as high as his scarf, about twenty-five pixels to the right of the middle between his feet, and its dagger points to the right and a little DOWN, at about seventeen degrees, its point about forty-five pixels to the right of the middle between his feet; the hand of his rear arm (the arm on the viewer's left), which reaches across in front of his chest, is the LOWER one, as high as the lower edge of his chest, about fourteen pixels to the right of the middle between his feet and so clearly nearer to his body than the upper hand, because this arm keeps its natural length, and its dagger points to the right and a little UP, at about twelve degrees, its point about thirty-five pixels to the right of the middle between his feet; the two blades do NOT cross and do NOT touch, there is a clear gap of empty background between them along their whole length, about six pixels at the point of the lower one; both whole blades and both points are clearly visible against the empty background; neither a hand nor a blade covers his face; nothing is left in the places beside his hips where the hands and the daggers were before; his head, face, eyes and hair stay exactly as they are now, in exactly the same place"
+  },
+  "follow": {
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "攻擊：收勢，兩手往下帶"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "18,10,32,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "dash",
+     "ms": 120
+    },
+    {
+     "pose": "windup",
+     "ms": 200
+    },
+    {
+     "pose": "strike",
+     "ms": 120,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 160
+    },
+    {
+     "pose": "master",
+     "ms": 100
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

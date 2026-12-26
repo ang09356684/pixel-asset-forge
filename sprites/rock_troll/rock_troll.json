@@ -1,0 +1,180 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "rock_troll",
+ "size": [
+  64,
+  84
+ ],
+ "cells": 3242,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#18140f",
+  "#1e1812",
+  "#231e15",
+  "#2a2418",
+  "#322a1c",
+  "#34302c",
+  "#393022",
+  "#393419",
+  "#403526",
+  "#45401c",
+  "#463b2b",
+  "#4c402f",
+  "#504620",
+  "#524635",
+  "#584c3a",
+  "#584e1c",
+  "#5e5822",
+  "#5f523d",
+  "#645742",
+  "#664f18",
+  "#6a5d48",
+  "#6c6427",
+  "#71624c",
+  "#796b53",
+  "#7c7228",
+  "#807058",
+  "#867762",
+  "#867828",
+  "#8c7d66",
+  "#8e883a",
+  "#907e48",
+  "#968670",
+  "#9c914e",
+  "#9e8e76",
+  "#9f9b3a",
+  "#a49680",
+  "#a69670",
+  "#ac9d88",
+  "#b7a685",
+  "#b8a892",
+  "#bba963",
+  "#c0b19b",
+  "#c2b660",
+  "#c9b9a3",
+  "#d2c2ac",
+  "#daccb4",
+  "#e7dac0"
+ ],
+ "feet": {
+  "middle": 47.0,
+  "row": 83
+ },
+ "anchor": [
+  33.0,
+  84
+ ],
+ "key": "blue",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   6.5,
+   6.5
+  ],
+  "lattice": {
+   "cell": 6.5,
+   "offset": [
+    -0.5,
+    0.0
+   ],
+   "equal": 3357,
+   "cells": 3370,
+   "share": 0.9961
+  },
+  "ownLattice": {
+   "shift": [
+    0.5,
+    0.0
+   ],
+   "flat": 15792,
+   "flatUnshifted": 15696,
+   "cells": 15872
+  },
+  "key": [
+   0,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 1,
+   "bareCells": 21,
+   "lineCellsAdded": 33,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 0.9961,
+ "heightRows": 75,
+ "masterHeightRows": 76,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/rock_troll-redraw-take3-onkey.png",
+  "sha256": "7bc0340cb46e1e2e143f2668f18b1c8db9dc2f6852d65182e355309ea4823674"
+ },
+ "files": {
+  "sprite": "rock_troll.png",
+  "how": "rock_troll-how.png",
+  "review": "rock_troll-review.png",
+  "grounds": "rock_troll-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   64,
+   84
+  ],
+  "colours": 21,
+  "targetHeight": 84,
+  "heightAsked": 84,
+  "heightMade": 84,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  47.5,
+  84
+ ],
+ "anchorNote": "set by requests/rock_troll-anchor.py: midway between the two feet (the reader takes the rear one)",
+ "eye": {
+  "cell": [
+   22,
+   12
+  ],
+  "colour": [
+   252,
+   244,
+   235
+  ],
+  "from": "art/inbox/rock_troll-redraw-take3.png"
+ }
+}

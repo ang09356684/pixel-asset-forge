@@ -1,0 +1,35 @@
+{
+  "name": "dark_nun",
+  "subject": "a dark nun, an adult woman standing on the ground, full body",
+  "identity": "a slender adult woman with a slightly large head, the figure from the top of the veil to the hem NOT more than four and a half heads tall; a pale porcelain face, a calm cold expression, two clearly visible dark-red eyes with a small light glint and a small closed dark-red mouth; short silver-white fringe that ends ABOVE her eyebrows so that both eyes stay free, one thin silver-white strand beside each cheek and one long thick lock of the same silver-white hair lying on the front of her chest; a black nun's veil that covers the top and the back of her head, with a thin gold edge around the face, falling down behind her back to the height of her hips with a few torn ragged ends; behind the veil stands a solid GOLD METAL halo headpiece: one thick half ring like a tiara with five short thick pointed gold spikes, the middle spike the longest, rising only a little above the veil (about one third of the height of her head), plain polished metal that does not shine or glow; a high-collared long black habit that reaches the ground, with a gold brooch at the collar, gold trim at the shoulders and cuffs, a gold chain belt and two long gold borders running from the belt down to the hem, wide sleeves lined with dark red, dark-red lining visible where the skirt opens at the side; the black cloth is painted as charcoal with clearly lighter cool violet-grey folds, so that the arms, the waist and the skirt can be told apart; the weapon is one plain solid gold cross on a long straight handle: a simple Latin cross with a short crossbar near its top and one long thin straight gold handle below the crossbar, all one piece, about as long as one third of her height",
+  "pose": "standing upright and calm, the hem of the habit resting flat on the ground, the body turned three-quarters toward the left; her forward arm (the arm on the viewer's left) is bent a little and held out in front of her at the height of her hips, a little below the belt, and that hand grips the long handle of the cross in its lower third; the cross stands perfectly UPRIGHT in the empty space in front of her, with the crossbar and the top of the cross at the height of her chest, clearly LOWER than her chin, and with a clear empty gap between the cross and her body; the WHOLE cross is visible from its top to the lower end of its handle, with nothing covering it but her fingers; her other arm (on the viewer's right) hangs relaxed at her side with an empty hand; the veil and the skirt hang down close behind her and spread only a little to the right; the figure is clearly TALLER than it is wide, and the highest point of the picture is the middle spike of the halo",
+  "recap": "pale dark nun with silver-white fringe and dark-red eyes, a black veil, a solid gold metal half-ring halo with five short spikes, a long black habit with gold trim and dark-red lining, and one plain gold cross on a long straight handle held upright in her forward hand",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "identity_ref": {
+    "path": "../refs/dark_nun-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky; only her cross is held differently from the pose described below, and it has a small chain that is NOT wanted)",
+    "copy": "face, silver-white fringe and lock of hair, veil, gold spiked halo, body proportions, black habit with gold trim, dark-red lining and colours"
+  },
+  "opaque_parts": "the halo and its spikes, the hair, the torn veil ends and the cross",
+  "extra_bans": [
+    "magic circle",
+    "glow, aura, light rays or shine, also not on the halo, the cross, the eyes or the hands",
+    "flames, smoke, mist, sparkles or particles",
+    "flying object, orb or projectile",
+    "chain, rosary, beads or pendant on the cross",
+    "second cross or other weapon",
+    "book",
+    "gem or crystal on the cross",
+    "third arm or extra hand",
+    "wings",
+    "ground, grass or base under the hem",
+    "blood",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

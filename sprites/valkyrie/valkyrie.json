@@ -1,0 +1,185 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "valkyrie",
+ "size": [
+  69,
+  84
+ ],
+ "cells": 3087,
+ "colours": 64,
+ "palette": [
+  "#1e130f",
+  "#1e3a43",
+  "#214854",
+  "#25525c",
+  "#31170c",
+  "#33180f",
+  "#38626a",
+  "#443738",
+  "#476175",
+  "#4a777a",
+  "#4f454c",
+  "#4f8180",
+  "#554b51",
+  "#566b7d",
+  "#583d2e",
+  "#60869c",
+  "#6a302d",
+  "#6c432c",
+  "#6e6972",
+  "#74492e",
+  "#76523d",
+  "#7d4f31",
+  "#807b84",
+  "#816657",
+  "#878390",
+  "#88b2c6",
+  "#8a3839",
+  "#8b93a5",
+  "#8f5d37",
+  "#943f3e",
+  "#969ba9",
+  "#974c1d",
+  "#9c877e",
+  "#9f6a37",
+  "#a74e49",
+  "#a86153",
+  "#b37156",
+  "#b3adb3",
+  "#b9813c",
+  "#bcb6ba",
+  "#be5c4f",
+  "#c28a40",
+  "#c46454",
+  "#cdc5c0",
+  "#ce6e5a",
+  "#cf9845",
+  "#d5d0c8",
+  "#daa341",
+  "#e08265",
+  "#e2ae4c",
+  "#e3dad0",
+  "#e4660a",
+  "#ecbc57",
+  "#ecf1f8",
+  "#ed8a68",
+  "#f3a680",
+  "#f7bd94",
+  "#fac79f",
+  "#faf3e0",
+  "#fcd672",
+  "#fdfdfc",
+  "#ffc222",
+  "#ffe3c2",
+  "#ffe48d"
+ ],
+ "feet": {
+  "middle": 28.0,
+  "row": 81
+ },
+ "anchor": [
+  28.5,
+  82
+ ],
+ "key": "magenta",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2777,
+   "cells": 2777,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 15705,
+   "flatUnshifted": 15705,
+   "cells": 15744
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 0,
+   "bareCells": 368,
+   "lineCellsAdded": 369,
+   "closed": true,
+   "offset": [
+    1,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 82,
+ "masterHeightRows": 81,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/valkyrie-redraw-take3-onkey.png",
+  "sha256": "c79008682e65f5da3bb2037e650747eede62e62282ed3541606ea30ec5c94209"
+ },
+ "files": {
+  "sprite": "valkyrie.png",
+  "how": "valkyrie-how.png",
+  "review": "valkyrie-review.png",
+  "grounds": "valkyrie-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   65,
+   82
+  ],
+  "colours": 31,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 82,
+  "lowered": []
+ },
+ "fixedBy": "requests/valkyrie-fix_master.py: eyes, ear, slit in the hair, V on the breastplate, far hand, boots, hem, cutting edge",
+ "anchorFromFeet": [
+  28.5,
+  82
+ ],
+ "anchorNote": "midway between the outer edges of the two feet (tools/anchor_feet.py); the reader takes the rear one"
+}

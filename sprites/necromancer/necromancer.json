@@ -1,0 +1,164 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "necromancer",
+ "size": [
+  74,
+  83
+ ],
+ "cells": 3098,
+ "colours": 48,
+ "palette": [
+  "#100d0e",
+  "#121011",
+  "#171515",
+  "#1e1b1c",
+  "#282426",
+  "#342138",
+  "#352c2d",
+  "#382859",
+  "#3b2840",
+  "#3d3737",
+  "#3f3849",
+  "#473b3a",
+  "#4b2b52",
+  "#4b423f",
+  "#56335e",
+  "#573783",
+  "#5f473b",
+  "#653c71",
+  "#693f75",
+  "#6a5e64",
+  "#6f4e36",
+  "#766d7a",
+  "#7a563c",
+  "#7b747f",
+  "#846144",
+  "#89736c",
+  "#938991",
+  "#987048",
+  "#a08870",
+  "#a2784c",
+  "#a2999d",
+  "#aa8051",
+  "#b09e80",
+  "#b1abab",
+  "#b58c5b",
+  "#b88c84",
+  "#b8ab8b",
+  "#c09762",
+  "#c4bfbd",
+  "#c89e92",
+  "#c8b59a",
+  "#d2cecb",
+  "#d7d3d0",
+  "#d8c8a9",
+  "#debbac",
+  "#e5d7ba",
+  "#f3decc",
+  "#faf5eb"
+ ],
+ "feet": {
+  "middle": 23.5,
+  "row": 82
+ },
+ "anchor": [
+  36.0,
+  83
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -1.0,
+    1.0
+   ],
+   "equal": 3180,
+   "cells": 3180,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.5,
+    -0.5
+   ],
+   "flat": 14715,
+   "flatUnshifted": 14716,
+   "cells": 14720
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    16,
+    13,
+    14
+   ],
+   "specks": 17,
+   "bareCells": 35,
+   "lineCellsAdded": 42,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 83,
+ "masterHeightRows": 82,
+ "solesBelowMasters": -0.04,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/necromancer-redraw-take1-onkey.png",
+  "sha256": "e50fa9645aad869c3426e228583881a869be16e1ff8544a2e77be20162caa03f"
+ },
+ "files": {
+  "sprite": "necromancer.png",
+  "how": "necromancer-how.png",
+  "review": "necromancer-review.png",
+  "grounds": "necromancer-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   73,
+   83
+  ],
+  "colours": 16,
+  "targetHeight": 84,
+  "heightAsked": 84,
+  "heightMade": 83,
+  "lowered": []
+ },
+ "anchorNote": "feet anchor set by hand (12/22): the reader took the rear foot only (x 24) because the front foot stands 2 rows higher; 36 = the middle of both feet (rear 20-27, front 42-53), y = the ground under the rear foot"
+}

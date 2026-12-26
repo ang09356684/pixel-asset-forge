@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "assassin-idle-blink",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  30,
+  81
+ ],
+ "size": [
+  62,
+  82
+ ],
+ "cells": 2151,
+ "madeFrom": "sprites/assassin/assassin.png by requests/assassin-lean.json"
+}

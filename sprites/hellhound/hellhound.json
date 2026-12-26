@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "hellhound",
+ "size": [
+  77,
+  72
+ ],
+ "cells": 2877,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#120e0d",
+  "#201513",
+  "#251c1a",
+  "#2c2220",
+  "#332a28",
+  "#363130",
+  "#38100d",
+  "#403634",
+  "#45130f",
+  "#4a4040",
+  "#511610",
+  "#53322e",
+  "#534a4a",
+  "#5f160f",
+  "#655754",
+  "#6f160e",
+  "#703c34",
+  "#73615e",
+  "#742218",
+  "#767576",
+  "#7b4c41",
+  "#83392d",
+  "#84675d",
+  "#851207",
+  "#8e7469",
+  "#941b0c",
+  "#9d3726",
+  "#a81806",
+  "#ab6e5a",
+  "#ba7e64",
+  "#be3311",
+  "#c11404",
+  "#c25439",
+  "#c66f57",
+  "#d61601",
+  "#d8390b",
+  "#d8581e",
+  "#e56b45",
+  "#ea2a00",
+  "#f34101",
+  "#f86004",
+  "#fd6e06",
+  "#fe8306",
+  "#fea207",
+  "#fecc17",
+  "#fee426",
+  "#ffb40a"
+ ],
+ "feet": {
+  "middle": 40.0,
+  "row": 70
+ },
+ "anchor": [
+  39.5,
+  72
+ ],
+ "key": "blue",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    0.05,
+    0.1
+   ],
+   "equal": 2945,
+   "cells": 2945,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 14462,
+   "flatUnshifted": 14462,
+   "cells": 14464
+  },
+  "key": [
+   0,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 11,
+   "bareCells": 24,
+   "lineCellsAdded": 28,
+   "closed": true,
+   "offset": [
+    0,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 67,
+ "masterHeightRows": 67,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/hellhound-redraw-take2-onkey.png",
+  "sha256": "ceb90cb332e1fa877b3dd3d683d31ebead0a5505f6a8dd3703c521a666a89b85"
+ },
+ "files": {
+  "sprite": "hellhound.png",
+  "how": "hellhound-how.png",
+  "review": "hellhound-review.png",
+  "grounds": "hellhound-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   75,
+   70
+  ],
+  "colours": 25,
+  "targetHeight": 72,
+  "heightAsked": 72,
+  "heightMade": 70,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  40.5,
+  71
+ ],
+ "anchorNote": "set by requests/hellhound-anchor.py: midway between the front and the hind paws (the reader takes the lowest one)"
+}

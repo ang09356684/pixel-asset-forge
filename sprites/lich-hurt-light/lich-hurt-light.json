@@ -1,0 +1,24 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/lich-fix_poses.py",
+ "kind": "pose",
+ "name": "lich-hurt-light",
+ "masterAt": [
+  -1,
+  0
+ ],
+ "anchor": [
+  22.0,
+  76
+ ],
+ "size": [
+  46,
+  76
+ ],
+ "cells": 1969,
+ "colours": 28,
+ "handFix": {
+  "script": "requests/lich-fix_poses.py",
+  "what": "made from the master: head 3, chest 2-1 to the right, eyes dark"
+ }
+}

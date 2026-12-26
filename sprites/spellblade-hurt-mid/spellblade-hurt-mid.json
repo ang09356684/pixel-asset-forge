@@ -1,0 +1,145 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "spellblade-hurt",
+ "size": [
+  63,
+  80
+ ],
+ "cells": 2464,
+ "colours": 54,
+ "palette": [
+  "#121015",
+  "#17161b",
+  "#1c1a20",
+  "#1c263f",
+  "#1e2a44",
+  "#293952",
+  "#2b3e61",
+  "#324a73",
+  "#3a2925",
+  "#456894",
+  "#494e62",
+  "#4a709d",
+  "#50576c",
+  "#565c70",
+  "#583427",
+  "#59493e",
+  "#5c88bc",
+  "#666c7e",
+  "#6a402b",
+  "#6ca2d2",
+  "#75482e",
+  "#777d8b",
+  "#83685c",
+  "#868f9a",
+  "#905836",
+  "#979ca9",
+  "#9e643c",
+  "#a3403e",
+  "#a3413e",
+  "#a54240",
+  "#a5433e",
+  "#aa7041",
+  "#ac8e70",
+  "#b0afb0",
+  "#c08850",
+  "#c1bfbd",
+  "#c4a688",
+  "#c8ae90",
+  "#c9c8c6",
+  "#cd9651",
+  "#daa45e",
+  "#dadad5",
+  "#e79e78",
+  "#e8b666",
+  "#ea7d68",
+  "#eb7c68",
+  "#eb816c",
+  "#eb826c",
+  "#f3f4f3",
+  "#f4c676",
+  "#faf3de",
+  "#fdd688",
+  "#feddb6",
+  "#fef2cf"
+ ],
+ "feet": {
+  "middle": 43.0,
+  "row": 78
+ },
+ "anchor": [
+  43.5,
+  79
+ ],
+ "change": "she flinches from a hit coming from the right (the side she faces): her head is thrown back, her eyes are shut tight, her mouth is open, her shoulders hunch up, her upper body and head lean back toward the left edge of the picture, and her knees bend a little; the sword stays lowered in her rear hand (the hand on the viewer's left), pointing down and back exactly as it is held now; her feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "lattice": {
+  "cell": 22.0,
+  "offset": [
+   0.5,
+   -0.5
+  ],
+  "equal": 1319,
+  "cells": 2454,
+  "share": 0.5375
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 1342,
+  "cellsTaken": 1030,
+  "newCells": 200,
+  "cellsEmptied": 198
+ },
+ "masterCellsKept": 1626,
+ "masterCells": 2454,
+ "masterKeptShare": 0.6626,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   18,
+   16,
+   21
+  ],
+  "specks": 4,
+  "bareCells": 8,
+  "lineCellsAdded": 12,
+  "closed": true,
+  "offset": [
+   0,
+   1
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/spellblade-hurt-take2.jpg",
+  "sha256": "1fb47916753e388131518b697353b0fd44a8557e969585040c9871693d09047a"
+ },
+ "files": {
+  "sprite": "spellblade-hurt.png",
+  "review": "spellblade-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

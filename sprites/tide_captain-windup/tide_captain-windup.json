@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/tide_captain-fix_attack.py",
+ "kind": "pose",
+ "name": "tide_captain-windup",
+ "masterAt": [
+  1,
+  12
+ ],
+ "anchor": [
+  28.0,
+  83
+ ],
+ "size": [
+  43,
+  84
+ ],
+ "cells": 1827,
+ "madeFrom": "read picture take 1, unchanged"
+}

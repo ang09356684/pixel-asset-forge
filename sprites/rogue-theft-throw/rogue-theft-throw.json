@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/rogue-fix_steal.py",
+ "kind": "pose",
+ "name": "rogue-theft-throw",
+ "masterAt": [
+  -1,
+  -13
+ ],
+ "anchor": [
+  26.0,
+  73
+ ],
+ "size": [
+  83,
+  73
+ ],
+ "cells": 2278,
+ "madeFrom": "throw, take 1, without the scarf end, the rear leg 5 and the arm 4 columns shorter"
+}

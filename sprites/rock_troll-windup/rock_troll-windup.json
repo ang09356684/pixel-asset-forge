@@ -1,0 +1,148 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "rock_troll-windup",
+ "size": [
+  69,
+  84
+ ],
+ "cells": 3357,
+ "colours": 50,
+ "palette": [
+  "#000000",
+  "#010101",
+  "#18140f",
+  "#1e1812",
+  "#231e15",
+  "#2a2418",
+  "#322a1c",
+  "#34302c",
+  "#393022",
+  "#393419",
+  "#403526",
+  "#45401c",
+  "#463b2b",
+  "#4c402f",
+  "#504620",
+  "#524635",
+  "#584c3a",
+  "#584e1c",
+  "#5e5822",
+  "#5f523d",
+  "#645742",
+  "#664f18",
+  "#6a5d48",
+  "#6c6427",
+  "#71624c",
+  "#796b53",
+  "#7c7228",
+  "#807058",
+  "#867762",
+  "#867828",
+  "#8c7d66",
+  "#8e883a",
+  "#907e48",
+  "#968670",
+  "#9c914e",
+  "#9e8e76",
+  "#9f9b3a",
+  "#a49680",
+  "#a69670",
+  "#ac9d88",
+  "#b7a685",
+  "#b8a892",
+  "#bba963",
+  "#c0b19b",
+  "#c2b660",
+  "#c9b9a3",
+  "#d2c2ac",
+  "#daccb4",
+  "#e7dac0",
+  "#fcf4eb"
+ ],
+ "feet": {
+  "middle": 52.0,
+  "row": 83
+ },
+ "anchor": [
+  36.0,
+  84
+ ],
+ "change": "he holds his stone fist up beside his face, ready for a punch: his upper body and his head lean BACK a very little, so that his whole head moves from where it is now about 2 squares to the RIGHT; his forward arm (the arm on the viewer's left) is bent sharply: the elbow is in front of his chest, about as high as his chin, and the forearm stands straight UP in the empty space to the left of his face; the forward hand is closed to a fist, and the middle of the fist moves from where the middle of that hand is now straight UP by about 43 squares, so that it is beside his brow, to the left of it, its top only a very little higher than the top of his bald head; there is a small empty gap between the fist and the forearm on one side and his brow and nose on the other side; nothing covers his eye, his nose, his mouth or his chin; the fist is beside the head, NOT over the top of the head; the arm does not grow: from the shoulder to the knuckles it is exactly as long as it is now, about 30 squares, never longer, and just as thick; the fist is about 12 squares wide; his mouth stays closed and his brow is lowered; the place in front of his front thigh where the forward forearm and hand were before is now empty background, and nobody and nothing else is in the picture; both hands stay empty; a closed fist is one big block of stone with four thick fingers and a thumb; his other arm (on the viewer's right) with its great shoulder boulder hangs at his side exactly where it is now; every boulder keeps its shape, its size and its place on the body, and the moss stays in the same few patches; both legs and both stone feet stay exactly as they are now, in exactly the same place; no weapon, no rock in the hand, no third arm, no extra hand, no horns and no clothes are added anywhere; he keeps facing left with the same bald cracked stone head with the same heavy brow, the same small pale eye, the same wide closed mouth and the same massive chin; there is no trail, no flying stones, no dust, no cracks in the ground, no glow and no particles anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  3,
+  0
+ ],
+ "lattice": {
+  "cell": 10.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2880,
+  "cells": 3242,
+  "share": 0.8883
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2886,
+  "cellsTaken": 751,
+  "newCells": 401,
+  "cellsEmptied": 287,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2892,
+ "masterCells": 3242,
+ "masterKeptShare": 0.892,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 0,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/rock_troll-windup-take1-onkey.png",
+  "sha256": "1ba08544c9ca352d46ab770133f26abaee4ae46c1161d209297d43933c6bba93"
+ },
+ "files": {
+  "sprite": "rock_troll-windup.png",
+  "review": "rock_troll-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "fixed": {
+  "tool": "requests/rock_troll-fix_poses.py",
+  "from": "art/pixel/rock_troll-windup-g1",
+  "leanTop": 2,
+  "outlineCells": 1
+ }
+}

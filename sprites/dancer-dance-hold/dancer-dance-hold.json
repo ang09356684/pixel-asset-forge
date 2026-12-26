@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dancer-fix_dance.py",
+ "kind": "pose",
+ "name": "dancer-dance-hold",
+ "masterAt": [
+  1,
+  -4
+ ],
+ "anchor": [
+  26.0,
+  78
+ ],
+ "size": [
+  69,
+  79
+ ],
+ "cells": 2705,
+ "madeFrom": "throw, take 1, the body one row lower; 2 columns forward"
+}

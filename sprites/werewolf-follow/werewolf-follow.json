@@ -1,0 +1,152 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "werewolf-follow",
+ "size": [
+  72,
+  80
+ ],
+ "cells": 3021,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#020202",
+  "#030303",
+  "#131314",
+  "#181719",
+  "#1c1918",
+  "#212123",
+  "#271c17",
+  "#2a2b2e",
+  "#303033",
+  "#39241c",
+  "#3e3e41",
+  "#42281d",
+  "#431919",
+  "#454548",
+  "#4a1b1c",
+  "#4a4a4c",
+  "#4e3022",
+  "#525254",
+  "#563525",
+  "#582421",
+  "#622422",
+  "#633c29",
+  "#676667",
+  "#6c6c6c",
+  "#6f442e",
+  "#762523",
+  "#767573",
+  "#775f4a",
+  "#7b4e34",
+  "#7e2724",
+  "#8a8887",
+  "#8c5c3e",
+  "#8c7053",
+  "#976543",
+  "#979491",
+  "#a06e4b",
+  "#a28564",
+  "#a39e9a",
+  "#a49073",
+  "#ae7953",
+  "#b99b76",
+  "#bc8860",
+  "#cc9768",
+  "#ceb28b",
+  "#d0a375",
+  "#d5bc96",
+  "#ead2aa",
+  "#fab963"
+ ],
+ "feet": {
+  "middle": 60.5,
+  "row": 78
+ },
+ "anchor": [
+  61.0,
+  79
+ ],
+ "change": "he has just torn downward with his claws: his upper body and his head lean FORWARD a little toward the left; his forward arm (the arm on the viewer's left) is stretched forward and DOWN toward the lower left, so that the hand is in the empty space to the left of his front knee, clearly lower than his belt, with the four claws half closed and pointing down; the lowest claw is as high as his front knee, never lower, and the hand is to the left of the toes of his front foot by about the length of the hand with its claws; the arm does not grow: from the shoulder to the tips of the claws it is only as long as the distance from the tips of his ears down to his belt buckle; his jaws are CLOSED on his bared fangs in a snarl; both hands stay empty, with four long curved pale claws on each; his other arm (on the viewer's right) with its plate bracer hangs at his side exactly where it is now; the bushy tail hangs DOWN behind him exactly where it is now and never reaches farther to the right; the crossed chest straps keep their design and move with the chest; the belt with its round buckle, the torn dark red cloth, both legs and both wolf feet stay exactly as they are now, in exactly the same place; no weapon, no third arm, no extra hand, no second tail and no armour is added anywhere; he keeps facing left with the same grey wolf head with the same black nose, the same amber eye, the same two pointed ears and the same shaggy dark mane; there is no claw trail, no slash, no blood splash, no dust, no glow and no particles anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  5,
+  0
+ ],
+ "lattice": {
+  "cell": 22.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "equal": 2634,
+  "cells": 2922,
+  "share": 0.9014
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2635,
+  "cellsTaken": 460,
+  "newCells": 180,
+  "cellsEmptied": 85,
+  "extraGroups": [
+   {
+    "cells": 45,
+    "emptied": 0,
+    "box": [
+     32,
+     22,
+     43,
+     32
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2643,
+ "masterCells": 2922,
+ "masterKeptShare": 0.9045,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 4,
+  "bareCells": 5,
+  "lineCellsAdded": 8,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/werewolf-follow-take1-onkey.png",
+  "sha256": "8e2b1d81892531bcfcf1d09f0933bd3332a2a34b1d0d6d3ba01f96ef23d9b201"
+ },
+ "files": {
+  "sprite": "werewolf-follow.png",
+  "review": "werewolf-follow-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

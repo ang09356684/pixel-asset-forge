@@ -1,0 +1,173 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "goblin",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 56,
+ "master": {
+  "path": "sprites/goblin/goblin.png",
+  "size": [
+   50,
+   56
+  ],
+  "anchor": [
+   30.5,
+   56.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    71,
+    63
+   ],
+   "columns": 8,
+   "frames": 9,
+   "durationsMs": [
+    60,
+    70,
+    70,
+    220,
+    90,
+    130,
+    70,
+    80,
+    80
+   ],
+   "anchor": [
+    46.5,
+    63.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 420,
+     "frame": 4
+    }
+   ],
+   "source": "sets/goblin-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    59,
+    57
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    30.5,
+    57.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/goblin-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    50,
+    56
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    700,
+    700,
+    450,
+    120,
+    130,
+    700
+   ],
+   "anchor": [
+    30.5,
+    56.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/goblin-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    55,
+    56
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    167
+   ],
+   "anchor": [
+    33.5,
+    56.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/goblin-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 4,
+  "tip": [
+   0,
+   29
+  ],
+  "reach": 46.5,
+  "bladeTips": {
+   "3": [
+    41,
+    2
+   ],
+   "4": [
+    0,
+    27
+   ],
+   "5": [
+    7,
+    56
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 37.5,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/goblin-px"
+}

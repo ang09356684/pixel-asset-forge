@@ -1,0 +1,169 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "frost_witch",
+ "side": "enemy",
+ "facing": "left",
+ "type": "cast",
+ "walks": false,
+ "subject": "an old winter witch in a huge indigo-blue fur cloak with a white-edged hood, two dark-blue braids and one clawed ice gauntlet",
+ "design": {
+  "spec": "art/specs/frost_witch.json",
+  "take": 1,
+  "still": "art/inbox/frost_witch-take1-fix.png"
+ },
+ "master": {
+  "height": 76,
+  "beside": "sprites/shaman/shaman.png",
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same low hood with the same ring of white fur, the same shadowed face with two small ice-blue eyes, the same two dark-blue braids and the same indigo-blue fur cloak",
+  "weapon": null,
+  "unarmed": "she casts with the ice gauntlet, which she wears on her arm and never lets go",
+  "keep": [
+   "the ice gauntlet keeps exactly its size, its colours and its four short claws and stays on her forward arm from the elbow to the fingertips",
+   "the cloak, its hem and both fur boots stay exactly as they are now, in exactly the same place, flat on the ground"
+  ],
+  "noAdded": "no staff, no wand, no second gauntlet, no third arm and no extra armour is added anywhere, and her other arm stays hidden under the cloak",
+  "noEffects": "nothing is in or around the claw hand: no magic circle, no flying ice, no snowflakes, no glow, no orb, no light, no mist and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：抬手（來回共用）",
+   "motion": "she begins a spell: her forward arm (the arm on the viewer's left) bends at the elbow and lifts, so that the claw hand of the ice gauntlet is in front of her at the height of her chin, clearly to the LEFT of the hood with an empty gap between the claws and the white fur, the palm turned toward the left and the claws a little spread; the claw hand never covers her face or her eyes; only the edge of the cloak right beside that arm may move a little with it; her hood with the white fur, her face with both eyes, both braids, the belt and the rest of the cloak stay exactly as they are now, in exactly the same place",
+   "room": "14,16,12,3",
+   "take": 1,
+   "given": true
+  },
+  "cast": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：手掌前伸停住＝cast_start",
+   "motion": "she casts a spell toward the left: her forward arm (the arm on the viewer's left) is stretched forward toward the left edge at the height of her chest with the elbow still a little bent, the open palm of the ice gauntlet facing left and the claws spread; only the edge of the cloak right beside that arm may move a little with it; her hood with the white fur, her face with both eyes, both braids, the belt and the rest of the cloak stay exactly as they are now, in exactly the same place",
+   "room": "18,16,12,3",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    7,
+    27
+   ]
+  },
+  "release": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：推出＝hit",
+   "motion": "she hurls a spell toward the left with a heavy push: her forward arm (the arm on the viewer's left) is stretched almost straight toward the left edge at the height of her chest, a little farther than the edge of the cloak, the open palm of the ice gauntlet pushed out toward the left, the claws spread and bent back; her shoulders lean about two pixels to the LEFT into the push; only the edge of the cloak right beside that arm may move a little with it; her hood with the white fur, her face with both eyes, both braids, the belt and the rest of the cloak keep exactly their shape and size",
+   "room": "22,16,12,3",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    7,
+    26
+   ]
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "eyes": "26,11:30,11:31,11",
+   "lid": "#212a4d"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "34,18,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "34,18,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "frost",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "ninja",
+  "subject": "a young kunoichi (woman ninja) with empty hands, an original character, standing on the ground, full body",
+  "identity": "a slim, quick young woman with a rather LARGE head and a short body, like a small game hero: the figure from the top of the hair to the soles is NOT more than four heads tall; a fair face with a cool, determined look and two large, OPEN, clearly visible dark-GREY eyes with a dark pupil, a clear white and a small light glint; straight, glossy hair in a very dark VIOLET-GREY exactly as in the attached image, clearly lighter than pure black: a fringe of long pointed locks that lies close to her forehead, ONE longer pointed lock of it falls between her eyes, so that BOTH eyes stay visible to its left and to its right, one long lock beside each cheek down to the jaw, and all the rest tied very HIGH at the back of her head into one long PONYTAIL that swings out behind her in two or three separate pointed strands and ends at the height of her chest; the ponytail is tied with a thick RED cord that is wound several times and has two short loose ends, and this knot is the highest point of the figure; the hair is painted in at least three clearly different steps, a nearly black one only in the gaps, a dark violet-grey one on most of the locks and a light grey-violet one as a broad band of sheen, so that the single locks can be told apart; one ordinary round human ear visible at the side; a bright RED SCARF wound closely around her neck and pulled up over her mouth and the tip of her nose like a mask, so that only the eyes and the upper part of the nose are free; ONE broad, long end of the red scarf flutters out behind her from her rear shoulder, slants DOWN to the left and ends in two points at the height of her belt; on her rear shoulder one round dark STEEL shoulder guard with light edges, on her forward shoulder a few flat gold and bronze plates; a tight sleeveless dark charcoal-black bodice with fine gold studs along its upper edge, a small piece of bare upper arm below the steel shoulder guard, and long dark forearm guards with narrow gold and red bands that leave the fingers BARE; a broad belt of gold and red cords with ONE big round gold BUCKLE; below the buckle hangs one short narrow cloth panel in dark WINE red with a pale edge, down to the middle of her thighs; over both hips lie short dark blue-black cloth flaps with a thin gold edge; through the belt go TWO short straight daggers in plain RED sheaths: one slants down behind her rear hip to the left, one shorter one slants down in front of her forward hip to the right; one short pointed wine-red cloth end hangs behind her rear thigh; wide, puffed dark violet-grey TROUSERS that are gathered below the knee with red and gold bands, black shin guards with narrow steel strips, and low black SHOES with a red toe, both legs and both shoes clearly visible; the hair, the bodice, the trousers and the steel have clearly different lightness, so that they can be told apart at a very small size, and the red of the scarf is the brightest colour of the figure; every edge of the figure has a thin very dark outline",
+  "pose": "almost exactly the pose of the attached image: a firm, WIDE ready stance, standing upright, the feet clearly apart and flat on the ground with the toes turned outward, her body turned three-quarters toward the right, her head upright and turned to the right with BOTH eyes visible; her rear arm (the arm on the viewer's left) lies bent across the front of her body just below the chest, its dark forearm level; her forward arm (the arm on the viewer's right) is bent at the elbow and reaches a little forward to the right at the height of her ribs, and its hand makes the ninja hand sign: the index finger points straight UP, the thumb rests on the other fingers, which are folded; the slender separate bare fingers are clearly visible against the empty background; both hands are EMPTY, she holds no weapon; the ponytail and the scarf end flutter only a little and stay near her: they reach to the left no further than the end of the rear dagger's sheath; the figure is clearly TALLER than it is wide (about seven tenths as wide as it is tall), and the highest point of the picture is the red knot of the ponytail",
+  "recap": "slim young kunoichi with glossy, very dark violet-grey hair (lighter than black), a very high long ponytail tied with a thick red cord, a pointed fringe, two large open dark-grey eyes, a bright red scarf pulled up over her mouth like a mask with one long red end fluttering behind her, a round steel guard on her rear shoulder, a tight sleeveless charcoal-black bodice, long dark forearm guards with bare fingers, a gold and red belt with a big round gold buckle, a short wine-red cloth panel in front, two short daggers in red sheaths at her hips, wide puffed dark violet-grey trousers, black shin guards and low black shoes with a red toe, standing with her feet wide apart, her rear forearm across her body, her forward hand raised in a hand sign with the index finger pointing up, both hands empty",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "opaque_parts": "the hair, the scarf with its long end, the clothes, the daggers with their sheaths",
+  "extra_bans": [
+    "likeness to a character of any existing film, comic, book or game",
+    "weapon, throwing star, knife, scroll or paper in a hand",
+    "drawn or bare blade",
+    "glow, aura, halo, light rays or shine, also not on the hands or the eyes",
+    "purple flames, sparkles, smoke, mist or particles",
+    "magic circle",
+    "flying object, orb or projectile",
+    "headband, metal forehead plate, hood, hat or animal ears",
+    "short hair, braid or two ponytails",
+    "hair covering a whole eye",
+    "bare mouth without the scarf",
+    "long coat, long cape or kimono skirt",
+    "bare belly, low neckline or bare thighs",
+    "scar or paint on the face",
+    "letters, runes or symbols on the clothes",
+    "third arm or extra hand",
+    "mittens or thick cartoon hands",
+    "bare feet or high heels",
+    "green, turquoise or bright blue anywhere on the figure",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ],
+  "identity_ref": {
+    "path": "../refs/ninja-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character in almost exactly this pose (enlarged, so it looks blocky)",
+    "copy": "face, dark-grey eyes, glossy dark violet-grey hair with its pointed fringe, the very high ponytail with its red cord and its separate strands, the red scarf over the mouth and its long fluttering end, body proportions, the steel shoulder guard, the gold plates, the black bodice, forearm guards and bare fingers, the hand sign, belt with its round buckle, wine-red panel, hip flaps, the two daggers in red sheaths, the wide puffed trousers, shin guards, shoes, the wide stance and all colours"
+  }
+}

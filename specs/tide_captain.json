@@ -1,0 +1,252 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "tide_captain",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "magenta",
+ "promptLog": "requests/tide_captain-index-pending.json",
+ "subject": "sturdy sea captain back from the sea, an adult woman with pale blue-green grey skin, one thick silver-white braid in front of her chest, a wide dark brown three-cornered hat with a pale ochre band and two pale barnacles, a long teal sea coat with a torn hem, closed up to the chin, with a coral red sash, and high brown boots, holding one small blue-grey iron anchor that hangs down from her forward hand",
+ "design": {
+  "spec": "art/specs/tide_captain.json",
+  "take": 1,
+  "still": "art/inbox/tide_captain-take1-fix.png"
+ },
+ "master": {
+  "height": 72,
+  "beside": "sprites/goblin_2/goblin_2.png",
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the top of the hat to the soles and about {columns} squares wide, and its head from the top of the hat to the chin is about 19 squares tall; the anchor is about 29 squares long from the top of the ring to its lowest point, and its lowest point is about 21 squares above the soles",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible below the brim of the hat and below the silver locks, which stop above the eyebrows; each eye is TWO squares tall: one dark upper lid and under it a very bright pale cyan pupil with one square of eye white beside it; the far eye (on the viewer's left) is drawn just as clearly as the near eye, with at least one square of pale grey-green skin between it and the edge of the face, and it is never left out, never a dot or a line smaller than one square.",
+   "more": "The skin is a pale cool grey with a faint blue-green tint and is clearly lighter than the teal coat. The hair is painted in exactly three clearly different greys: slate grey in the gaps, silver grey on the locks and nearly white along their upper edges; the braid is one thick rope at least FOUR squares wide in front of the coat, with a dark gap line between its big plaits. The pale ochre band on the edge of the hat is one unbroken line ONE square wide; EACH barnacle is a cream-white cone at least THREE squares wide with one dark square on top; the seaweed is one olive green strip TWO squares wide. The sash is one solid coral red band at least FOUR squares high. EACH cream cuff is a light patch at least THREE squares wide. The teal coat is shaded in clear steps: its bright parts are at least TWO steps lighter than its deep folds. The shank of the anchor is THREE squares wide with one light line on it, EACH of its two arms is at least TWO squares thick, EACH fluke is a clear pointed shape at least FOUR squares wide, the brown crossbar is TWO squares high and about NINE squares long, and one unbroken strip of empty background at least TWO squares wide lies between the anchor and her front leg."
+  },
+  "take": 1,
+  "readColors": 64,
+  "read": "art/pixel/tide_captain-redraw-t1-c64"
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same pale blue-green grey face with the same two bright pale cyan eyes, the same thick silver-white braid hanging in front of her chest, and the same wide dark brown three-cornered hat with its pale ochre band, its barnacles and its strip of seaweed",
+  "weapon": {
+   "noun": "anchor",
+   "design": "one straight blue-grey iron shank with a small ring and a short brown wooden crossbar at the end where she holds it, and at its far end two thick arms that curve outward and back toward her hand, each with one broad pointed fluke",
+   "lengthCells": 22,
+   "lengthFrom": "the wooden crossbar",
+   "heldIn": "her forward hand (the hand on the viewer's left)"
+  },
+  "keep": [
+   "the coral red sash, the torn skirt of the coat below the sash, both legs and both boots stay exactly as they are now, in exactly the same place",
+   "her other arm (on the viewer's right) hangs beside her body with the hand closed, exactly where it is now",
+   "the thick white braid hangs in front of the coat on the viewer's right side of her chest and the strip of green seaweed hangs from the rear corner of the hat, as they do now"
+  ],
+  "noAdded": "no second anchor, no other weapon, no chain, no rope, no water, no drops and no cape is added anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：提起（母圖改，不送圖片）",
+   "given": true
+  },
+  "windup": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：蓄力",
+   "motion": "she holds her anchor raised high for a heavy downward swing: her forward arm (the arm on the viewer's left, the one that holds the anchor) is RAISED with the elbow bent, so that her fist is in the empty space to the LEFT of her face, level with her eyes, below the front corner of her hat: about one pixel farther to the right and about eighteen pixels higher than now, with a small empty gap between the fist and her face; she now holds the anchor at its very END, by the ring: the small ring is inside her closed fist, and the short wooden crossbar is right in FRONT of the fist, between the fist and the long part of the shank, like the guard of a sword; the anchor points steeply UP from the fist and leans a little BACK toward the right, about seventy degrees above level, seen from the side in its whole length; it passes through the empty space to the left of the front corner of the hat, and the thick end with the two curved arms is at the TOP, above the front half of the hat, about eleven pixels higher than the highest point of the hat; one curved arm goes to the left and the other to the right, both bend back DOWN toward her hand, and at least two pixels of empty background lie between the right fluke and the top of the hat; the anchor does not grow: from the crossbar to its thick end it is only a little longer than her head is high from the chin to the top of the hat; nothing covers her face or her hat; nothing reaches farther to the right than now; her head, her hat, her face, both eyes and her hair look exactly as they do now; the place in front of the sash and the front leg where the anchor hung before is now empty background",
+   "room": "10,20,8,3",
+   "take": 1,
+   "given": true,
+   "tip": [
+    19,
+    1
+   ]
+  },
+  "strike": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "motion": "she has just swung her anchor forward toward the left with her whole strength, like a heavy hammer: her upper body and her head lean FORWARD toward the left by about three pixels; her forward arm (the arm on the viewer's left, the one that holds the anchor) is RAISED to the height of her shoulder and reaches out almost straight and level in front of her toward the left, so that her fist is in the empty space to the left of her collar, a little LOWER than her chin and far ABOVE her sash: about nine pixels farther to the left and about nine pixels higher than now; the anchor continues the line of the arm to the left: its shank lies LEVEL, seen from the side in its whole length, and the thick end with the two curved arms is the part of the picture that is farthest to the LEFT, about nineteen pixels farther to the left than the left fluke is now; one of its two curved arms goes up and the other goes down, both bend back toward her hand, the upper fluke is as high as her eyes and the lower fluke is as high as her elbow; the shank is as high as the fist, never higher; the wooden crossbar stands upright right behind her fist, on the side of her wrist, and the small ring lies over her cream cuff; the anchor does not grow: it is only as long as now, and from the crossbar to its thick end it is only a little longer than her head is high from the chin to the top of the hat; the anchor and the arm do not cover her face, her hat or the braid; her head, her hat, her face, both eyes and her hair look exactly as they do now; the place in front of the sash and the front leg where the anchor hung before is now empty background",
+   "room": "28,6,6,3",
+   "take": 1,
+   "tip": [
+    0,
+    25
+   ],
+   "given": true
+  },
+  "follow": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：收勢",
+   "motion": "she has just finished a heavy swing toward the left: her forward arm (the arm on the viewer's left, the one that holds the anchor) is stretched forward and DOWN toward the lower left, so that her fist is in the empty space in front of her, as high as her sash: about five pixels farther to the left than now and about four pixels lower; she now holds the anchor at its very END, by the ring: the small ring is inside her closed fist, and the short wooden crossbar is right in FRONT of the fist, between the fist and the long part of the shank, like the guard of a sword; the anchor continues the line of the arm: its shank points DOWN and forward from the fist toward the lower left, about thirty-five degrees below level, seen from the side in its whole length, so that the thick end with the two curved arms is far to the left of her front boot, as high as her knees, about nineteen pixels above the ground, and no part of the anchor touches the ground; the two curved arms bend back toward her hand, one above the shank and one below it; the thick end is about twenty pixels farther to the left than the left fluke is now; the anchor does not grow: from the crossbar to its thick end it is only a little longer than her head is high from the chin to the top of the hat; a wide strip of empty background lies between the anchor and her front leg; her head, her hat, her face, both eyes and her hair look exactly as they do now; the place right in front of the front leg where the anchor hung before is now empty background",
+   "room": "29,6,6,3",
+   "take": 1,
+   "given": true,
+   "tip": [
+    1,
+    52
+   ]
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/tide_captain-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": true,
+   "points": 10,
+   "request": {
+    "extra": "She walks in place toward the LEFT with calm, heavy, SHORT steps: when a foot is set down in front, its heel lands right beside the toes of the other foot, so that there is no gap between the two feet and they are clearly closer together than in the first frame; the feet are never as far apart as in the first frame while she walks. She keeps exactly the same three-quarter view facing left as in the first frame for the whole clip and never turns toward the camera or away. Her two legs in dark trousers and high brown boots step in turn: the front leg and the back leg swing forward and back one after the other, the knees bend a little, one boot is always flat on the ground line, and the rear foot never kicks up behind her. Both boots stay the same warm chestnut brown and as bright as in the first frame, also the boot that passes behind the other. She does not run and does not lean forward. Her forward hand (on the viewer's left) grips the same small iron anchor for the whole clip: the anchor hangs straight down from her fist in front of her exactly as in the first frame, with the ring and the wooden crossbar above the fist and the two curved arms at the bottom, it swings only a very little with the step, it never touches the ground or her leg, never reaches farther forward than in the first frame, and never changes its length or its shape; no chain and no rope appears. Her other arm swings a little beside her body with the hand closed and never goes farther back than in the first frame. Her head and her hat with the pale ochre edge, the two pale barnacles and the strip of green seaweed keep their shape and size; both eyes stay open; the thick white braid keeps hanging in front of her chest; the red sash stays in its place; the torn skirt of the teal coat sways only a little and never streams out behind her. No cape, no water, no drops, no dust, no stones, no shadow, no ground line and no effects appear."
+   }
+  },
+  "walk-body": {
+   "file": "clips/tide_captain-walk-t01-veo31lite.mp4",
+   "job": "jobs/tide_captain-px-walk",
+   "frames": "frames/tide_captain-walk-body"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    720,
+    680,
+    400,
+    120,
+    160,
+    680
+   ],
+   "eyes": "22,13:23,13:26,13:27,13",
+   "lid": "#a3c6c0"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,16,12,4"
+   },
+   "jumpOk": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 110
+    },
+    {
+     "pose": "windup",
+     "ms": 260
+    },
+    {
+     "pose": "strike",
+     "ms": 90,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 170
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,16,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk-body",
+   "loop": "cycle",
+   "pick": [
+    24,
+    27,
+    30,
+    33,
+    38,
+    41,
+    44,
+    47
+   ],
+   "ms": [
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    125
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--walk-stride",
+   "54"
+  ]
+ }
+}

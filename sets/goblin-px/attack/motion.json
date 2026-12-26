@@ -1,0 +1,176 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "goblin_attack",
+ "frames": {
+  "path": "frames/goblin-attack-final",
+  "sha256": "fdcfc71ea2d1fc32fbe9178a960c69d35f38d1acc819d27443685ca84fa12d5b"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  41,
+  30,
+  114,
+  95
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#0e0a05",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0,
+  0.2107,
+  0.3605,
+  0.3294,
+  0.4574,
+  0.3648,
+  0.3729,
+  0.0447,
+  0.0
+ ],
+ "clipDrift": [
+  0.0,
+  0.2107,
+  0.3605,
+  0.3288,
+  0.4574,
+  0.3648,
+  0.3741,
+  0.0454,
+  0.0
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1609,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 9,
+   "cells": 1674,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 10,
+   "cells": 1711,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 8,
+   "cells": 1711,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 12,
+   "cells": 1685,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 14,
+   "cells": 1663,
+   "videoFrame": 5
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 24,
+   "cells": 1662,
+   "videoFrame": 6
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 15,
+   "cells": 1623,
+   "videoFrame": 7
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1609,
+   "videoFrame": 8
+  }
+ ],
+ "durationsMs": [
+  60,
+  70,
+  70,
+  220,
+  90,
+  130,
+  70,
+  80,
+  80
+ ],
+ "totalMs": 870,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "hit",
+   "atMs": 420
+  }
+ ],
+ "frameSize": [
+  73,
+  65
+ ],
+ "anchor": [
+  47.5,
+  64.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  353,
+  601,
+  662,
+  851,
+  849,
+  447,
+  866,
+  369,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

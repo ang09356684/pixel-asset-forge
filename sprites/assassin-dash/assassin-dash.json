@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/assassin-astronomer-fix_attack.py",
+ "kind": "pose",
+ "name": "assassin-dash",
+ "masterAt": [
+  10,
+  0
+ ],
+ "anchor": [
+  40,
+  81
+ ],
+ "size": [
+  68,
+  82
+ ],
+ "cells": 2312,
+ "madeFrom": "from windup: upper body forward"
+}

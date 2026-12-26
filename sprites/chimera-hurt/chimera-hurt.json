@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/chimera-hurt_from_master.py",
+ "kind": "pose",
+ "name": "chimera-hurt",
+ "masterAt": [
+  -2,
+  0
+ ],
+ "anchor": [
+  49.5,
+  84
+ ],
+ "size": [
+  83,
+  84
+ ],
+ "cells": 4045,
+ "madeFrom": "the master: heads and wing 3-5, chest 1-2, mace 2 to the right; eyes shut"
+}

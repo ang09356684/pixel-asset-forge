@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/zombie-hurt_from_master.py",
+ "kind": "pose",
+ "name": "zombie-hurt",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  24.0,
+  71
+ ],
+ "size": [
+  45,
+  71
+ ],
+ "cells": 1788,
+ "madeFrom": "the master: head 6-4, shoulder 3-2, chest and elbow 1 to the right; eyes shut"
+}

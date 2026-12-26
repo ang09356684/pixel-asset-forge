@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/martial_artist-fix_attack.py",
+ "kind": "pose",
+ "name": "martial_artist-fist-push",
+ "masterAt": [
+  2,
+  -8
+ ],
+ "anchor": [
+  26.5,
+  75
+ ],
+ "size": [
+  77,
+  75
+ ],
+ "cells": 2413,
+ "madeFrom": "push, take 1"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "necromancer",
+  "subject": "a young necromancer man standing on the ground, full body",
+  "identity": "a slender young man with a pale, calm, clean-shaven face, dark eyes with a clear light glint and a faint cold smile; very long silver-grey hair, almost white, falling past his shoulders and down his back to the waist with wavy ends, with one long loose strand in front of each shoulder; on his head a crown of a few SHORT, THICK, pointed spikes of dark bronze-brown bone, and one curved horn of the same bone at the back of the head; NO hat and NO hood, the hair on top of the head is clearly visible; shoulder armour made of a few thick curved bone spikes with old-gold edges; a fitted black and very dark purple high-collared coat with thin old-gold lines; a belt of old gold with one bone-coloured skull as its buckle and a narrow violet cloth panel with a gold edge hanging from it in front; a long black cloak, dark purple on the inside, open at the front, with torn ragged lower edges; dark grey baggy trousers, old-gold trimmed cuffs under the knee and black leather boots with small gold buckles; black gloves; the staff is a thin straight old-gold and dark-bronze staff, its head ONE bone-white human skull (without a lower jaw is fine) as wide as his face is, facing forward, with plain BLACK empty eye sockets, sitting on a small collar of bone thorns",
+  "pose": "relaxed ready stance: standing upright, feet a little apart and flat on the ground; his forward hand (on the viewer's right) is held a little in front of his body at the height of his belt and grips the staff at the middle; the staff stands almost upright in the empty space in front of him, leaning forward only a little, with its skull head at the height of his face, clearly LOWER than the top of the crown and with an empty gap between the skull and his face, and with its lower end near his forward ankle; the WHOLE staff is visible from the skull to the lower end, in front of the cloak and never hidden behind it; his rear arm (on the viewer's left) hangs relaxed at his side with an empty hand; the cloak hangs down close behind him and spreads only a little; the figure is clearly TALLER than it is wide, and the highest point of the picture is a spike of the crown",
+  "recap": "slender young necromancer man with very long silver-grey hair, a pale calm face, a crown of short thick dark-bronze bone spikes, bone spikes on the shoulders, a black and dark-purple long cloak and coat with old-gold trim, a skull belt buckle and a thin old-gold staff topped with one bone-white skull with black eye sockets",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/necromancer-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky; only its rear arm is in a different pose from the one described below, and the lower part of its staff is hidden)",
+    "copy": "face, long silver-grey hair, bone crown, body proportions, shoulder spikes, coat, cloak, skull belt buckle, colours and the skull staff design"
+  },
+  "opaque_parts": "the hair, the crown spikes, the torn cloak edges, the staff and its skull",
+  "extra_bans": [
+    "magic circle",
+    "glow, aura or light, also not on the skull, its eye sockets or the hands",
+    "flames, smoke, mist, sparkles or particles",
+    "floating skull or any flying object",
+    "crystal or gem on the staff",
+    "second staff or other weapon",
+    "hat or hood",
+    "beard or moustache",
+    "third arm or extra hand",
+    "ground, grass or base under the feet",
+    "blood",
+    "white specks around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

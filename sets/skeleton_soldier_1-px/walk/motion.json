@@ -1,0 +1,159 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "skeleton_soldier_1_walk",
+ "frames": {
+  "path": "frames/skeleton_soldier_1-walk-locked",
+  "sha256": "1bd10c7ca598858be6824d5f886fa553d4135009f3f9ebe8cbe4c56f3023f36f"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  80,
+  83,
+  85,
+  88,
+  93,
+  95,
+  98,
+  101
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  45,
+  14,
+  124,
+  90
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#120d07",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.5044,
+  0.5879,
+  0.6925,
+  0.4526,
+  0.6219,
+  0.6372,
+  0.6407,
+  0.6135
+ ],
+ "clipDrift": [
+  0.5054,
+  0.5869,
+  0.6935,
+  0.4546,
+  0.6214,
+  0.6372,
+  0.6367,
+  0.6125
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 37,
+   "cells": 2024,
+   "videoFrame": 80
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 20,
+   "cells": 1992,
+   "videoFrame": 83
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 30,
+   "cells": 1951,
+   "videoFrame": 85
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 34,
+   "cells": 2015,
+   "videoFrame": 88
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 39,
+   "cells": 2034,
+   "videoFrame": 93
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 33,
+   "cells": 1997,
+   "videoFrame": 95
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 46,
+   "cells": 2047,
+   "videoFrame": 98
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 40,
+   "cells": 2055,
+   "videoFrame": 101
+  }
+ ],
+ "durationsMs": [
+  120,
+  120,
+  120,
+  120,
+  120,
+  120,
+  120,
+  120
+ ],
+ "totalMs": 960,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  79,
+  76
+ ],
+ "anchor": [
+  46.5,
+  74.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1620,
+  1294,
+  1420,
+  1204,
+  732,
+  1488,
+  1585,
+  2057
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "warn",
+  "residueOverridden": false
+ }
+}

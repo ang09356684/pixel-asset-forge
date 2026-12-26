@@ -1,0 +1,142 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "rock_troll_attack",
+ "frames": {
+  "path": "frames/rock_troll-attack-final",
+  "sha256": "cc3be57d486880d572a43550ca9f02b33ec0ead2efd62a87e297e5546161e757"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  11,
+  17,
+  97,
+  103
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": false,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0,
+  0.1246,
+  0.574,
+  0.7875,
+  0.6925,
+  0.0
+ ],
+ "clipDrift": [
+  0.0,
+  0.1237,
+  0.5737,
+  0.7866,
+  0.6919,
+  0.0
+ ],
+ "warnings": [
+  "the drawings differ from the sprite on 36 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 79): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 3242,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 3,
+   "cells": 3226,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 6,
+   "cells": 3357,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 4,
+   "cells": 3342,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 3,
+   "cells": 3226,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 3242,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  60,
+  130,
+  290,
+  110,
+  170,
+  90
+ ],
+ "totalMs": 850,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "hit",
+   "atMs": 480
+  }
+ ],
+ "frameSize": [
+  86,
+  86
+ ],
+ "anchor": [
+  52.0,
+  85.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  408,
+  2422,
+  3192,
+  973,
+  2705,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

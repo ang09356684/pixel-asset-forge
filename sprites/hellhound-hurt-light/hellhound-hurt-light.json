@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/hellhound-bend.py",
+ "kind": "pose",
+ "name": "hellhound-hurt-light",
+ "masterAt": [
+  -2,
+  0
+ ],
+ "anchor": [
+  37.5,
+  72
+ ],
+ "size": [
+  76,
+  72
+ ],
+ "cells": 2878,
+ "madeFrom": "back 3 at the head to 1 at row 51; eye shut"
+}

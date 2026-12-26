@@ -1,0 +1,43 @@
+{
+  "name": "bard",
+  "subject": "a young travelling bard woman playing a wooden lute, an original character, standing on the ground, full body",
+  "identity": "a friendly young woman with a rather LARGE head and a short body, like a small game hero: the figure from the top of the cap to the soles is NOT more than three and three quarter heads tall; a fair face with a small calm smile and two large, clearly visible dark-brown eyes with a small light glint; long wavy CHESTNUT-BROWN hair with a full fringe that ends ABOVE her eyes, one strand in front of each ear and the rest falling close down her back to the waist, the hair clearly darker and redder than the wood of the lute; on her head a soft flat cloth CAP in moss green, a little tilted toward the back, with a plain cream band, and ONE single long broad FEATHER stuck in the band, cream-white with a rust-red tip, which sweeps backward over the back of her head and rises only a little above the cap; a SHORT but full moss-green CAPE of thick cloth that lies in deep folds over her shoulders and upper back and ends above her elbows, with a gold-embroidered border, closed at the collar with one small round gold clasp; under it a cream-white linen shirt with full soft sleeves that are gathered into brown leather cuffs at both wrists; over the shirt a dark-green travelling TUNIC with gold edges and a laced leather front, a broad brown leather belt with a gold buckle and one small leather pouch at her hip, and a full pleated skirt part in several overlapping panels that ends at her knees, split in front over a cream underskirt; brown trousers and tall dark-brown leather BOOTS with turned-down tops, both legs and both boots clearly visible; her whole figure has the same sturdy visual weight, the same richness of layered clothes and the same strong light and shadow as the reference character, nothing on her is painted flat; the green cloth is painted in several clearly different steps from a light yellowish moss green to a very dark green in the folds, and the cream cloth from warm ivory down to a medium warm grey-brown, so that the cape, the sleeves, the tunic and the skirt can be told apart at a very small size; every edge of the figure has a thin dark brown outline; the LUTE is BIG, simple and made of warm honey-coloured wood: ONE large round pear-shaped body, almost as long as her head is high, with a flat pale honey-orange front, a darker orange-brown rim and one round dark sound hole; ONE straight thick dark-brown NECK, as thick as her own forearm along its whole length; and at the end of the neck ONE chunky carved wooden HEAD, clearly wider than the neck, honey-coloured with a gold cap and two short thick pegs on each side; the strings are NOT drawn one by one, there is at most one single pale line along the middle of the neck",
+  "pose": "relaxed ready stance: standing upright, feet a little apart and flat on the ground, her body turned three-quarters toward the right; she holds the lute with BOTH hands in front of her: its round body rests in front of her belly at the height of her belt, its flat front with the sound hole faces the viewer, and its neck points up to the RIGHT at an angle of about forty-five degrees, away from her body into the empty space in front of her, so that the head of the lute is at the height of her chin and there is a clear empty gap, about as wide as her face, between her face and the head of the lute; her forward arm (the arm on the viewer's right) is bent and its hand grips the neck of the lute in the middle of the neck, a slender natural human hand in bare skin whose separate fingers can be seen lying around the neck, not a glove and not a mitten; her rear arm (the arm on the viewer's left) is bent, its elbow close to her side, and its slender bare hand lies on the front of the round body beside the sound hole, the separate fingers lightly curved, ready to pluck; both hands and both cream sleeves are completely visible in front of the green tunic, and the WHOLE lute is visible in front of her and never hidden behind the cape, the sleeves or the hair; the cape, the hair and the feather hang close behind her and do not blow or spread to the left; the skirt part hangs down and does not spread wide, nothing trails on the ground; the figure with the lute is clearly TALLER than it is wide, and the highest point of the picture is the top of the cap or the feather, clearly HIGHER than the head of the lute",
+  "recap": "friendly young bard with long wavy chestnut-brown hair and large dark-brown eyes, a soft moss-green cap with one long cream feather with a rust-red tip, a short green cape, a cream shirt with full sleeves, a dark-green tunic with a brown belt, brown trousers and tall boots, holding one big honey-coloured wooden lute with a round body, a thick dark neck and a chunky head pointing up to the right",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#0000FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "style_ref": {
+    "path": "../refs/bard-style-ref.png",
+    "what": "a young priestess on a plain grey-blue ground; her head-to-body proportions, her body build and the way her face and eyes are drawn are the model for the new character",
+    "do_not_copy": "her hairstyle, hair colour, crown, veil, robe, staff, pose or colours, or the grey-blue ground"
+  },
+  "opaque_parts": "the hair, the feather, the cap, the cape, the cream sleeves, the lute with its neck and its head",
+  "extra_bans": [
+    "likeness to a character of any existing film, comic, book or game",
+    "magic circle",
+    "glow, aura, halo, light rays or shine, also not on the lute or the hands",
+    "musical notes, sound waves or written music",
+    "flames, smoke, mist, sparkles or particles",
+    "flying object, orb or projectile",
+    "leaves or petals in the air",
+    "staff, wand, sword, bow, plectrum or any weapon",
+    "second instrument, harp, lyre, violin or guitar",
+    "shoulder strap on the lute",
+    "loose string ends or ribbons hanging from the lute",
+    "flowers on the cap",
+    "braids",
+    "wings or animal ears",
+    "third arm or extra hand",
+    "bare feet",
+    "long skirt or long cloak",
+    "blue, teal, purple, violet, pink or magenta anywhere on the figure",
+    "gloves, mittens or thick cartoon hands",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

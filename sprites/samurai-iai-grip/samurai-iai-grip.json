@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/samurai-fix_attack.py",
+ "kind": "pose",
+ "name": "samurai-iai-grip",
+ "masterAt": [
+  1,
+  -9
+ ],
+ "anchor": [
+  30.0,
+  74
+ ],
+ "size": [
+  65,
+  74
+ ],
+ "cells": 2459,
+ "madeFrom": "grip, take 1, the master's colours"
+}

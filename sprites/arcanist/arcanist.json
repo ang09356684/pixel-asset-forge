@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "arcanist",
+ "size": [
+  55,
+  83
+ ],
+ "cells": 2763,
+ "colours": 48,
+ "palette": [
+  "#1d120e",
+  "#1e130f",
+  "#202029",
+  "#241815",
+  "#292a32",
+  "#373844",
+  "#38231c",
+  "#41434f",
+  "#464854",
+  "#482c24",
+  "#4f3227",
+  "#555f6c",
+  "#5c3a2e",
+  "#644237",
+  "#704d3c",
+  "#7b6d6a",
+  "#843c2f",
+  "#885e45",
+  "#8e6552",
+  "#917a70",
+  "#944433",
+  "#968075",
+  "#a28a7b",
+  "#a3714c",
+  "#a7583e",
+  "#ad7850",
+  "#b39784",
+  "#ba6c50",
+  "#c08655",
+  "#c0c5cf",
+  "#c2a78c",
+  "#c48c7c",
+  "#c57a5c",
+  "#cdb195",
+  "#ce8b63",
+  "#cf955f",
+  "#da9871",
+  "#dda17a",
+  "#e1aa64",
+  "#e7b36d",
+  "#e9bf82",
+  "#ead3b2",
+  "#eeb088",
+  "#efcba2",
+  "#efdcbb",
+  "#fdd4aa",
+  "#fff2d2",
+  "#fff6df"
+ ],
+ "feet": {
+  "middle": 25.5,
+  "row": 82
+ },
+ "anchor": [
+  26.0,
+  83
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    0.05,
+    0.25
+   ],
+   "equal": 2764,
+   "cells": 2764,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    -0.5
+   ],
+   "flat": 17020,
+   "flatUnshifted": 17020,
+   "cells": 17024
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 10,
+   "bareCells": 7,
+   "lineCellsAdded": 9,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 83,
+ "masterHeightRows": 83,
+ "solesBelowMasters": -0.04,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/arcanist-redraw-take1-onkey.png",
+  "sha256": "e3c910ac1ac2dd8c62ce048f8250de7d747fd91b9dc4abfdfd4a06949943371d"
+ },
+ "files": {
+  "sprite": "arcanist.png",
+  "how": "arcanist-how.png",
+  "review": "arcanist-review.png",
+  "grounds": "arcanist-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   55,
+   83
+  ],
+  "colours": 25,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 83,
+  "lowered": []
+ }
+}

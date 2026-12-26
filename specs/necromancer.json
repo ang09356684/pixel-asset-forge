@@ -1,0 +1,181 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "necromancer",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a young necromancer with long silver-grey hair, a crown of bone spikes and a black and dark-purple cloak, holding a staff topped with a skull",
+ "design": {
+  "spec": "art/specs/necromancer.json",
+  "ref": "art/refs/necromancer-rest-ref.png",
+  "take": 1,
+  "still": "art/inbox/necromancer-take1-short.png"
+ },
+ "master": {
+  "height": 84,
+  "take": 1,
+  "beside": "sprites/sorceress/sorceress.png"
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same pale face, the same long silver-grey hair and the same crown of bone spikes",
+  "weapon": {
+   "noun": "staff",
+   "design": "one thin straight old-gold and dark-bronze staff with one bone-white skull with black eye sockets as its head",
+   "lengthCells": 65,
+   "lengthFrom": "its lower end",
+   "heldIn": "his forward hand (the hand on the viewer's right)",
+   "stillClause": "the staff stays in his forward hand (the hand on the viewer's right), almost upright, exactly as long as it is now and exactly the same design, with the same skull of the same size"
+  },
+  "keep": [
+   "the crown, the skull belt buckle, the trousers, the boots and the torn lower edge of the cloak keep their design, their size and their colours"
+  ],
+  "noAdded": "no second staff, no third arm, no hat, no hood and no extra armour is added anywhere",
+  "noEffects": "there is no magic circle, no glow, no light, no flame, no smoke, no orb, no floating skull and no particles anywhere, and the eye sockets of the staff's skull stay plain black"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：舉杖蓄力（來回共用）",
+   "room": "14,8,16,3",
+   "motion": "he gathers himself for a spell: his forward arm (the arm on the viewer's right, the one that holds the staff) bends sharply at the elbow and lifts the staff straight up close in front of him, so that his fist is at the height of his shoulder, about ten pixels higher than now and a little closer to his body than now, and the staff stands perfectly UPRIGHT in the empty space in front of his face, with a clear empty gap of at least three pixels between the staff and his face and hair; the top of the staff's skull is at most three pixels higher than the top of the crown; the whole staff is visible from the skull to its lower end, which now hangs in the air above his forward boot; his head, face, eyes, hair and crown stay exactly as they are now, in exactly the same place; his chest and his rear arm stay as they are",
+   "take": 1,
+   "given": true
+  },
+  "cast": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：伸杖停住＝cast_start",
+   "room": "12,8,24,3",
+   "motion": "he casts a spell toward the right and pushes the staff far out in front of him: his forward arm (the arm on the viewer's right, the one that holds the staff) is stretched out COMPLETELY STRAIGHT toward the right edge at the height of his shoulder, so that his fist is about eight pixels further to the RIGHT and about eleven pixels higher than now; he holds the staff at the same point as now, and the staff leans strongly FORWARD, almost halfway between upright and level, so that its skull is about fourteen pixels further to the RIGHT than now and only about six pixels higher than now, clearly LOWER than the top of the crown; from his fist the lower half of the staff runs back down to the left and passes in front of his forward knee; the whole staff is visible from the skull to its lower end; his head, face, eyes, hair and crown stay exactly as they are now, in exactly the same place; his rear arm stays as it is",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    79,
+    11
+   ]
+  },
+  "release": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：推出＝hit",
+   "room": "16,8,28,3",
+   "motion": "he hurls a spell toward the right with a sharp thrust of the staff: his forward arm (the arm on the viewer's right, the one that holds the staff) is stretched out COMPLETELY STRAIGHT toward the right edge at the height of his chest, so that his fist is about nine pixels further to the RIGHT and about eight pixels higher than now; he holds the staff at the same point as now, and the staff leans FORWARD even more than halfway, pointing at an enemy on the right, so that its skull is about nineteen pixels further to the RIGHT than now and at the same height as now; from his fist the lower half of the staff runs back to the left and a little down and passes in front of his thighs; the whole staff is visible from the skull to its lower end; his rear arm (on the viewer's left) is thrown back behind him, toward the left edge, with the hand open; the right part of his cloak swings back a little; his head, face, eyes, hair and crown stay exactly as they are now, in exactly the same place",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    88,
+    18
+   ]
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕",
+   "room": "18,8,12,3",
+   "motion": "he flinches from a hit coming from the right (the side he faces): his head with the crown is thrown back a little, his eyes are squeezed shut and his upper body leans back a little toward the left edge of the picture",
+   "take": 1,
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重",
+   "room": "21,8,10,3",
+   "motion": "he is knocked back by a hard hit coming from the right (the side he faces): his whole upper body, head and crown tilt back toward the left edge of the picture (the shoulders move about three pixels to the left), his eyes are squeezed shut and his mouth is open in a cry; his long hair swings out behind him; his free rear arm (on the viewer's left) flies out a little behind him; his staff leans back a little with him",
+   "take": 1,
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "eyes": "37,17:38,17:42,17",
+   "lid": "#f3decc"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "20,10,34,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "20,10,34,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "nature",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ }
+}

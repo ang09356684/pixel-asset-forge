@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dancer-fix_dance.py",
+ "kind": "pose",
+ "name": "dancer-dance-back-left",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "anchor": [
+  25.0,
+  81
+ ],
+ "size": [
+  64,
+  80
+ ],
+ "cells": 2450,
+ "madeFrom": "back, take 1, mirrored; 9 columns forward, 2 rows off the ground"
+}

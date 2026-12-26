@@ -1,0 +1,278 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "chimera",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "blue",
+ "promptLog": "requests/chimera-index-pending.json",
+ "subject": "a big golden-tan lion beast on four legs with three heads (a roaring lion head with a dark red-brown mane and two dark horns, a small grey goat head on its shoulder and a green snake rising from its back) and one small purple bat wing, holding one short iron mace with a round spiked ball in the one arm at the front of its chest",
+ "design": {
+  "spec": "requests/chimera-design.json",
+  "ref": "requests/chimera-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 84,
+  "beside": "sprites/ogre/ogre.png",
+  "rulerColors": 32,
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "it",
+  "identity": "the same broad golden lion face with the same amber eye, the same dark red-brown mane and the same two long dark-grey horns, the same grey goat head on the shoulder and the same green snake on the back",
+  "weapon": {
+   "noun": "mace",
+   "design": "a short one-handed iron mace, a short reddish-brown wooden handle and one big round dark-iron ball with short thick spikes at its end",
+   "lengthCells": 24,
+   "lengthFrom": "the middle of its fist",
+   "heldIn": "its one hand (at the front, on the viewer's left)"
+  },
+  "keep": [
+   "all four legs, all four paws, the belly, the hips, the purple wing and the tail stay exactly as they are now, in exactly the same place; the beast stands on all four paws and never rears up",
+   "only the one arm at the front of the chest holds and swings the mace; none of the four legs is lifted or used as an arm",
+   "the goat head keeps its size, its closed mouth and its grey wool, and the snake keeps its S curve, its thickness and its head turned to the right"
+  ],
+  "noAdded": "no second arm, no fifth leg, no fourth head, no second wing, no chain, no dust and no second weapon is added anywhere",
+  "feet": "all four paws stay exactly where they are"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：放低",
+   "take": 1,
+   "room": "6,6,6,3",
+   "tip": [
+    9,
+    77
+   ],
+   "motion": "it lets its mace sink to swing it from BELOW: its one mace arm (the arm at the front of the chest, on the viewer's left) hangs down out of the mane with the elbow a little bent, so that its fist is just in front of the lowest point of the mane, about one fist HIGHER than now, straight below the lion's open mouth; the mace points straight DOWN from the fist, seen from the side with its whole handle, so that the spiked ball hangs just to the left of the shin of the far front leg, with its lowest spike level with the top edge of that leg's paw, clearly ABOVE the ground; the mace is NOT lifted, nothing of it is higher than the fist, and it does not cover the lion's face; the place in front of the paws where the mace was before is now empty background"
+  },
+  "windup": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：往後拉低",
+   "take": 1,
+   "room": "6,6,6,3",
+   "tip": [
+    36,
+    69
+   ],
+   "motion": "it has drawn its mace back LOW to sweep it diagonally up from below: its one mace arm (the arm at the front of the chest, on the viewer's left) is bent across the front of its chest, so that its fist is right below the lowest point of the mane, in front of the top of the far front leg; the mace points BACK from the fist toward the lower RIGHT, about thirty degrees below level, seen from the side with its whole handle, so that the whole spiked ball is in front of the knee of the near front leg, as wide as before and lower than the belly; the near front leg stands still behind the ball, its shin and its whole paw stay visible below the lowest spike; the mace is NOT raised: fist, handle and ball are all lower than the lion's chin, nothing is held above or beside the head; the lion lowers its brow and its mouth opens a little wider; the place in front of the far front leg and to the left of it is now empty background"
+  },
+  "strike": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "take": 1,
+   "room": "22,6,6,3",
+   "tip": [
+    2,
+    48
+   ],
+   "motion": "it is in the middle of a sweep that comes from below and goes diagonally UP and forward to the left: its forequarters lunge a very little toward the left: the lion head with its mane and horns, the goat head and the snake all move to the LEFT together, only as far as the lion's dark nose is wide, each keeping its shape, while the hips, the wing and all four legs stay where they are; its one mace arm (the arm at the front of the chest, on the viewer's left) reaches out of the chest straight forward to the left just below the lion's chin, the elbow still a little bent, so that its fist is straight below the tip of the lion's nose and right under the height of its chin, and the mace points straight forward to the LEFT from the fist, LEVEL, seen from the side with its whole handle; the whole spiked ball is in the empty space farther to the LEFT than the lion's nose, its middle half way between the height of the lion's chin and the lowest point of the mane, and it is the part of the picture that is farthest to the LEFT, farther left than now by about two thirds of its own width; this is NOT a downward smash: the empty space under the ball is higher than the ball itself, nothing hits the ground and the ground is unbroken; the ball does not cover the lion's face; the lion's mouth is as wide open as it can be; the place in front of the paws where the mace was before is now empty background"
+  },
+  "follow": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：收勢",
+   "take": 1,
+   "given": true,
+   "room": "18,6,6,3",
+   "tip": [
+    10,
+    19
+   ],
+   "motion": "it has just finished a sweep from below: the lion head with its mane and horns, the goat head, the snake, the hips, the wing and all four legs stay exactly where they are; its one mace arm (the arm at the front of the chest, on the viewer's left) is stretched forward and a little up in front of the mane, so that its fist is in the empty space in front of the lion's open mouth, at the height of the mouth, with an empty gap about as wide as the fist between the fist and the lion's lower jaw; the mace points straight UP from the fist, seen from the side with its whole handle, so that the spiked ball is in the empty space in front of the lion's forehead with an empty gap between the spikes and the face; the highest spike is no higher than the tips of the lion's horns and the ball is never above or behind the head; the mace and the arm do not cover the lion's eye, nose or mouth; the lion's teeth are half closed in a snarl; the place in front of the paws where the mace was before is now empty background"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/chimera-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": false,
+   "points": 10,
+   "request": {
+    "legs": 4,
+    "label": "走路（四腳慢步，8 秒）",
+    "extra": "The heavy beast walks in place toward the LEFT at a slow, heavy, calm WALK, like a big lion that prowls, keeping exactly the same side view facing left as in the first frame for the whole clip; it never turns toward the camera or away and never rises on its hind legs. The steps are very SHORT: when a front paw is set down in front, its heel lands right beside the toes of the other front paw, so that there is no gap between the two front paws; in the same way a hind paw is set down with its heel right beside the toes of the other hind paw; the legs never reach far forward or far back, and when a hind paw is farthest back it is at most half a paw length farther to the right than the edge of the wing; the lifted paw is raised only a little. The golden fur of the legs and the pale claws stay as bright as in the first frame, and only the far hind leg is grey, exactly as grey as in the first frame. The four paws are never all on the ground at the same moment while it walks: one paw is always lifted. The two front legs, the near hind leg and the grey far hind leg are four separate legs and stay four for the whole clip; they never merge, vanish or swap. The one arm at the front of the chest is NOT a leg: it never touches the ground and never swings with the steps, it holds the same short mace level in front of the paws exactly as in the first frame for the whole clip, and the mace keeps its length, never reaches farther forward and never touches the ground. The lion head, the goat head, the back and the hips stay in the same place and only bob up and down by about one big pixel; the lion's mouth stays open as it is, the goat's mouth stays closed. The green snake stays upright in the same S curve with its head turned to the right and sways only a very little; the purple wing stays folded and does not flap; the tail stays curled up close to the hip and never swings out to the right. Nothing is added: no ground line, no shadow, no dust, no motion lines and no effects."
+   }
+  },
+  "walk-legs": {
+   "file": "clips/chimera-walk-t01-veo31lite.mp4",
+   "job": "jobs/chimera-px-walk",
+   "frames": "frames/chimera-walk-legs"
+  },
+  "walk-seam": {
+   "file": "clips/chimera-walk-t01-veo31lite.mp4",
+   "job": "jobs/chimera-px-walk",
+   "frames": "frames/chimera-walk-seam"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,h,d,h,b,bk,b,h,d,h",
+   "ms": [
+    620,
+    130,
+    520,
+    130,
+    400,
+    120,
+    200,
+    130,
+    520,
+    130
+   ],
+   "eyes": "26,28:18,28",
+   "lid": "#23170f",
+   "headBox": "50,0,68,20",
+   "room": "2,2,2,2"
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk-seam",
+   "loop": "cycle",
+   "pick": [
+    79,
+    81,
+    83,
+    85,
+    87,
+    89,
+    90,
+    92,
+    95,
+    97,
+    99,
+    101,
+    103,
+    105
+   ],
+   "ms": [
+    89,
+    109,
+    109,
+    93,
+    86,
+    41,
+    77,
+    120,
+    77,
+    74,
+    77,
+    82,
+    82,
+    88
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "26,20,8,4"
+   },
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 110
+    },
+    {
+     "pose": "windup",
+     "ms": 250
+    },
+    {
+     "pose": "strike",
+     "ms": 90,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 170
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "26,20,8,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "hurt",
+     "ms": 160
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--walk-stride",
+   "43"
+  ]
+ }
+}

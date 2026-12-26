@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "goblin-windup",
+ "size": [
+  50,
+  63
+ ],
+ "cells": 1740,
+ "colours": 47,
+ "palette": [
+  "#0e0a05",
+  "#221a12",
+  "#271d15",
+  "#312419",
+  "#3c2c22",
+  "#433b1b",
+  "#44372e",
+  "#4a2f1e",
+  "#4d451d",
+  "#4e4035",
+  "#523420",
+  "#574c1d",
+  "#5a5047",
+  "#60561e",
+  "#6a4122",
+  "#6c6020",
+  "#714f3a",
+  "#71594a",
+  "#765f4d",
+  "#7a4926",
+  "#807023",
+  "#816a5b",
+  "#84572b",
+  "#854f2a",
+  "#866848",
+  "#8d7563",
+  "#917e26",
+  "#968372",
+  "#9a8527",
+  "#9f7b5c",
+  "#a0682e",
+  "#a78d2c",
+  "#ac7931",
+  "#ac937a",
+  "#ae8044",
+  "#b2a08e",
+  "#b79e35",
+  "#bbad9d",
+  "#c3a271",
+  "#c9baaa",
+  "#ce4310",
+  "#d6bf6e",
+  "#d8b246",
+  "#e0cebe",
+  "#ed5d09",
+  "#f98c17",
+  "#fbd370"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 64
+ },
+ "anchor": [
+  30.5,
+  65
+ ],
+ "change": "he raises his curved blade for a big downward slash: his forward arm (the arm on the viewer's left, the one that holds the blade) lifts the blade up and back so that his blade hand is just above the front of his spiked helmet, and the curved blade points up and back toward the upper right corner, rising above his head; his rear arm (on the viewer's right, with the steel bracer) pulls back beside his hip with the hand in a fist; his upper body leans back a little toward the right; his mouth opens in a snarl; the blade keeps exactly its size, curve and design: a SHORT curved scimitar, exactly as long as it is now (about twelve pixels from the crossguard to the tip, NOT longer), of dull grey steel with a rust-brown edge, a small iron crossguard and a brown grip; nothing is left in the place where the blade was held before; he keeps facing left with the same face and the same orange eyes; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  7
+ ],
+ "lattice": {
+  "cell": 25.925,
+  "offset": [
+   3.12,
+   3.45
+  ],
+  "equal": 1344,
+  "cells": 1609,
+  "share": 0.8353
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 1348,
+  "cellsTaken": 567,
+  "newCells": 322,
+  "cellsEmptied": 191
+ },
+ "masterCellsKept": 1364,
+ "masterCells": 1609,
+ "masterKeptShare": 0.8477,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   14,
+   10,
+   5
+  ],
+  "specks": 1,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/goblin-windup-r2-take2.jpg",
+  "sha256": "b1ad87151a3013ee54a9eda7ccf03554b49994ecf1a463e7c2ab90a39f65cc9a"
+ },
+ "files": {
+  "sprite": "goblin-windup.png",
+  "review": "goblin-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  0,
+  9
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/goblin-windup-r2-t2/goblin-windup.png",
+  "guard": [
+   11,
+   10
+  ],
+  "tip": [
+   28,
+   2
+  ],
+  "shift": [
+   -4,
+   2
+  ],
+  "keepTip": 6.0,
+  "width": 5.0,
+  "lengthBefore": 18.8,
+  "lengthAfter": 14.3,
+  "cellsCleared": 63,
+  "cellsMoved": 33,
+  "cropMoved": [
+   0,
+   2
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "priestess-release",
+ "size": [
+  74,
+  83
+ ],
+ "cells": 2819,
+ "colours": 47,
+ "palette": [
+  "#2a1b14",
+  "#2f2421",
+  "#36231a",
+  "#3c2b25",
+  "#40271b",
+  "#463731",
+  "#492e21",
+  "#51443e",
+  "#533424",
+  "#574f4c",
+  "#603b27",
+  "#655c57",
+  "#6e472f",
+  "#726c67",
+  "#7c5136",
+  "#827a74",
+  "#8e5d39",
+  "#8f8780",
+  "#936f51",
+  "#999087",
+  "#9e6b3c",
+  "#a69c91",
+  "#aa825d",
+  "#ac7847",
+  "#b5aca0",
+  "#bb874d",
+  "#c2baaf",
+  "#c5945c",
+  "#cb9271",
+  "#cfc7bb",
+  "#d49e47",
+  "#d8a962",
+  "#dcd6ca",
+  "#e4bb75",
+  "#e5b38f",
+  "#eae3d4",
+  "#eceae3",
+  "#edc4a0",
+  "#f1cf85",
+  "#f3eddd",
+  "#f5f0e4",
+  "#f6d1ad",
+  "#f6d9bd",
+  "#f6dea8",
+  "#f8f5eb",
+  "#fbddb6",
+  "#fce2bf"
+ ],
+ "feet": {
+  "middle": 30.5,
+  "row": 82
+ },
+ "anchor": [
+  25.0,
+  83
+ ],
+ "change": "she hurls a spell toward the right with a sharp forward swing of the staff: her forward arm (the arm on the viewer's right, the one that holds the staff) is stretched out straight toward the right edge at the height of her chest, her fist at the same height as now; she holds the staff at the same point as now, and the staff is tipped FORWARD by about thirty-five degrees from upright, pointing at an enemy on the right, so that its ring is about nine pixels further to the RIGHT than now and about four pixels lower than now; from her fist the lower half of the staff runs back down to the left and passes in front of her robe; the whole staff is visible from the ring to its lower end; her upper body leans forward into the swing: her shoulders and her head with the crown, the hair and the veil move about two pixels to the RIGHT, without any other change to them; her rear arm (on the viewer's left) is thrown back and down behind her with an open empty hand, its wide sleeve swinging, the hand no further to the left than the tips of her hair; the staff keeps exactly its size, curve and design: one thin straight gold staff with a dark outline, its head one round gold ring with a plain upright cross inside whose four ends reach a little beyond the ring; the ring is always seen flat from the front as a full circle, exactly as large as now, exactly as long as it is now (about sixty-five pixels from its lower end to the tip, NOT longer); nothing is left in the place where the staff was held before; the crown, the veil, the belt, the boots and the hem of the robe keep their design, their size and their colours; no second staff, no third arm, no wings, no ribbons and no extra jewellery is added anywhere; she keeps facing right with the same fair face with the same large dark-brown eyes, the same golden-blonde hair, the same gold crown and the same white veil; there is no magic circle, no glow, no light, no halo, no flame, no smoke, no orb and no particles anywhere, and the openings of the staff's ring stay empty; her feet stay where they are; nothing else changes",
+ "masterAt": [
+  1,
+  0
+ ],
+ "lattice": {
+  "cell": 10.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 1849,
+  "cells": 2913,
+  "share": 0.6347
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1858,
+  "cellsTaken": 1369,
+  "newCells": 328,
+  "cellsEmptied": 315,
+  "extraGroups": [
+   {
+    "cells": 28,
+    "emptied": 0,
+    "box": [
+     36,
+     52,
+     44,
+     57
+    ]
+   },
+   {
+    "cells": 18,
+    "emptied": 0,
+    "box": [
+     38,
+     67,
+     44,
+     72
+    ]
+   },
+   {
+    "cells": 10,
+    "emptied": 0,
+    "box": [
+     19,
+     77,
+     23,
+     82
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1874,
+ "masterCells": 2913,
+ "masterKeptShare": 0.6433,
+ "newColours": 4,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   42,
+   27,
+   20
+  ],
+  "specks": 2,
+  "bareCells": 40,
+  "lineCellsAdded": 46,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/priestess-release-take1-onkey.png",
+  "sha256": "9c1061e84f169ee9a09ef299f8df78e2cbe5513ba175617626d7522380256328"
+ },
+ "files": {
+  "sprite": "priestess-release.png",
+  "review": "priestess-release-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "ring": [
+  65,
+  15
+ ],
+ "anchorNote": "the master's: the middle of both boots",
+ "handFix": {
+  "script": "requests/priestess-fix_poses.py",
+  "what": "round ring of the master 40 ahead, staff redrawn, rear arm 5 columns shorter, head leans 2 and chest 1 to the right, head from the master"
+ }
+}

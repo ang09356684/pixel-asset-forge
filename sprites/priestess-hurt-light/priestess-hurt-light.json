@@ -1,0 +1,28 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/priestess-fix_poses.py",
+ "kind": "pose",
+ "name": "priestess-hurt-light",
+ "masterAt": [
+  1,
+  0
+ ],
+ "anchor": [
+  25.0,
+  83
+ ],
+ "size": [
+  64,
+  83
+ ],
+ "cells": 2932,
+ "ring": [
+  55,
+  13
+ ],
+ "anchorNote": "the master's: the middle of both boots",
+ "handFix": {
+  "script": "requests/priestess-fix_poses.py",
+  "what": "made from the master: moved to the left (head 3, chest 2, belt 1), eyes shut, mouth clenched"
+ }
+}

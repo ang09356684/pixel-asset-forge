@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "dancer",
+ "size": [
+  55,
+  83
+ ],
+ "cells": 2523,
+ "colours": 48,
+ "palette": [
+  "#1c110c",
+  "#1e130f",
+  "#35191a",
+  "#422020",
+  "#482040",
+  "#4e234a",
+  "#4f2a23",
+  "#593342",
+  "#613429",
+  "#622d63",
+  "#702948",
+  "#72396f",
+  "#764132",
+  "#783e76",
+  "#7a2e50",
+  "#854a82",
+  "#884b38",
+  "#965d90",
+  "#9747a2",
+  "#9d4170",
+  "#9e5b3c",
+  "#a06ea5",
+  "#a374a7",
+  "#a44576",
+  "#ac663f",
+  "#b283b5",
+  "#b56e43",
+  "#ba6480",
+  "#bc5481",
+  "#bc784a",
+  "#bd60b2",
+  "#c8834a",
+  "#cba0d0",
+  "#ce5888",
+  "#ce9f9e",
+  "#d3924e",
+  "#d6d2d7",
+  "#e09e82",
+  "#e16793",
+  "#e3a858",
+  "#e3c0ee",
+  "#eeb28b",
+  "#efc36b",
+  "#fdcc9f",
+  "#fefefe",
+  "#ff90b6",
+  "#ffd59c",
+  "#ffe2b7"
+ ],
+ "feet": {
+  "middle": 24.5,
+  "row": 81
+ },
+ "anchor": [
+  25.0,
+  82
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2521,
+   "cells": 2521,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 17151,
+   "flatUnshifted": 17151,
+   "cells": 17152
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 4,
+   "bareCells": 4,
+   "lineCellsAdded": 4,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 81,
+ "masterHeightRows": 81,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/dancer-redraw-take1-onkey.png",
+  "sha256": "5d802ddb6a73f2eea553dbfe8f48e896044b74c174c23c9eeaccda4753b44657"
+ },
+ "files": {
+  "sprite": "dancer.png",
+  "how": "dancer-how.png",
+  "review": "dancer-review.png",
+  "grounds": "dancer-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   54,
+   83
+  ],
+  "colours": 31,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 83,
+  "lowered": []
+ }
+}

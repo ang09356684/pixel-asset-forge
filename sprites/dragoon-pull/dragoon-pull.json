@@ -1,0 +1,189 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dragoon-pull",
+ "size": [
+  85,
+  81
+ ],
+ "cells": 2905,
+ "colours": 65,
+ "palette": [
+  "#1e130f",
+  "#321718",
+  "#331814",
+  "#38282e",
+  "#3e343d",
+  "#461b25",
+  "#4a4044",
+  "#4d1e29",
+  "#54202c",
+  "#545568",
+  "#5a282c",
+  "#5c5e70",
+  "#653a25",
+  "#69272f",
+  "#717084",
+  "#754232",
+  "#76788a",
+  "#772535",
+  "#7d4736",
+  "#884e38",
+  "#8e543b",
+  "#8f2b3d",
+  "#9397a6",
+  "#974d3e",
+  "#985b3d",
+  "#992e41",
+  "#a5663b",
+  "#a68684",
+  "#a83444",
+  "#ac8e8b",
+  "#ae6f43",
+  "#b39478",
+  "#b97a3e",
+  "#bca29a",
+  "#c08341",
+  "#c14050",
+  "#c68050",
+  "#c84854",
+  "#cc4e58",
+  "#ce8b4a",
+  "#cfb9aa",
+  "#d1beb1",
+  "#d79759",
+  "#d85761",
+  "#dd6b57",
+  "#dda25b",
+  "#de941e",
+  "#dee0e5",
+  "#df7b62",
+  "#e6ae5b",
+  "#e73257",
+  "#eaa582",
+  "#ee687b",
+  "#ef7882",
+  "#f0c26c",
+  "#f1c8a8",
+  "#f2b593",
+  "#f6f8fb",
+  "#f7cd78",
+  "#f7d282",
+  "#f7efda",
+  "#fbda8f",
+  "#fede78",
+  "#ffdfc0",
+  "#fff4cd"
+ ],
+ "feet": {
+  "middle": 34.0,
+  "row": 79
+ },
+ "anchor": [
+  34.5,
+  80
+ ],
+ "change": "She draws the lance back OUT and comes up again. Her weight has gone back onto the REAR leg (on the viewer's left), whose knee is bent; the front leg (on the viewer's right) is stretched out almost straight in front of her with the heel on the ground, about 34 squares in front of the rear foot. Her belt is about 5 squares closer to the ground than on the first figure. Her upper body leans a little BACK to the left, about 8 degrees, with a proud, straight back. On the first figure only one hand holds the lance; here BOTH hands hold it, and no hand is empty: two fists in BROWN leather gloves, each clearly seen as one brown patch about 5 squares wide on the red shaft. The rear arm is pulled back and up, and its fist closes around the shaft beside her rear shoulder, lower than her chin; the front arm is bent, and its fist closes around the shaft in front of her belt, about 24 squares in front of the rear fist. The lance is one straight slanting line in FRONT of her body, about 25 degrees, that goes DOWN to the right: the small golden cap is up behind her rear shoulder on the left, the shaft runs down across her breastplate through both fists, and the golden guard and the whole silver blade are in front of her on the right, the tip about 25 squares above the ground line. Her head is upright and she looks to the right; neither the shaft nor a hand covers her face",
+ "masterAt": [
+  6,
+  -1
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2726,
+  "cells": 2726,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 14718,
+  "flatUnshifted": 14718,
+  "cells": 14720
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 80
+  },
+  "measured": {
+   "lift": 1.0,
+   "top": 82.0
+  },
+  "x": 0.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 28.5,
+   "pose": 34.5
+  },
+  "front": 50.5,
+  "back": 34.5,
+  "topCell": 82,
+  "lowestCell": 1
+ },
+ "head": {
+  "box": "12,0,40,21",
+  "without": [
+   "12,11,20,21"
+  ],
+  "likeness": 0.983,
+  "turnForward": 0.0,
+  "at": [
+   2,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 0
+ },
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 5,
+  "bareCells": 29,
+  "lineCellsAdded": 33,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dragoon-pull-take1-onkey.png",
+  "sha256": "9c0e25cfe171a7d32e9af94677af3420ffaa3807d2752e5ab4b4380f692e0d0f"
+ },
+ "files": {
+  "sprite": "dragoon-pull.png",
+  "review": "dragoon-pull-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

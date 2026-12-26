@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/boar-hurt_from_master.py",
+ "kind": "pose",
+ "name": "boar-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  47.0,
+  77
+ ],
+ "size": [
+  72,
+  78
+ ],
+ "cells": 3025,
+ "madeFrom": "the master: mane 3, snout 2, chin and shoulder 1 to the right; eyes shut"
+}

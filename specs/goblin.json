@@ -1,0 +1,274 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "goblin",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "subject": "a small stocky goblin warrior with olive-green skin, big pointed ears, a spiked dark-iron skull cap, a spiked steel shoulder pauldron, a brown leather tunic with crossed straps and a short curved rusty scimitar",
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same face and the same orange eyes",
+  "weapon": {
+   "noun": "blade",
+   "design": "a SHORT curved scimitar of dull grey steel with a rust-brown edge, a small iron crossguard and a brown grip",
+   "lengthCells": 12,
+   "lengthFrom": "the crossguard",
+   "heldIn": "his forward hand (the hand on the viewer's left)"
+  },
+  "keep": [],
+  "noAdded": "the one spiked pauldron stays only on his rear shoulder and nothing is added on his front shoulder or anywhere else"
+ },
+ "poses": {
+  "raisea": {
+   "take": 1,
+   "weapon": "moves",
+   "label": "攻擊：舉刀中間格 A",
+   "motion": "he starts to lift his curved blade for a big downward slash: his forward arm (the arm on the viewer's left, the one that holds the blade) bends and lifts the blade hand up to the height of his chest in front of his body, and the curved blade points forward and up toward the upper left corner at about forty-five degrees; his rear arm (on the viewer's right, with the steel bracer) stays beside his hip with the hand in a fist; his upper body straightens a little"
+  },
+  "raiseb": {
+   "take": 1,
+   "weapon": "moves",
+   "label": "攻擊：舉刀中間格 B",
+   "motion": "he lifts his curved blade for a big downward slash: his forward arm (the arm on the viewer's left, the one that holds the blade) is bent and raised so that his blade hand is in front of his face at the height of his chin, and the curved blade points straight up, rising above the front of his spiked helmet; his rear arm (on the viewer's right, with the steel bracer) pulls back beside his hip with the hand in a fist; his upper body leans back a little toward the right; his mouth opens in a snarl"
+  },
+  "windup": {
+   "round": 2,
+   "take": 2,
+   "weapon": "moves",
+   "label": "攻擊：舉起 windup",
+   "tip": [
+    25,
+    2
+   ],
+   "trim": {
+    "guard": [
+     11,
+     10
+    ],
+    "tip": [
+     28,
+     2
+    ],
+    "shift": [
+     -4,
+     2
+    ],
+    "keepTip": 6,
+    "review": "review/goblin-windup-blade-trim.png"
+   },
+   "motion": "he raises his curved blade for a big downward slash: his forward arm (the arm on the viewer's left, the one that holds the blade) lifts the blade up and back so that his blade hand is just above the front of his spiked helmet, and the curved blade points up and back toward the upper right corner, rising above his head; his rear arm (on the viewer's right, with the steel bracer) pulls back beside his hip with the hand in a fist; his upper body leans back a little toward the right; his mouth opens in a snarl"
+  },
+  "strike": {
+   "round": 2,
+   "take": 1,
+   "weapon": "moves",
+   "label": "攻擊：揮到底 strike＝hit",
+   "tip": [
+    0,
+    20
+   ],
+   "motion": "he is in the middle of a fast slash toward the left: his forward arm (the arm that holds the blade, on the viewer's left) has swung down from above his head and is stretched straight out toward the left edge at shoulder height, and the curved blade points straight forward to the left, level, ahead of his fist; his rear arm (on the viewer's right, with the steel bracer) swings back behind his hip; his upper body leans forward a little toward the left; his mouth is open in a snarl"
+  },
+  "follow": {
+   "round": 2,
+   "take": 1,
+   "weapon": "moves",
+   "label": "攻擊：揮完 follow",
+   "tip": [
+    0,
+    49
+   ],
+   "motion": "he has just finished a fast downward slash toward the left: his forward arm (the arm that holds the blade, on the viewer's left) has swung down and is stretched forward and down toward the lower left, so that his blade hand is in front of his knees on the left side and the curved blade points down and forward toward the lower left, its tip a little above the ground ahead of his front foot and never lower than the soles of his feet; his rear arm (on the viewer's right) swings back a little behind him; his upper body leans forward a little toward the left"
+  },
+  "hurt-light": {
+   "take": 1,
+   "weapon": "still",
+   "label": "受傷：輕",
+   "motion": "he flinches from a hit coming from the left (the side he faces): his head is thrown back a little, his eyes are squeezed shut, his mouth is open in a pained grimace, his shoulders hunch up, his upper body leans back a little toward the right edge of the picture and his knees bend a little"
+  },
+  "hurt": {
+   "round": 2,
+   "take": 2,
+   "weapon": "still",
+   "label": "受傷：重",
+   "motion": "he is knocked back by a hard hit coming from the left (the side he faces): his head is thrown back so that his face tilts up toward the upper left, his eyes are squeezed shut and his mouth is wide open in a yell; his helmet tilts back together with his head; his shoulders and upper body lean back toward the right edge of the picture by about two pixels; his rear arm (on the viewer's right, with the steel bracer) flies out a little behind him"
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/goblin-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": true,
+   "points": 10
+  },
+  "recover": {
+   "file": "clips/goblin-recover-t01-veo31lite.mp4",
+   "reverse": true,
+   "points": 10,
+   "fix": {
+    "stance": "master",
+    "stanceFrame": 0,
+    "pose": "follow",
+    "poseFrame": 191,
+    "learn": "186-190",
+    "frames": [
+     189,
+     187,
+     185,
+     184,
+     183,
+     182,
+     181,
+     10,
+     9,
+     8,
+     7
+    ]
+   }
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "eyes": "16,14:22,15:24,14:24,15",
+   "ms": [
+    700,
+    700,
+    450,
+    120,
+    130,
+    700
+   ]
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk",
+   "loop": "cycle",
+   "pick": [
+    85,
+    88,
+    91,
+    94,
+    97,
+    100,
+    103,
+    106
+   ],
+   "ms": [
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    167
+   ],
+   "lock": {
+    "parts": [
+     "torso:20,24,37,41:interior:0.20",
+     "head:10,0,45,26:replace:0:@torso",
+     "pauldron:34,15,48,29:interior:0.30"
+    ],
+    "review": "review/goblin-walk-lock/compare-before-after.png"
+   }
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "jumpOk": [
+    [
+     3,
+     4
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raisea",
+     "ms": 70
+    },
+    {
+     "pose": "raiseb",
+     "ms": 70
+    },
+    {
+     "pose": "windup",
+     "ms": 220
+    },
+    {
+     "pose": "strike",
+     "ms": 90,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 130
+    },
+    {
+     "clip": "recover",
+     "frame": 185,
+     "ms": 70
+    },
+    {
+     "clip": "recover",
+     "frame": 8,
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "frames": [
+    {
+     "clip": "recover",
+     "frame": 0,
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "clip": "recover",
+     "frame": 0,
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--blade",
+   "3:42,3",
+   "--blade",
+   "4:1,28",
+   "--blade",
+   "5:8,57",
+   "--walk-stride",
+   "37.5",
+   "--key",
+   "#ff00ff"
+  ]
+ }
+}

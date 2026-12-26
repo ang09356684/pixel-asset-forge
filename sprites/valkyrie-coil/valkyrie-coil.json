@@ -1,0 +1,191 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "valkyrie-coil",
+ "size": [
+  81,
+  75
+ ],
+ "cells": 3233,
+ "colours": 67,
+ "palette": [
+  "#1e130f",
+  "#1e3a43",
+  "#214854",
+  "#25525c",
+  "#28282a",
+  "#2e2729",
+  "#31170c",
+  "#322a2c",
+  "#33180f",
+  "#38626a",
+  "#443738",
+  "#476175",
+  "#4a777a",
+  "#4f454c",
+  "#4f8180",
+  "#554b51",
+  "#566b7d",
+  "#583d2e",
+  "#60869c",
+  "#6a302d",
+  "#6c432c",
+  "#6e6972",
+  "#74492e",
+  "#76523d",
+  "#7d4f31",
+  "#807b84",
+  "#878390",
+  "#88b2c6",
+  "#8a3839",
+  "#8b93a5",
+  "#8f5d37",
+  "#943f3e",
+  "#969ba9",
+  "#974c1d",
+  "#9f6a37",
+  "#a74e49",
+  "#a86153",
+  "#b0957e",
+  "#b3adb3",
+  "#b69d89",
+  "#b9813c",
+  "#bcb6ba",
+  "#be5c4f",
+  "#c28a40",
+  "#c46454",
+  "#c9a97a",
+  "#cdc5c0",
+  "#ce6e5a",
+  "#cf9845",
+  "#d5d0c8",
+  "#daa341",
+  "#e08265",
+  "#e2ae4c",
+  "#e3dad0",
+  "#e4660a",
+  "#ecbc57",
+  "#ecf1f8",
+  "#ed8a68",
+  "#f3a680",
+  "#f7bd94",
+  "#fac79f",
+  "#faf3e0",
+  "#fcd672",
+  "#fdfdfc",
+  "#ffc222",
+  "#ffe3c2",
+  "#ffe48d"
+ ],
+ "feet": {
+  "middle": 55.0,
+  "row": 73
+ },
+ "anchor": [
+  48.5,
+  74
+ ],
+ "change": "She gathers all her strength before a leap, and the heavy axe drags BEHIND her. Her feet are apart, the rear foot (on the viewer's left) flat on the ground and the front foot (on the viewer's right) flat on the ground about 34 squares in front of it. BOTH knees are deeply bent and point to the right, her hips have sunk about 10 squares lower than on the first figure, and most of her weight rests on the bent rear leg. Her upper body leans a little forward and is TWISTED to the back: the shoulder nearer to the viewer is pulled back to the left. On the first figure only one hand holds the axe; here BOTH hands hold it, and no hand is empty. Both arms reach down and back, both fists close around the shaft in front of her hips, one fist about 14 squares away from the other. The shaft slopes DOWN to the LEFT, about 12 degrees: the small golden point is about 10 squares in front of her front knee and a little higher than her belt, the shaft runs from there across the front of her hips to the axe head, which is at the far LEFT behind her rear knee. The blade hangs DOWN from the shaft, its curved cutting edge points to the ground and stays about 6 squares above it. Her head is held up and she looks to the right; nothing covers her face",
+ "masterAt": [
+  20,
+  -8
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -1.0,
+   1.0
+  ],
+  "equal": 3087,
+  "cells": 3087,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   1.0,
+   -0.5
+  ],
+  "flat": 15230,
+  "flatUnshifted": 15230,
+  "cells": 15232
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 76
+  },
+  "measured": {
+   "lift": 1.04,
+   "top": 76.04
+  },
+  "x": 7.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 28.5,
+   "pose": 55.5
+  },
+  "front": 32.5,
+  "back": 48.5,
+  "topCell": 76,
+  "lowestCell": 1
+ },
+ "head": {
+  "box": "11,0,41,23",
+  "without": [
+   "11,14,18,23"
+  ],
+  "likeness": 0.933,
+  "turnForward": 0.0,
+  "at": [
+   28,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 1
+ },
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 5,
+  "bareCells": 38,
+  "lineCellsAdded": 36,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/valkyrie-coil-take1-onkey.png",
+  "sha256": "93a314c90cb24511c42538d7a29d1ebe98c6edc5ad2ce4e6c2dd8a1ad70b9fae"
+ },
+ "files": {
+  "sprite": "valkyrie-coil.png",
+  "review": "valkyrie-coil-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

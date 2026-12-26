@@ -1,0 +1,188 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "alchemist",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 82,
+ "master": {
+  "path": "sprites/alchemist/alchemist.png",
+  "size": [
+   58,
+   82
+  ],
+  "anchor": [
+   26.0,
+   81.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    63,
+    82
+   ],
+   "columns": 7,
+   "frames": 7,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    160,
+    360,
+    60,
+    40
+   ],
+   "anchor": [
+    26.0,
+    81.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/alchemist-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    59,
+    82
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    27.0,
+    81.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/alchemist-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    58,
+    82
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    710,
+    660,
+    380,
+    120,
+    200,
+    660
+   ],
+   "anchor": [
+    26.0,
+    81.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/alchemist-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    53,
+    30
+   ],
+   [
+    53,
+    30
+   ],
+   [
+    53,
+    30
+   ],
+   [
+    54,
+    27
+   ],
+   [
+    54,
+    27
+   ],
+   [
+    54,
+    27
+   ],
+   [
+    54,
+    27
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "nature",
+  "offsetsFromAnchor": [
+   [
+    27.5,
+    -50.5
+   ],
+   [
+    27.5,
+    -50.5
+   ],
+   [
+    27.5,
+    -50.5
+   ],
+   [
+    28.5,
+    -53.5
+   ],
+   [
+    28.5,
+    -53.5
+   ],
+   [
+    28.5,
+    -53.5
+   ],
+   [
+    28.5,
+    -53.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/alchemist-px"
+}

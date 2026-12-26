@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/naga-bend.py",
+ "kind": "pose",
+ "name": "naga-windup",
+ "masterAt": [
+  -5,
+  -1
+ ],
+ "anchor": [
+  29.0,
+  85
+ ],
+ "size": [
+  58,
+  85
+ ],
+ "cells": 2875,
+ "madeFrom": "the model's picture, leaning back 5 at the head to 1 at row 62, row 62 taken out (1 lower)"
+}

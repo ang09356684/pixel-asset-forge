@@ -1,0 +1,165 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "steamwright",
+ "size": [
+  54,
+  85
+ ],
+ "cells": 2510,
+ "colours": 48,
+ "palette": [
+  "#1e130f",
+  "#2e1b14",
+  "#351f16",
+  "#3d2318",
+  "#482418",
+  "#4e2d21",
+  "#534235",
+  "#562f22",
+  "#573626",
+  "#626368",
+  "#633622",
+  "#70472d",
+  "#707478",
+  "#753923",
+  "#79624c",
+  "#7c1e19",
+  "#7c4b2e",
+  "#7c654e",
+  "#7e8286",
+  "#8a241c",
+  "#90562f",
+  "#969d9e",
+  "#996b34",
+  "#9d4c38",
+  "#a17d60",
+  "#a65c30",
+  "#b0a698",
+  "#b8803a",
+  "#bcb4a6",
+  "#c13226",
+  "#c16e3e",
+  "#c28c40",
+  "#c49b75",
+  "#c83928",
+  "#c8a47d",
+  "#c9bfac",
+  "#cd9947",
+  "#ce7e50",
+  "#d8b487",
+  "#dddad2",
+  "#e1c598",
+  "#ea9062",
+  "#eae8da",
+  "#ebb857",
+  "#f6c96c",
+  "#fac68e",
+  "#ffe89c",
+  "#fff9f7"
+ ],
+ "feet": {
+  "middle": 23.5,
+  "row": 84
+ },
+ "anchor": [
+  24.0,
+  85
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.5,
+    0.5
+   ],
+   "equal": 2478,
+   "cells": 2478,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.5,
+    0.0
+   ],
+   "flat": 17383,
+   "flatUnshifted": 17382,
+   "cells": 17408
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 5,
+   "bareCells": 37,
+   "lineCellsAdded": 49,
+   "closed": true,
+   "offset": [
+    0,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 85,
+ "masterHeightRows": 82,
+ "solesBelowMasters": 0.0,
+ "warnings": [
+  "the redrawn body is 85 rows tall, its ruler's 82: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/steamwright-redraw-take2-onkey.png",
+  "sha256": "69f1eb05808b233820821b92ec3a786fe78141bdbf1791de852abc3f4db8e09d"
+ },
+ "files": {
+  "sprite": "steamwright.png",
+  "how": "steamwright-how.png",
+  "review": "steamwright-review.png",
+  "grounds": "steamwright-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   52,
+   82
+  ],
+  "colours": 23,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 82,
+  "lowered": []
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "assassin",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 82,
+ "master": {
+  "path": "sprites/assassin/assassin.png",
+  "size": [
+   62,
+   82
+  ],
+  "anchor": [
+   30.0,
+   81.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    88,
+    82
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    40,
+    120,
+    200,
+    120,
+    160,
+    100
+   ],
+   "anchor": [
+    42.0,
+    81.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 360,
+     "frame": 3
+    }
+   ],
+   "source": "sets/assassin-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    64,
+    82
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    32.0,
+    81.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/assassin-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    62,
+    82
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    30.0,
+    81.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/assassin-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   87,
+   30
+  ],
+  "reach": 46.0
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/assassin-px"
+}

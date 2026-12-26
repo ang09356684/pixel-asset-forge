@@ -1,0 +1,251 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "skeleton_soldier_1",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "green",
+ "promptLog": "requests/skeleton_soldier_1-index-pending.json",
+ "subject": "skeleton guardsman with a very big round bare skull, a dark iron breastplate, a torn dark red cape and a pointed slate-blue shield with a red star on his rear forearm, holding one straight double-edged short sword",
+ "design": {
+  "spec": "requests/skeleton_soldier_1-design.json",
+  "ref": "requests/skeleton_soldier_1-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 72,
+  "beside": "sprites/banshee/banshee.png",
+  "rulerColors": 32,
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same big round skull with the same black eye sockets and the same teeth",
+  "weapon": {
+   "noun": "sword",
+   "design": "a STRAIGHT double-edged short sword of pale grey steel with one dark groove along its middle, a straight iron crossguard with ball-shaped ends and a round pommel",
+   "lengthCells": 18,
+   "lengthFrom": "the crossguard",
+   "heldIn": "his forward hand (the hand on the viewer's left)"
+  },
+  "keep": [
+   "the pointed shield with its red star stays upright on his rear forearm (on the viewer's right) exactly as it is now, the same size and in the same place",
+   "the torn red cape stays behind his back and does not reach farther to the right than now",
+   "the belt, the hip plates, the cloth strip, both legs and both feet stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second weapon, no scarf, no helmet and no extra armour is added anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：舉起",
+   "room": "8,21,6,3",
+   "tip": [
+    6,
+    5
+   ],
+   "motion": "he lifts his straight sword for a clean downward cut: his forward arm (the arm on the viewer's left, the one that holds the sword) is RAISED with the elbow bent, so that his fist is in the empty space to the left of his teeth, as high as his nose hole, far ABOVE his belt: about ten pixels farther to the left and about thirty-one pixels higher than now, with a small empty gap between the fist and his teeth; the sword stands straight UP from the fist like a salute, seen from the side with its whole crossguard, in the empty space to the left of the skull, so that nothing covers the skull; its point is only a little higher than the top of the skull; the sword does not grow: from the crossguard to the point it is clearly SHORTER than his skull is high, only a little more than two thirds of the height of the skull from the chin to the top; his other arm (on the viewer's right) with the pointed shield stays exactly where it is now; the place in front of his belt and his front knee where the sword was before is now empty background",
+   "take": 1,
+   "given": true
+  },
+  "windup": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：蓄力",
+   "room": "10,16,8,3",
+   "tip": [
+    26,
+    0
+   ],
+   "motion": "he holds his straight sword raised over his head for a clean downward cut: his forward arm (the arm on the viewer's left, the one that holds the sword) is RAISED with the elbow a little bent, so that his fist is in the empty space just to the left of his forehead, as high as the top edge of his eye sockets, far ABOVE his chin: about eight pixels farther to the left and about thirty-eight pixels higher than now, and the sword leans BACK from the fist over his head: it points up and toward the RIGHT at about fifty degrees above level, just above the front of the round skull, so that the whole outline of the skull can still be seen below the blade; the sword does not grow: from the crossguard to the point it is clearly SHORTER than his skull is high, only a little more than two thirds of the height of the skull from the chin to the top; nothing covers his eye sockets or his teeth; nothing reaches farther to the right than his cape does now; his skull leans back a very little toward the right and his jaw opens; his other arm (on the viewer's right) with the pointed shield stays exactly where it is now; the place in front of his belt and his front knee where the sword was before is now empty background",
+   "take": 1,
+   "given": true
+  },
+  "strike": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "room": "29,6,6,3",
+   "tip": [
+    0,
+    26
+   ],
+   "motion": "his clean downward cut lands on an enemy who stands in front of him at the left: his upper body and his skull lean FORWARD toward the left by about three pixels; his forward arm (the arm on the viewer's left, the one that holds the sword) is RAISED to the height of his shoulder and reaches out level in front of him toward the left, so that his fist is level with his chin, in the empty space to the left of his chin, far ABOVE his belt: about twenty-four pixels farther to the left and about twenty-three pixels higher than now; the sword continues the line of the arm to the left: it lies LEVEL, seen from the side with its whole straight blade, and its point is as high as the fist, never higher; the sword does not grow: from the crossguard to the point it is clearly SHORTER than his skull is high, only about three quarters of the height of the skull from the chin to the top, so the point is only about twenty-three pixels farther to the left than it is now; his other arm (on the viewer's right) with the pointed shield stays exactly where it is now; his jaw is wide open; the place in front of his belt and his front knee where the sword was before is now empty background",
+   "take": 1,
+   "given": true
+  },
+  "follow": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：收勢",
+   "room": "17,6,6,3",
+   "tip": [
+    0,
+    58
+   ],
+   "motion": "he has just finished a clean downward cut toward the left: his upper body and his skull lean FORWARD toward the left by about three pixels; his forward arm (the arm on the viewer's left, the one that holds the sword) is stretched forward and DOWN toward the lower left, so that his fist is in the empty space to the left of his front knee, as high as his belt: about fifteen pixels farther to the left than now and about three pixels higher; the sword continues the line of the arm: it points DOWN and forward from the fist toward the lower left, about forty degrees below level, seen from the side with its whole straight blade, so that its point is the LOWEST part of the sword, as high as the middle of his front shin, about thirteen pixels above the ground, well to the left of his front foot, and never lower than the soles of his feet; the sword does not grow: from the crossguard to the point it is clearly SHORTER than his skull is high, only a little more than two thirds of the height of the skull from the chin to the top; his other arm (on the viewer's right) with the pointed shield stays exactly where it is now; his teeth are closed; the place in front of his breastplate is empty background",
+   "take": 1,
+   "given": true
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/skeleton_soldier_1-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": true,
+   "points": 10,
+   "request": {
+    "extra": "He walks in place toward the LEFT with steady, very SHORT marching steps: when a foot is set down in front, its heel lands right beside the toes of the other foot, so that there is no gap between the two feet and they are clearly closer together than in the first frame; the feet are never as far apart as in the first frame while he walks. He keeps exactly the same three-quarter view facing left as in the first frame for the whole clip and never turns toward the camera or away. His two thin bone legs step in turn: the front leg and the back leg swing forward and back one after the other, the knees bend, and one foot is always flat on the ground line. The bones of his legs, his greaves and his toes stay as pale and as bright as in the first frame. He does not run and does not lean farther forward than in the first frame. His forward hand (on the viewer's left) grips the same straight sword for the whole clip: the sword keeps pointing level and forward in front of him exactly as in the first frame, swings only a very little with the step, never reaches farther forward than in the first frame, never bends and never changes its length; the hand, the crossguard and the handle look exactly as in the first frame and nothing new shows under the hand. The pointed shield with its red star stays upright on his rear forearm in the same place, the same size and the same shape. His skull, the breastplate and both pauldrons keep their shape; the torn red cape hangs down behind him and sways only a little, it never streams out behind him and never reaches farther to the right than in the first frame. No scarf, no dust, no stones, no shadow, no ground line and no effects appear."
+   }
+  },
+  "walk-fit": {
+   "file": "clips/skeleton_soldier_1-walk-t01-veo31lite.mp4",
+   "job": "jobs/skeleton_soldier_1-px-walk",
+   "frames": "frames/skeleton_soldier_1-walk-fit"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d",
+   "ms": [
+    720,
+    640
+   ]
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk-fit",
+   "loop": "cycle",
+   "ms": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+   ],
+   "pick": [
+    80,
+    83,
+    85,
+    88,
+    93,
+    95,
+    98,
+    101
+   ],
+   "lock": {
+    "parts": [
+     "torso:28,24,43,36:interior:0",
+     "head:24,0,45,17:replace:0",
+     "jaw:27,17,38,25:interior:0:@head",
+     "pauldron:41,18,53,28:interior:0:@torso",
+     "shield:43,28,60,50:interior:0"
+    ],
+    "review": "review/skeleton_soldier_1-walk-lock/compare-before-after.png"
+   }
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,24,12,4"
+   },
+   "jumpOk": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 110
+    },
+    {
+     "pose": "windup",
+     "ms": 250
+    },
+    {
+     "pose": "strike",
+     "ms": 90,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 140
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,24,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--walk-stride",
+   "46"
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dark_lord-hurt-light",
+ "size": [
+  70,
+  76
+ ],
+ "cells": 2520,
+ "colours": 45,
+ "palette": [
+  "#000000",
+  "#0a0a0a",
+  "#0e0e0d",
+  "#1a100f",
+  "#1c1616",
+  "#221a1a",
+  "#261010",
+  "#291f1f",
+  "#2b2727",
+  "#352e2d",
+  "#382721",
+  "#3a1515",
+  "#3d393c",
+  "#42312c",
+  "#451716",
+  "#4c3732",
+  "#4e423e",
+  "#504b4b",
+  "#595453",
+  "#5c2623",
+  "#5f3e34",
+  "#63605e",
+  "#641a18",
+  "#664d46",
+  "#6e6965",
+  "#725b56",
+  "#741f1d",
+  "#7a746f",
+  "#7d201e",
+  "#805242",
+  "#807b76",
+  "#8c6556",
+  "#8f8a85",
+  "#a09691",
+  "#a67664",
+  "#a9a29c",
+  "#ae2c26",
+  "#ae9182",
+  "#b8aea8",
+  "#c23027",
+  "#c8c0b9",
+  "#d1362e",
+  "#d4d0cb",
+  "#e0dcd6",
+  "#e43c2c"
+ ],
+ "feet": {
+  "middle": 38.5,
+  "row": 75
+ },
+ "anchor": [
+  39.0,
+  76
+ ],
+ "change": "he is pushed back a little by a hit coming from the left (the side he faces): his upper body straightens a little and leans back, so that his helmet is about six pixels further to the RIGHT and two pixels higher than it is now, tipped back a little so that the visor points straight to the left instead of down to the left, and his scarf, chest, shoulders and spiked pauldron are about four pixels further to the right than now; it is the same helmet in the same side view, with the pointed brow toward the left edge and both horns sweeping backward as now, and neither his helmet nor his chest turns toward the viewer; his hips and knees stay where they are; the sabre stays in his forward hand (on the viewer's left) in front of his belt, pointing forward and up toward the upper left exactly as it is held now, exactly as long and exactly the same design; his helmet keeps exactly its shape and size, with the same two horns, the same closed visor and the same small red eye, and no part of it opens; his legs, knee guards, boots, armour skirt, the cloth panel in front and the torn cape stay exactly as they are now, in exactly the same place; his rear arm (on the viewer's right) with its empty gauntlet and the spiked pauldron keep their design and stay beside his body; no second sabre and no extra armour is added anywhere; he keeps exactly the same view facing left; there is no slash trail, no crescent, no glow, no light, no sparks and no smoke anywhere; his feet stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  1
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 1664,
+  "cells": 2538,
+  "share": 0.6556
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1677,
+  "cellsTaken": 1054,
+  "newCells": 219,
+  "cellsEmptied": 237,
+  "extraGroups": [
+   {
+    "cells": 12,
+    "emptied": 0,
+    "box": [
+     55,
+     46,
+     61,
+     52
+    ]
+   },
+   {
+    "cells": 15,
+    "emptied": 0,
+    "box": [
+     58,
+     46,
+     66,
+     50
+    ]
+   },
+   {
+    "cells": 165,
+    "emptied": 0,
+    "box": [
+     39,
+     51,
+     69,
+     69
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1703,
+ "masterCells": 2538,
+ "masterKeptShare": 0.671,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 3,
+  "bareCells": 3,
+  "lineCellsAdded": 3,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dark_lord-hurt-light-r3-take1-onkey.png",
+  "sha256": "5c61b9776efdb1b6cf476c9ac44eb502eb69a647c6781053243cb53afb12fbf2"
+ },
+ "files": {
+  "sprite": "dark_lord-hurt-light.png",
+  "review": "dark_lord-hurt-light-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

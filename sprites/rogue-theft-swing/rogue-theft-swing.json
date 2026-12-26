@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/rogue-fix_steal.py",
+ "kind": "pose",
+ "name": "rogue-theft-swing",
+ "masterAt": [
+  -1,
+  -5
+ ],
+ "anchor": [
+  26.0,
+  81
+ ],
+ "size": [
+  63,
+  81
+ ],
+ "cells": 2228,
+ "madeFrom": "swing, take 1, without the scarf end"
+}

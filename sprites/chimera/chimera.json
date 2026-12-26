@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "chimera",
+ "size": [
+  82,
+  84
+ ],
+ "cells": 4062,
+ "colours": 48,
+ "palette": [
+  "#110904",
+  "#140e08",
+  "#1b120b",
+  "#23170f",
+  "#292018",
+  "#2a3613",
+  "#303e16",
+  "#33180d",
+  "#331a26",
+  "#33291f",
+  "#3c1f31",
+  "#3e3328",
+  "#463b31",
+  "#49581e",
+  "#4c1b0b",
+  "#51601f",
+  "#544433",
+  "#58200c",
+  "#5d2f46",
+  "#64310b",
+  "#68533f",
+  "#6f2712",
+  "#753f0f",
+  "#768231",
+  "#78634c",
+  "#7f445b",
+  "#7f8c37",
+  "#843817",
+  "#876f54",
+  "#8d4c15",
+  "#977c5b",
+  "#9a5b18",
+  "#9aa84d",
+  "#a62f1a",
+  "#aa8c66",
+  "#ae986e",
+  "#b16c1e",
+  "#b76043",
+  "#bf7b27",
+  "#c2a47c",
+  "#cc7450",
+  "#ce8a30",
+  "#ceb38e",
+  "#dbc09a",
+  "#e09f42",
+  "#ebb054",
+  "#f3c23f",
+  "#face77"
+ ],
+ "feet": {
+  "middle": 48.0,
+  "row": 83
+ },
+ "anchor": [
+  51.5,
+  84
+ ],
+ "key": "blue",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.5,
+    -0.0
+   ],
+   "equal": 4064,
+   "cells": 4064,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.5,
+    0.0
+   ],
+   "flat": 13556,
+   "flatUnshifted": 13556,
+   "cells": 13568
+  },
+  "key": [
+   0,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    17,
+    9,
+    4
+   ],
+   "specks": 3,
+   "bareCells": 3,
+   "lineCellsAdded": 3,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 84,
+ "masterHeightRows": 84,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/chimera-redraw-take1-onkey.png",
+  "sha256": "d994703ad630267406b701ddc45cacd13e789602bbae0e5c8e7e003bc1132212"
+ },
+ "files": {
+  "sprite": "chimera.png",
+  "how": "chimera-how.png",
+  "review": "chimera-review.png",
+  "grounds": "chimera-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   82,
+   84
+  ],
+  "colours": 29,
+  "targetHeight": 84,
+  "heightAsked": 84,
+  "heightMade": 84,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  48.5,
+  84
+ ],
+ "anchorNote": "set by requests/chimera-anchor.py: midway between the front and the hind paws (the reader takes the lowest one)"
+}

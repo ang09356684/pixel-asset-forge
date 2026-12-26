@@ -1,0 +1,26 @@
+{
+  "name": "goblin_archer",
+  "subject": "a small hunched goblin archer, full body",
+  "identity": "stocky little goblin with grey-green skin, a long hooked nose, a wide toothy sneer, small glowing amber eyes and large pointed ears with bright green tips poking out of the hood; a worn brown leather hood with a long pointed tip that flops backward, patched with moss-green stains; a brown leather jerkin with one round leather shoulder pad on the rear shoulder, crossed leather straps over the chest and a brown belt with a square bronze buckle; a ragged grey cloth flap hanging from the belt in front; bare green forearms and hands; dark brown leather trousers with a round knee guard; big scuffed brown leather boots; a brown leather quiver full of pale fletched arrows on his back, sticking up behind the rear shoulder; he holds a simple curved short bow of plain brown wood with a thin dark bowstring in his forward hand",
+  "pose": "ready stance: crouched a little with knees bent and feet apart, flat on the ground, the bow held upright and lowered in front of him in the forward hand, the rear hand hanging near the belt, no arrow on the bow",
+  "recap": "small hunched goblin archer with grey-green skin, big pointed ears, a pointed brown leather hood, a brown leather jerkin with a shoulder pad and crossed straps, a quiver of arrows on his back and a plain wooden short bow",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/goblin_archer-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky)",
+    "copy": "face, ears, hood, body proportions, costume, colours, quiver and the bow design"
+  },
+  "opaque_parts": "hood tip, ears, bow and bowstring",
+  "extra_bans": [
+    "no arrow nocked on the bow",
+    "no arrow in his hands",
+    "no magic glow, sparkles or particles",
+    "no pixelation, no blocky pixels, no blur",
+    "no blood"
+  ]
+}

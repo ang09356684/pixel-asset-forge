@@ -1,0 +1,140 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "ogre-raise",
+ "size": [
+  82,
+  84
+ ],
+ "cells": 3887,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#080504",
+  "#16110d",
+  "#1c1511",
+  "#211c19",
+  "#2a2120",
+  "#302d2b",
+  "#35150f",
+  "#39261a",
+  "#3e3937",
+  "#402e20",
+  "#493323",
+  "#504640",
+  "#521f14",
+  "#563a26",
+  "#5f422c",
+  "#60524a",
+  "#6a4a30",
+  "#6b5c56",
+  "#712819",
+  "#76675f",
+  "#795637",
+  "#7a422c",
+  "#807169",
+  "#825e3d",
+  "#87543a",
+  "#8b6643",
+  "#8c7e74",
+  "#956d47",
+  "#9b3110",
+  "#9b8e84",
+  "#9d744d",
+  "#a47d54",
+  "#ab9f96",
+  "#af865a",
+  "#b09872",
+  "#b9ada4",
+  "#bb9163",
+  "#c69c6b",
+  "#cfa573",
+  "#d0c4bb",
+  "#d7ae7b",
+  "#dcb580",
+  "#dfd4cd",
+  "#e6c18c",
+  "#efd19c",
+  "#f48d31",
+  "#f5d7aa"
+ ],
+ "feet": {
+  "middle": 70.0,
+  "row": 83
+ },
+ "anchor": [
+  70.5,
+  84
+ ],
+ "change": "he starts to lift his mace for a heavy smash: his forward arm (the arm on the viewer's left, the one that holds the mace) bends at the elbow, so that his fist is in front of his belly, about four pixels farther to the LEFT and about seven pixels higher than now, just above the height of the belt buckle, clearly LOWER than his chin; the mace points steeply UP from his fist and leans only a little forward to the left, now seen from the side with its whole handle, so that the spiked ball is in the empty space in front of his nose and his mouth, with a clear empty gap between the spikes and his face; the ball is NOT farther to the left than it is now, and the farthest spike stays lower than the tips of his horns; the mace and the arm do not cover his face; his other arm (on the viewer's right) with its iron bracer stays at his side with the hand in a fist; his head, his chest and his face stay as they are now; the place in front of his front knee where the spiked ball was before is now empty background; the mace keeps exactly its size, curve and design: a heavy one-handed iron mace: a thick reddish-brown wooden handle and one big round dark-iron ball with short thick spikes at its end, exactly as long as it is now (about forty-two pixels from his fist, seen from the side; now it points partly toward the viewer and so looks shorter, to the tip, NOT longer); nothing is left in the place where the mace was held before; the spiked iron pauldron stays only on his rear shoulder (on the viewer's right), the same size and in the same place on that shoulder; the belt with its round skull buckle and small bones, the dark red loincloth, both legs with their shin guards and both bare feet stay exactly as they are now, in exactly the same place; no second weapon, no shield, no chain, no dust and no extra armour is added anywhere, and nothing is added on his front shoulder; he keeps facing left with the same broad ogre face with the same red-orange eye, the same short ivory tusks and the same two short dark-grey horns; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  5,
+  0
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 3278,
+  "cells": 3719,
+  "share": 0.8814
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 3283,
+  "cellsTaken": 942,
+  "newCells": 512,
+  "cellsEmptied": 343,
+  "extraGroups": []
+ },
+ "masterCellsKept": 3290,
+ "masterCells": 3719,
+ "masterKeptShare": 0.8846,
+ "newColours": 3,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 3,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/ogre-raise-take1-onkey.png",
+  "sha256": "15c1338b24e3aea8e3a12e9a43590805b3a4cddb0ff467b22e6811a3f13442d0"
+ },
+ "files": {
+  "sprite": "ogre-raise.png",
+  "review": "ogre-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

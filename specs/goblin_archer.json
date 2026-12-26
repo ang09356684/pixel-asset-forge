@@ -1,0 +1,169 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "goblin_archer",
+ "side": "enemy",
+ "facing": "left",
+ "type": "ranged",
+ "subject": "a small hunched goblin archer with grey-green skin, big pointed ears, a pointed brown leather hood, a brown leather jerkin with a shoulder pad and crossed straps, a quiver of arrows on his back and a plain wooden short bow",
+ "poses": {
+  "draw": {
+   "take": 1,
+   "copyReview": true
+  },
+  "hurt": {
+   "take": 3,
+   "request": "art/pixel/goblin_archer-ask-hurt-r2",
+   "image": "art/inbox/goblin_archer-hurt-take3.jpg",
+   "read": "art/pixel/goblin_archer-hurt-t3",
+   "copyReview": true
+  }
+ },
+ "clips": {
+  "idle": {
+   "file": "clips/goblin_archer-idle-t01-veo31lite.mp4",
+   "points": 10
+  },
+  "attack2": {
+   "file": "clips/goblin_archer-attack-t02-veo31lite.mp4",
+   "points": 10
+  },
+  "attack3": {
+   "file": "clips/goblin_archer-attack-t03-release-veo31lite.mp4",
+   "reverse": true,
+   "points": 10
+  },
+  "hurt": {
+   "file": "clips/goblin_archer-hurt-t01-omni12flash-3s.mp4",
+   "points": 9,
+   "fix": {
+    "stance": "master",
+    "stanceFrame": 0,
+    "pose": "hurt",
+    "poseFrame": 18,
+    "learn": "19-71",
+    "frames": [
+     15,
+     17
+    ]
+   }
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "clip",
+   "clip": "idle",
+   "finish": {
+    "mode": "cycle",
+    "start": 146,
+    "period": 40
+   }
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "restoreFace": {
+    "headBox": "9,0,38,27",
+    "faceBox": "13,11,28,25"
+   },
+   "frames": [
+    {
+     "clip": "attack2",
+     "frame": 9,
+     "ms": 80
+    },
+    {
+     "clip": "attack3",
+     "frame": 150,
+     "ms": 60
+    },
+    {
+     "clip": "attack3",
+     "frame": 154,
+     "ms": 60
+    },
+    {
+     "pose": "draw",
+     "ms": 230
+    },
+    {
+     "clip": "attack3",
+     "frame": 156,
+     "ms": 80,
+     "event": "hit"
+    },
+    {
+     "clip": "attack3",
+     "frame": 154,
+     "ms": 70
+    },
+    {
+     "clip": "attack3",
+     "frame": 152,
+     "ms": 70
+    },
+    {
+     "clip": "attack3",
+     "frame": 150,
+     "ms": 70
+    },
+    {
+     "clip": "attack3",
+     "frame": 148,
+     "ms": 80
+    },
+    {
+     "clip": "attack3",
+     "frame": 146,
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "clip",
+   "clip": "hurt",
+   "loop": "oneshot",
+   "pick": [
+    0,
+    15,
+    17,
+    18,
+    17,
+    0
+   ],
+   "ms": [
+    40,
+    70,
+    60,
+    120,
+    70,
+    60
+   ]
+  }
+ },
+ "lineup": {
+  "out": "review/goblin_archer-lineup-sets-v2",
+  "poses": [
+   "draw"
+  ]
+ },
+ "game": {
+  "style": "ranged",
+  "projectile": {
+   "frame": 3,
+   "compare": 4,
+   "png": "art/parts/goblin_archer-arrow.png",
+   "cells": "25:1-37,24:2-37,26:2-36,23:4-6,27:4-6,23:34-37,27:33-37,28:34-36",
+   "exclude": "26:12-14"
+  },
+  "extraArgs": [
+   "--projectile-png",
+   "art/parts/goblin_archer-arrow.png",
+   "--projectile-at",
+   "1,23"
+  ]
+ }
+}

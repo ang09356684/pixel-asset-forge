@@ -1,0 +1,294 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "goblin_archer",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 57,
+ "master": {
+  "path": "sprites/goblin_archer/goblin_archer.png",
+  "size": [
+   55,
+   57
+  ],
+  "anchor": [
+   30.5,
+   57.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    64,
+    58
+   ],
+   "columns": 8,
+   "frames": 11,
+   "durationsMs": [
+    80,
+    60,
+    60,
+    230,
+    80,
+    70,
+    70,
+    70,
+    80,
+    80,
+    80
+   ],
+   "anchor": [
+    39.5,
+    58.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 430,
+     "frame": 4
+    }
+   ],
+   "source": "sets/goblin_archer-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    61,
+    58
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    40,
+    70,
+    60,
+    120,
+    70,
+    60
+   ],
+   "anchor": [
+    31.5,
+    58.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/goblin_archer-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    55,
+    56
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    208,
+    209,
+    208,
+    209,
+    208,
+    208,
+    209,
+    208
+   ],
+   "anchor": [
+    30.5,
+    56.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/goblin_archer-px/idle"
+  }
+ },
+ "projectile": {
+  "image": "projectile.png",
+  "cell": [
+   37,
+   6
+  ],
+  "columns": 1,
+  "frames": 1,
+  "durationsMs": [
+   1000
+  ],
+  "loop": true,
+  "spawn": {
+   "action": "attack",
+   "event": "hit",
+   "fromFrame": 3,
+   "releaseFrame": 4,
+   "cellPos": [
+    0,
+    22
+   ],
+   "offsetFromAnchor": [
+    -39.5,
+    -36.0
+   ]
+  },
+  "paintedFrames": [],
+  "angledArrows": [],
+  "imagePoints": "right",
+  "trailColours": [
+   "#c8aa82",
+   "#a39a78",
+   "#b08a5f"
+  ],
+  "colours": {
+   "f": "#c8aa82",
+   "g": "#a39a78",
+   "a": "#b08a5f"
+  },
+  "rotations": {
+   "image": "projectile-rot.png",
+   "cell": [
+    37,
+    24
+   ],
+   "columns": 5,
+   "frames": 13,
+   "degrees": [
+    -36,
+    -30,
+    -24,
+    -18,
+    -12,
+    -6,
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36
+   ],
+   "tips": [
+    [
+     30.804,
+     -0.095
+    ],
+    [
+     32.759,
+     0.188
+    ],
+    [
+     34.011,
+     0.888
+    ],
+    [
+     35.95,
+     1.687
+    ],
+    [
+     36.14,
+     1.602
+    ],
+    [
+     36.159,
+     1.714
+    ],
+    [
+     37.0,
+     2.5
+    ],
+    [
+     36.746,
+     6.586
+    ],
+    [
+     36.815,
+     9.357
+    ],
+    [
+     35.054,
+     13.001
+    ],
+    [
+     34.667,
+     16.899
+    ],
+    [
+     32.975,
+     20.183
+    ],
+    [
+     31.063,
+     23.332
+    ]
+   ],
+   "tails": [
+    [
+     1.252,
+     21.761
+    ],
+    [
+     1.197,
+     19.012
+    ],
+    [
+     0.464,
+     16.037
+    ],
+    [
+     1.25,
+     13.113
+    ],
+    [
+     0.627,
+     10.031
+    ],
+    [
+     0.063,
+     6.064
+    ],
+    [
+     0.0,
+     2.7
+    ],
+    [
+     0.059,
+     3.414
+    ],
+    [
+     0.518,
+     2.309
+    ],
+    [
+     0.404,
+     2.056
+    ],
+    [
+     0.683,
+     2.101
+    ],
+    [
+     0.897,
+     2.471
+    ],
+    [
+     1.287,
+     2.018
+    ]
+   ],
+   "note": "degrees: positive = tip down for the arrow pointing right; tips/tails in cell units from the cell's top-left; 0 degrees is projectile.png itself"
+  }
+ },
+ "attackStyle": "ranged",
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/goblin_archer-px"
+}

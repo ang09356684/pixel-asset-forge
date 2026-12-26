@@ -1,0 +1,23 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dark_nun-fix_poses.py",
+ "kind": "pose",
+ "name": "dark_nun-hurt",
+ "masterAt": [
+  -1,
+  0
+ ],
+ "anchor": [
+  27.5,
+  76
+ ],
+ "size": [
+  53,
+  76
+ ],
+ "cells": 2091,
+ "handFix": {
+  "script": "requests/dark_nun-fix_poses.py",
+  "what": "made from the master: sheared to the right (halo 7, head 5-6, chest 2-4), eyes shut, mouth open"
+ }
+}

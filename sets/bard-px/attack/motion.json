@@ -1,0 +1,144 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "bard_attack",
+ "frames": {
+  "path": "frames/bard-attack-final",
+  "sha256": "98f5e912dcbaa7ecfc776d22abbfc544d219ef99fc54976d0fe0ab3286a9625b"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  5,
+  9,
+  74,
+  94
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#362013",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0013,
+  0.0918,
+  0.1774,
+  0.3306,
+  0.1774,
+  0.0013
+ ],
+ "clipDrift": [
+  0.0,
+  0.0914,
+  0.1761,
+  0.3293,
+  0.1761,
+  0.0
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2235,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 0,
+   "cells": 2297,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2248,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 3,
+   "cells": 2369,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2248,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2235,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  60,
+  160,
+  380,
+  160,
+  100,
+  90
+ ],
+ "totalMs": 950,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "custom:cast_start",
+   "atMs": 220
+  },
+  {
+   "name": "hit",
+   "atMs": 600
+  }
+ ],
+ "frameSize": [
+  69,
+  85
+ ],
+ "anchor": [
+  25.0,
+  83.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  215,
+  582,
+  792,
+  792,
+  428,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

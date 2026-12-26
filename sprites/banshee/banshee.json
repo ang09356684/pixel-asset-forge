@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "banshee",
+ "size": [
+  40,
+  69
+ ],
+ "cells": 1554,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#0f111d",
+  "#101320",
+  "#121625",
+  "#161c2d",
+  "#181e30",
+  "#1a2134",
+  "#1e2438",
+  "#20263c",
+  "#232b42",
+  "#262e47",
+  "#28314d",
+  "#2c3450",
+  "#2d3854",
+  "#303b58",
+  "#323f5d",
+  "#354360",
+  "#374665",
+  "#3a4a68",
+  "#3e5070",
+  "#405373",
+  "#435877",
+  "#485c7c",
+  "#4b6384",
+  "#4e6685",
+  "#526b8a",
+  "#5a7492",
+  "#5e7997",
+  "#6a83a4",
+  "#6c85a3",
+  "#718ba9",
+  "#7293ad",
+  "#7a94b4",
+  "#8097b6",
+  "#809cb4",
+  "#86a6bc",
+  "#8ba9bf",
+  "#92afc4",
+  "#98b6ca",
+  "#a1bbcc",
+  "#aac5d4",
+  "#b4ccdb",
+  "#bad2df",
+  "#bfd6e2",
+  "#d2e5ec",
+  "#d6e7ee",
+  "#d8e4e4",
+  "#daeaf0"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 64
+ },
+ "anchor": [
+  30.5,
+  69
+ ],
+ "key": "magenta",
+ "howZoom": 13,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   17.85,
+   17.85
+  ],
+  "lattice": {
+   "cell": 17.85,
+   "offset": [
+    0.39,
+    1.41
+   ],
+   "equal": 1613,
+   "cells": 1613,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    6.5,
+    -0.5
+   ],
+   "flat": 8618,
+   "flatUnshifted": 7865,
+   "cells": 8928
+  },
+  "key": [
+   255,
+   1,
+   254
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 41,
+   "bareCells": 20,
+   "lineCellsAdded": 25,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 57,
+ "masterHeightRows": 59,
+ "solesBelowMasters": -0.03,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/banshee-redraw-take1.jpg",
+  "sha256": "2c04fb579f6c3b2b8ba7392fb9da95cebf1fd3c8094020ae79078502a34308ee"
+ },
+ "files": {
+  "sprite": "banshee.png",
+  "how": "banshee-how.png",
+  "review": "banshee-review.png",
+  "grounds": "banshee-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   39,
+   69
+  ],
+  "colours": 15,
+  "targetHeight": 70,
+  "heightAsked": 70,
+  "heightMade": 69,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  30.5,
+  65
+ ],
+ "anchorNote": "asset-forge-3: forge read the feet at row 64 (the bulk of the skirt); the lowest wisp ends at row 68, so the anchor is moved to the true bottom (y 69) so that a floating ghost never pokes below the ground line"
+}

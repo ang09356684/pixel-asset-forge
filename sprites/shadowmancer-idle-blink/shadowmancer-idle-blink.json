@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "shadowmancer-idle-blink",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  28.0,
+  82
+ ],
+ "size": [
+  58,
+  83
+ ],
+ "cells": 2779,
+ "madeFrom": "sprites/shadowmancer/shadowmancer.png by requests/shadowmancer-lean.json"
+}

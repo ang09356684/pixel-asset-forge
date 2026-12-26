@@ -1,0 +1,141 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "goblin_archer-draw",
+ "size": [
+  64,
+  57
+ ],
+ "cells": 1815,
+ "colours": 50,
+ "palette": [
+  "#000000",
+  "#010101",
+  "#020202",
+  "#14120e",
+  "#191612",
+  "#2a231b",
+  "#382d1f",
+  "#3e3c2a",
+  "#422d1f",
+  "#444730",
+  "#4a3120",
+  "#4a4e35",
+  "#503c24",
+  "#505637",
+  "#523520",
+  "#554127",
+  "#565a42",
+  "#5a4f37",
+  "#5d643e",
+  "#613c22",
+  "#656b49",
+  "#674429",
+  "#6f7652",
+  "#715932",
+  "#72634a",
+  "#744b2d",
+  "#76664d",
+  "#767e57",
+  "#7f5030",
+  "#825a33",
+  "#82884f",
+  "#866f56",
+  "#898e52",
+  "#8a5f36",
+  "#946e34",
+  "#949662",
+  "#9b9c62",
+  "#9c663c",
+  "#a2aa6e",
+  "#a39a78",
+  "#a46b3a",
+  "#a88259",
+  "#aa7344",
+  "#b08a5f",
+  "#b17e3f",
+  "#b88a4b",
+  "#c2a178",
+  "#c8aa82",
+  "#e4d4a7",
+  "#e8c685"
+ ],
+ "feet": {
+  "middle": 39.0,
+  "row": 56
+ },
+ "anchor": [
+  39.5,
+  57
+ ],
+ "change": "he draws his bow to shoot to the left: his forward arm (the arm on the viewer's left) is raised and stretched straight out toward the left edge at shoulder height, holding the bow upright in front of him on the left side; his rear hand pulls the bowstring back to his cheek; one arrow lies on the bow with its head pointing to the left, just past the bow; he keeps facing left with his chest toward the viewer, and his face with the small yellow eye stays exactly as it is now; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  9,
+  0
+ ],
+ "lattice": {
+  "cell": 25.975,
+  "offset": [
+   1.09,
+   1.06
+  ],
+  "equal": 1176,
+  "cells": 1736,
+  "share": 0.6774
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 1185,
+  "cellsTaken": 784,
+  "newCells": 258,
+  "cellsEmptied": 180
+ },
+ "masterCellsKept": 1210,
+ "masterCells": 1736,
+ "masterKeptShare": 0.697,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 1,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/goblin_archer-draw-take1.jpg",
+  "sha256": "7fa4c2b55dc18bc61a0dad99e993c78b8485bf3f90ac9d95df50f09ac6a64549"
+ },
+ "files": {
+  "sprite": "goblin_archer-draw.png",
+  "review": "goblin_archer-draw-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

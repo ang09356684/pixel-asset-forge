@@ -1,0 +1,166 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "hacker",
+ "size": [
+  70,
+  86
+ ],
+ "cells": 2922,
+ "colours": 48,
+ "palette": [
+  "#1e130f",
+  "#224436",
+  "#261f1c",
+  "#294d3d",
+  "#2b2423",
+  "#2c5944",
+  "#302929",
+  "#353333",
+  "#367250",
+  "#3a8154",
+  "#3f3c3f",
+  "#403024",
+  "#49a654",
+  "#4e4b47",
+  "#529962",
+  "#593833",
+  "#59555f",
+  "#67645f",
+  "#684330",
+  "#699c7c",
+  "#6cbd72",
+  "#724934",
+  "#81938e",
+  "#84d095",
+  "#858184",
+  "#86796e",
+  "#895345",
+  "#8f6c44",
+  "#93875e",
+  "#989e9d",
+  "#9e6852",
+  "#a5b6a9",
+  "#ab8447",
+  "#b1c4b9",
+  "#b8efad",
+  "#b9b37d",
+  "#c0ccc4",
+  "#c28870",
+  "#c5a054",
+  "#cf9077",
+  "#d1b05c",
+  "#d79e84",
+  "#ddeadc",
+  "#e4c76f",
+  "#efb998",
+  "#f8d0ab",
+  "#fefdfc",
+  "#ffdeb8"
+ ],
+ "feet": {
+  "middle": 25.5,
+  "row": 85
+ },
+ "anchor": [
+  26.0,
+  86
+ ],
+ "key": "magenta",
+ "howZoom": 10,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2603,
+   "cells": 2603,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 15711,
+   "flatUnshifted": 15711,
+   "cells": 15744
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 14,
+   "bareCells": 114,
+   "lineCellsAdded": 128,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 87,
+ "masterHeightRows": 81,
+ "solesBelowMasters": 0.0,
+ "warnings": [
+  "the redrawn body is 87 rows tall, its ruler's 81: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/hacker-redraw-take1-onkey.png",
+  "sha256": "41001a1bfbb3c289e6617acbc9821dc7508b08c7e35e649b71b6b3fc337f9b36"
+ },
+ "files": {
+  "sprite": "hacker.png",
+  "how": "hacker-how.png",
+  "review": "hacker-review.png",
+  "grounds": "hacker-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   65,
+   83
+  ],
+  "colours": 22,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 83,
+  "lowered": []
+ },
+ "fixedBy": "requests/hacker-fix_master.py: aerial and hair lowered, 3 rows cut off the top"
+}

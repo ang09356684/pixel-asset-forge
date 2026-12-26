@@ -1,0 +1,178 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "naga",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 86,
+ "master": {
+  "path": "sprites/naga/naga.png",
+  "size": [
+   63,
+   86
+  ],
+  "anchor": [
+   34.0,
+   86.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    83,
+    86
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    80,
+    280,
+    90,
+    150,
+    90
+   ],
+   "anchor": [
+    54.0,
+    86.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 420,
+     "frame": 3
+    }
+   ],
+   "source": "sets/naga-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    63,
+    86
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    34.0,
+    86.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/naga-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    63,
+    86
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    700,
+    640,
+    480,
+    120,
+    140,
+    680
+   ],
+   "anchor": [
+    34.0,
+    86.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/naga-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    68,
+    86
+   ],
+   "columns": 8,
+   "frames": 12,
+   "durationsMs": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "anchor": [
+    34.0,
+    86.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/naga-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   35
+  ],
+  "reach": 54.0,
+  "bladeTips": {
+   "1": [
+    15,
+    25
+   ],
+   "2": [
+    26,
+    36
+   ],
+   "3": [
+    1,
+    35
+   ],
+   "4": [
+    19,
+    52
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 24.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/naga-px"
+}

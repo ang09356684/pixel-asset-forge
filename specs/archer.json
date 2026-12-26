@@ -1,0 +1,131 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "archer",
+ "side": "player",
+ "facing": "right",
+ "type": "ranged",
+ "subject": "a young elf archer woman with a long ash-blond high ponytail, a forest-green hooded cloak with gold trim, brown leather gear and an ornate dark-wood and gold recurve longbow",
+ "poses": {
+  "hurt": {
+   "take": 1,
+   "copyReview": true
+  }
+ },
+ "clips": {
+  "idle": {
+   "file": "clips/archer-idle-t01-veo31lite.mp4",
+   "points": 10
+  },
+  "attack": {
+   "file": "clips/archer-attack-t01-veo31lite.mp4",
+   "points": 10
+  },
+  "hurt3": {
+   "file": "clips/archer-hurt-t03-omni12flash-3s.mp4",
+   "points": 9,
+   "fix": {
+    "stance": "master",
+    "stanceFrame": 0,
+    "pose": "hurt",
+    "poseFrame": 34,
+    "learn": "35-71",
+    "frames": [
+     28,
+     31
+    ]
+   }
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "clip",
+   "clip": "idle"
+  },
+  "attack": {
+   "kind": "clip",
+   "clip": "attack",
+   "loop": "oneshot",
+   "pick": [
+    8,
+    11,
+    14,
+    17,
+    20,
+    23,
+    40,
+    70,
+    72,
+    74,
+    77,
+    80,
+    84,
+    88,
+    92,
+    96
+   ],
+   "ms": [
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    150,
+    45,
+    45,
+    45,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "events": [
+    {
+     "name": "hit",
+     "frame": 7
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "clip",
+   "clip": "hurt3",
+   "loop": "oneshot",
+   "pick": [
+    0,
+    28,
+    31,
+    34,
+    31,
+    0
+   ],
+   "ms": [
+    40,
+    70,
+    60,
+    120,
+    70,
+    60
+   ]
+  }
+ },
+ "lineup": {
+  "out": "review/archer-lineup-sets"
+ },
+ "game": {
+  "style": "ranged",
+  "extraArgs": [
+   "--key",
+   "#ff00ff",
+   "--angled-arrow",
+   "1:48,56:70,80",
+   "--angled-arrow",
+   "2:52,48.5:85,70.5",
+   "--angled-arrow",
+   "3:50,44.5:91.5,57.5",
+   "--angled-arrow",
+   "4:55,43.5:95.5,45.5"
+  ]
+ }
+}

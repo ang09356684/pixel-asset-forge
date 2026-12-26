@@ -1,0 +1,142 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "shaman-raise",
+ "size": [
+  56,
+  85
+ ],
+ "cells": 2371,
+ "colours": 46,
+ "palette": [
+  "#182628",
+  "#191413",
+  "#1a1412",
+  "#1e1816",
+  "#261c18",
+  "#2c2d2e",
+  "#2d484b",
+  "#2e1f18",
+  "#333638",
+  "#336664",
+  "#345c5a",
+  "#39251b",
+  "#3e3f44",
+  "#427874",
+  "#432a1e",
+  "#484c4d",
+  "#499492",
+  "#4c3220",
+  "#4d5a5e",
+  "#546961",
+  "#56b5b0",
+  "#593422",
+  "#5e7d70",
+  "#5f4029",
+  "#685542",
+  "#6c8779",
+  "#6e492e",
+  "#723c26",
+  "#796550",
+  "#82472e",
+  "#89ded2",
+  "#8a7356",
+  "#8e7f68",
+  "#905435",
+  "#987d57",
+  "#a18a70",
+  "#a35f3e",
+  "#ac9474",
+  "#b06e48",
+  "#b5a182",
+  "#bf7850",
+  "#c3ae88",
+  "#c67f57",
+  "#cfba8e",
+  "#decca4",
+  "#f0deb4"
+ ],
+ "feet": {
+  "middle": 48.5,
+  "row": 84
+ },
+ "anchor": [
+  33.0,
+  85
+ ],
+ "change": "he raises his staff high for a spell: his forward arm (the arm on the viewer's left, the one that holds the staff) bends at the elbow and lifts the staff straight up in front of him, so that his fist is at the height of his chin; he holds the staff at the same point as now and it stands almost UPRIGHT, its top tilted only a little back toward him, so that the gemstone is clearly HIGHER than the tips of the horns; the staff does not touch the mask or the horns; the whole staff is visible; his head, the skull mask, the horns, the mane and the fur mantle stay exactly as they are now, in exactly the same place; his rear arm stays as it is; the staff keeps exactly its size, curve and design: one plain straight brown wooden shaft with a small fork at its top that holds one round teal gemstone, and three short feathers just below it, all one piece, exactly as long as it is now (about forty-nine pixels from its lower end to the tip, NOT longer); nothing is left in the place where the staff was held before; the horns, the fur mantle and the bone necklace keep exactly their shape and size; his legs, his loincloth and his boots stay exactly as they are now, in exactly the same place; no second staff, no cord, no chain, no shield, no cape, no third arm and no extra armour is added anywhere; he keeps facing left with the same ivory beast skull mask with the same small teal eyes, the same two curved horns and the same dark teal mane; there is no magic circle, no glow, no light, no flame, no smoke, no orb and no particles anywhere, also not on the gemstone, the eyes, the body paint or his hands; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  -2,
+  9
+ ],
+ "lattice": {
+  "cell": 10.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 1984,
+  "cells": 2376,
+  "share": 0.835
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1985,
+  "cellsTaken": 705,
+  "newCells": 315,
+  "cellsEmptied": 292,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1986,
+ "masterCells": 2376,
+ "masterKeptShare": 0.8359,
+ "newColours": 1,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   26,
+   20,
+   18
+  ],
+  "specks": 4,
+  "bareCells": 6,
+  "lineCellsAdded": 5,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/shaman-raise-take1-onkey.png",
+  "sha256": "495290c2a71a863339cebdfa92e9d6b3ff8b37a9f47154e5904adee720a84d9a"
+ },
+ "files": {
+  "sprite": "shaman-raise.png",
+  "review": "shaman-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "handFix": {
+  "script": "requests/shaman-fix_poses.py",
+  "what": "lower shaft 9 rows shorter"
+ }
+}

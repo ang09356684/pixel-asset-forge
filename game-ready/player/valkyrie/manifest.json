@@ -1,0 +1,138 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "valkyrie",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 84,
+ "master": {
+  "path": "sprites/valkyrie/valkyrie.png",
+  "size": [
+   69,
+   84
+  ],
+  "anchor": [
+   28.5,
+   82.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    112,
+    91
+   ],
+   "columns": 7,
+   "frames": 7,
+   "durationsMs": [
+    240,
+    33,
+    167,
+    130,
+    240,
+    150,
+    140
+   ],
+   "anchor": [
+    34.5,
+    89.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "dash",
+     "atMs": 240,
+     "frame": 1
+    },
+    {
+     "name": "hit",
+     "atMs": 440,
+     "frame": 3
+    }
+   ],
+   "source": "sets/valkyrie-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    70,
+    84
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    29.5,
+    82.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/valkyrie-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    69,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    28.5,
+    82.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/valkyrie-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   102,
+   90
+  ],
+  "reach": 68.5,
+  "bladeTips": {
+   "3": [
+    102,
+    90
+   ],
+   "4": [
+    102,
+    90
+   ]
+  }
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/valkyrie-px"
+}

@@ -1,0 +1,354 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "martial_artist",
+ "side": "player",
+ "facing": "right",
+ "type": "melee",
+ "walks": false,
+ "subject": "a young bare-knuckle martial artist with bandaged forearms and empty hands",
+ "key": "magenta",
+ "promptLog": "requests/martial_artist-index-pending.json",
+ "design": {
+  "spec": "art/specs/martial_artist-new.json",
+  "take": 1,
+  "still": "art/inbox/martial_artist-new-A-fix.png",
+  "run": "art/master/martial_artist-new-words",
+  "out": "art/master/martial_artist-new"
+ },
+ "master": {
+  "design": "art/master/martial_artist-new",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/scholar/scholar.png",
+  "words": {
+   "size": "the second figure is the SAME character in the SAME pose and in the SAME size as the first figure, only drawn more cleanly: if it were moved to the left and laid over the first figure, the two outlines would cover each other square for square, the top of the hair, the tips of the fingers, both elbows, the tuft of the braid and both soles in the same places, and it is neither taller nor wider than the first figure; counted in squares, the whole second figure is {rows} squares tall from the top of the hair to the soles and about {columns} squares wide, and his head from the top of the hair to the chin is about 25 squares tall; both soles stand on ONE line; between the open hand and the face lies a strip of empty background at least ELEVEN squares wide; between the rear arm (on the viewer's left) and the side of the jacket lies one patch of empty background about FOUR squares wide and FOUR squares high, which is never filled; between the tails of the headband and the braid lies empty background as well, and the two tails are at least TWO squares apart; every square is filled with ONE flat colour, and inside a square there is no finer line, no smaller dot and no gradient",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are large, open and bright, never one dark bar across the face, and each eye is THREE squares tall: one nearly black upper lid, ONE square high, whose outer end lies one square lower, below it an amber iris TWO squares tall with clear eye white beside it. In BOTH eyes the iris is dark in its upper row and bright in its lower row; in the far eye the iris lies on the side of the nose and the eye white on the outer side, beside the hair, and in the near eye the eye white lies on the left of the iris; both irises are equally wide; the far eye (on the viewer's right) is drawn just as clearly as the near eye, with skin or hair between it and the edge of the face, and it is never left out, never a dot or a line smaller than one square; above each eye lies one thin dark eyebrow ONE square high that slopes down toward the nose, with at least one full row of skin between the eyebrow and the upper lid; the mouth is one thin dark line about THREE squares wide, a small calm smile; the yellow headband is ONE level, straight, unbroken bright yellow line across the whole forehead, exactly ONE square high and in ONE colour, from the hair at the left temple to the hair at the right temple; no lock of hair cuts it into pieces, no yellow square lies above or below it, and at least one row of skin lies between it and the eyebrows.",
+   "more": "The hair is painted in exactly three clearly different browns, a very dark brown in the gaps, a chestnut brown on the locks and a light brown as one band of shine, in broad pointed locks, and nothing in the hair is nearly black. The braid is THREE squares wide, in two browns, with one light square at about every third row and no chequered pattern, it has a dark outline on both sides, also where it passes the dark green collar, and it ends in a small tuft. Each tail of the headband is at least TWO squares wide. The yellow of the headband, of the edges and of the sash is a bright, clear golden YELLOW in its main tone and in its light tone, never brown and never the colour of the skin; only its folds are a dark ochre. The teal-green jacket has three clear steps, its bright parts are at least TWO steps lighter than its folds, and each golden edge is one unbroken line ONE square wide. The straight golden edge in the middle of the chest is not crossed by anything: beside it lie only four small golden bars, two on the left and two on the right, each TWO squares wide and ONE square high, with one square of teal between bar and edge; there are no curls, no crosses and no other pattern on the jacket. On EACH forearm and on EACH shin the bandage is one bright cream-white area with only THREE slanting dark lines ONE square wide and at least TWO rows of cream-white between them. One dark line separates the bandage at the wrist from the fingers, and one dark line separates the lower edge of the trousers from the bandages of the shins. The sand colour of the trousers is clearly darker and warmer than the bandages and has three clear steps. The open hand is seen from the side: the four fingers are ONE solid shape in the colour of the skin with at most TWO thin lines in it, and the thumb stands apart from them, with one square of empty background between."
+  },
+  "request": "art/pixel/martial_artist-ask-h83-r5",
+  "take": 2,
+  "head": {
+   "box": "13,0,36,24",
+   "without": [
+    "13,13,16,24",
+    "13,22,20,24",
+    "28,24,36,24"
+   ]
+  }
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same friendly, brave young face seen from the same side, with the same two large, open amber eyes under thin dark eyebrows, the same small mouth, the same chestnut-brown hair in pointed locks with a full fringe, the same narrow, unbroken mustard-yellow headband across the forehead and the same one thin brown braid",
+  "weapon": null,
+  "keep": [
+   "he faces right as he does now, and his face is seen from the same side",
+   "his clothes have the same parts and the same colours as now"
+  ],
+  "noAdded": "both his hands are EMPTY, and he has exactly two arms and two legs: no weapon, no staff, no glove, no bell, no ball and no third hand is added anywhere",
+  "noEffects": "there is no shock wave, no ring of air, no light, no glow, no dust, no smoke and no motion line anywhere, also not between or in front of his hands",
+  "unarmed": "兩手一直是空的；拳風、手掌推出的大鐘由特效畫",
+  "looks": "he wears the same clothes in the same colours as now: the sleeveless teal-green jacket with a high collar, golden edges, four small golden bars on the chest and long pointed panels like an open coat, the cream-white shirt with two short torn sleeves, the mustard-yellow sash with a knot and two long ends, the puffed sand-coloured trousers gathered below the knees, the cream-white bandages on both forearms, both palms and both shins, the dark brown cloth shoes with a golden edge; his upper arms are bare and slim"
+ },
+ "poses": {
+  "crouch": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 1：蹲低、兩拳收到胸前",
+   "stand": {
+    "lift": 0,
+    "top": 73,
+    "x": 3,
+    "wide": 46
+   },
+   "motion": "He drops low and coils up before he rushes at the enemy. His feet are CLOSER together than on the first figure: the front foot (on the viewer's right) is flat on the ground, the rear foot (on the viewer's left) is about 24 squares behind it, with the toes on the ground and the heel a little lifted. BOTH knees are deeply bent and point to the right, his hips have sunk about 10 squares lower than on the first figure, and his weight is on the front foot. His upper body leans FORWARD to the right, about 24 degrees from upright, the back is rounded and the shoulders are drawn up. BOTH arms are bent tightly and lie close to his body: both hands are closed FISTS in front of his chest, side by side, lower than his chin, and both elbows are at his ribs. The open hand that is raised on the first figure is now one of these two fists. His head is held up and he looks to the right; nothing covers his face",
+   "swing": "the two tails of the yellow headband, the ONE thin brown braid, the two ends of the yellow sash and the long pointed panels of the jacket are each as long and as thick as now, only their direction changes: the tails stream back to the left behind his head, almost level and lower than the top of his hair, and the braid streams to the left below them, with empty background between; the two ends of the sash hang down between his bent knees and swing a little to the left; the panels of the jacket swing back to the left behind his hips, and their points stay above the ground",
+   "detail": [
+    "No part of an arm or a hand is farther to the right than his front foot"
+   ],
+   "take": 1
+  },
+  "jab": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 2：前腳踏出、前手直拳",
+   "stand": {
+    "lift": 0,
+    "top": 78,
+    "x": 4,
+    "wide": 66
+   },
+   "motion": "He takes a long step forward and throws a STRAIGHT PUNCH with his FRONT arm (the arm whose open hand is raised on the first figure). The front foot (on the viewer's right) is flat on the ground, the front knee is bent above it and carries most of his weight. The rear foot (on the viewer's left) is about 40 squares behind the front foot and pushes: the rear leg is almost straight, only the toes are on the ground and the heel is lifted. His hips are about 5 squares lower than on the first figure and nearer to the front foot. His upper body leans FORWARD to the right, about 14 degrees from upright, and the shoulder of the punching arm is pushed far forward. The front arm is stretched out STRAIGHT and level to the right at the height of his shoulder, its upper edge just below his chin; its hand is a closed FIST, and this fist is the part of the figure that is farthest to the RIGHT, about 12 squares in front of the toes of his front foot. The rear arm is pulled back: its elbow points to the left behind his back, and its fist is at his waist, beside the sash. His head is upright and he looks to the right along the arm; nothing covers his face",
+   "swing": "the two tails of the yellow headband, the ONE thin brown braid, the two ends of the yellow sash and the long pointed panels of the jacket are each as long and as thick as now, only their direction changes: the tails stream straight back to the left behind his head, level and lower than the top of his hair, and the braid streams to the left below them, with empty background between; the two ends of the sash and the panels of the jacket fly back to the left across and behind his rear thigh",
+   "detail": [
+    "Only ONE arm points to the right",
+    "Between the stretched arm and the front thigh is empty background"
+   ],
+   "take": 1
+  },
+  "hook": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 3：後腳轉、整個人轉過去，後手勾拳",
+   "stand": {
+    "lift": 0,
+    "top": 80,
+    "x": 19,
+    "wide": 52
+   },
+   "motion": "He turns his WHOLE body into a HOOK PUNCH with his REAR arm (the arm whose fist is at the waist on the first figure). The front foot (on the viewer's right) is flat on the ground, the front knee is a little bent and carries his weight. The rear foot (on the viewer's left) has been drawn in, about 22 squares behind the front foot: it stands only on its toes, the heel is lifted HIGH, and the bent rear knee points to the right. His hips are about 3 squares lower than on the first figure. His hips and shoulders have turned round: the shoulder of the rear arm has come to the FRONT and points to the right, his chest is turned away from the viewer, and a part of his back in the teal-green jacket is seen. His upper body is upright and leans back to the left only a little, about 6 degrees. The rear arm swings round in FRONT of his chest: the elbow is lifted to the height of the shoulder and a little bent, and the forearm points to the right and rises a little. Its hand is a closed FIST at the height of his chin but far in front of his face, and it is the part of the figure that is farthest to the RIGHT, about 8 squares in front of the toes of his front foot. The other arm is pulled back to the left: its elbow is bent and its fist is at his waist, on the left side of his body. His head is upright and he looks to the right; the punching arm stays lower than his mouth and nothing covers his face",
+   "swing": "the two tails of the yellow headband, the ONE thin brown braid, the two ends of the yellow sash and the long pointed panels of the jacket are each as long and as thick as now, only their direction changes: they are whipped round by the turn: the tails and, below them, the braid fly to the left behind his head and curl a little upward, their tips are not higher than the top of his hair; the two ends of the sash swing to the right across his front thigh; the panels of the jacket spread out to both sides, not higher than his hips",
+   "detail": [
+    "Only ONE arm points to the right",
+    "Between his face and the fist is empty background"
+   ],
+   "take": 1
+  },
+  "gather": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 4：沉腰、兩掌收回（後掌在後腰、前掌在腹前向下壓）",
+   "stand": {
+    "lift": 0,
+    "top": 75,
+    "x": 6,
+    "wide": 56
+   },
+   "motion": "He sinks down into a low, wide stance and gathers all his strength for one great push. Both feet are flat on the ground: the front foot (on the viewer's right) is about 40 squares in front of the rear foot (on the viewer's left). BOTH knees are bent so deeply that his thighs are almost level, his hips have sunk about 13 squares lower than on the first figure and have moved to the left, and most of his weight is on the rear leg. His upper body leans BACK to the left a little, about 10 degrees from upright, and the shoulder of the rear arm is pulled back to the left. BOTH arms are bent and close to his body, both hands are OPEN and as low as his sash: the rear hand is beside his rear hip on the left, its palm turned to the right and its elbow pointing to the left behind his back; the front hand is in front of his belly, its palm turned DOWN to the ground. The two hands are about 12 squares apart, they do not touch, and there is nothing between them. His chin is pulled in and he looks to the right; nothing covers his face",
+   "swing": "the two tails of the yellow headband, the ONE thin brown braid, the two ends of the yellow sash and the long pointed panels of the jacket are each as long and as thick as now, only their direction changes: the tails and the braid fall down again behind his neck, close to his head and back; the two ends of the sash hang straight down between his knees; the panels of the jacket hang down behind his thighs, and their points stay above the ground",
+   "detail": [
+    "No arm and no hand is farther to the right than his front knee",
+    "Between his two lower legs is empty background"
+   ],
+   "take": 1
+  },
+  "push": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 5：弓步、後手推掌＝hit（大鐘由特效畫）",
+   "stand": {
+    "lift": 0,
+    "top": 75,
+    "x": 5,
+    "wide": 76
+   },
+   "motion": "He throws his WHOLE body forward into one great PALM PUSH with his REAR arm (the arm whose fist is at the waist on the first figure). It is a very long, low lunge: the front foot (on the viewer's right) is flat on the ground and the front knee is bent deeply right above it; the rear leg (on the viewer's left) is stretched out completely STRAIGHT behind him, and the rear foot is about 48 squares behind the front foot, with its toes on the ground. His hips are about 10 squares lower than on the first figure and nearer to the front foot. His upper body leans FORWARD to the right, about 26 degrees from upright, so that the rear leg, the back and the head form one long slanting line. His hips and shoulders have turned round: the shoulder of the rear arm has come to the FRONT and points to the right, and a part of his back in the teal-green jacket is seen. The rear arm is stretched out STRAIGHT and level to the right at the height of his shoulder, lower than his chin. Its hand is OPEN and bent back at the wrist: the fingers point straight UP and close together, and the palm faces to the RIGHT. This palm is the part of the figure that is farthest to the RIGHT, about 14 squares in front of the toes of his front foot. The other arm is pulled back to the left: its elbow is bent behind his back and its fist is at his waist. His head is held up and he looks to the right along the arm; nothing covers his face",
+   "swing": "the two tails of the yellow headband, the ONE thin brown braid, the two ends of the yellow sash and the long pointed panels of the jacket are each as long and as thick as now, only their direction changes: the tails stream straight back to the left behind his head, lower than the top of his hair, and the braid streams to the left below them above his back, with empty background between; the two ends of the sash and the panels of the jacket fly back to the left along his stretched rear thigh",
+   "detail": [
+    "Only ONE arm points to the right",
+    "Under the stretched arm, in front of the front knee, is empty background",
+    "No tail, no end of the sash and no toe is farther to the right than the palm"
+   ],
+   "take": 1
+  },
+  "fist-crouch": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 0：蹲低收拳"
+  },
+  "fist-jab": {
+   "given": true,
+   "weapon": "none",
+   "tip": [
+    77,
+    28
+   ],
+   "label": "攻擊 1：左直拳"
+  },
+  "fist-hook": {
+   "given": true,
+   "weapon": "none",
+   "tip": [
+    54,
+    22
+   ],
+   "label": "攻擊 2：右勾拳"
+  },
+  "fist-gather": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 3：沉腰收掌"
+  },
+  "fist-half": {
+   "given": true,
+   "weapon": "none",
+   "tip": [
+    60,
+    27
+   ],
+   "label": "攻擊 4：推到一半"
+  },
+  "fist-push": {
+   "given": true,
+   "weapon": "none",
+   "tip": [
+    76,
+    23
+   ],
+   "label": "攻擊 5：弓步推掌＝hit（大鐘由特效畫）"
+  },
+  "fist-hold": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 6：停住"
+  },
+  "idle-low": {
+   "given": true,
+   "weapon": "none",
+   "label": "待機：上半身低 1 格"
+  },
+  "idle-blink": {
+   "given": true,
+   "weapon": "none",
+   "label": "待機：眨眼"
+  },
+  "hurt-light": {
+   "given": true,
+   "weapon": "none",
+   "label": "受傷：輕"
+  },
+  "hurt": {
+   "given": true,
+   "weapon": "none",
+   "label": "受傷：重"
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,6,30,4"
+   },
+   "frames": [
+    {
+     "pose": "fist-crouch",
+     "ms": 140
+    },
+    {
+     "pose": "fist-jab",
+     "ms": 110
+    },
+    {
+     "pose": "fist-hook",
+     "ms": 100
+    },
+    {
+     "pose": "fist-gather",
+     "ms": 80
+    },
+    {
+     "pose": "fist-half",
+     "ms": 40
+    },
+    {
+     "pose": "fist-push",
+     "ms": 140,
+     "event": "hit"
+    },
+    {
+     "pose": "fist-hold",
+     "ms": 140
+    },
+    {
+     "pose": "master",
+     "ms": 180
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

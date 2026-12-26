@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/skeleton_knight-fix_poses.py",
+ "kind": "pose",
+ "name": "skeleton_knight-follow",
+ "masterAt": [
+  4,
+  -7
+ ],
+ "anchor": [
+  39.5,
+  71
+ ],
+ "size": [
+  68,
+  71
+ ],
+ "cells": 2540,
+ "madeFrom": "art/pixel/skeleton_knight-strike-g2 and the master's arm"
+}

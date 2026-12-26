@@ -1,0 +1,160 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dancer-back",
+ "size": [
+  66,
+  80
+ ],
+ "cells": 2490,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#040400",
+  "#1c110c",
+  "#1e130f",
+  "#35191a",
+  "#422020",
+  "#482040",
+  "#4e234a",
+  "#4f2a23",
+  "#593342",
+  "#613429",
+  "#622d63",
+  "#702948",
+  "#72396f",
+  "#764132",
+  "#783e76",
+  "#7a2e50",
+  "#854a82",
+  "#884b38",
+  "#943f4d",
+  "#965d90",
+  "#9747a2",
+  "#9d4170",
+  "#9e5b3c",
+  "#a06ea5",
+  "#a374a7",
+  "#a44576",
+  "#ac663f",
+  "#b283b5",
+  "#b56e43",
+  "#bc5481",
+  "#bc784a",
+  "#bd60b2",
+  "#c8834a",
+  "#cba0d0",
+  "#ce5888",
+  "#d3924e",
+  "#e09e82",
+  "#e16793",
+  "#e3a858",
+  "#e3c0ee",
+  "#eeb28b",
+  "#efc36b",
+  "#f3799f",
+  "#fc78a1",
+  "#fdcc9f",
+  "#ff90b6",
+  "#ffd59c",
+  "#ffe2b7"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 78
+ },
+ "anchor": [
+  29.0,
+  79
+ ],
+ "change": "She is in the middle of a fast turn on one foot, and she is seen FROM BEHIND: we see the back of her head, her back and the back of her skirt, and NO face at all. Squares are counted from her middle, the vertical line through the middle of her belt. She stands on the toes of ONE foot, straight under her middle: the heel is raised, only the front of that shoe touches the ground line, and the knee of that leg is softly bent under the skirt, so that her belt and the top of her head are exactly as high above the ground line as on the first figure, NOT higher. The other leg is bent and its foot rests against the side of the standing knee. The turn has thrown the long skirt open into a wide, even bell all round her: from the belt it slants out to both sides, its golden hem is a flat waving oval that reaches about 23 squares to the left and about 23 squares to the right of her middle, about 20 squares above the ground line, and below the hem only the two lilac trouser legs, gathered at the ankles, and the shoes are seen. The back of the skirt is plain violet with folds, without the lighter front panel. Her trunk is upright, the back of the bodice is closed, plain violet cloth up to the neck with a thin gold edge, and the belt is a plain gold band without a clasp. The arm on the viewer's left is raised in a round arch: its elbow is out to the side at the height of her ears, and its open bare hand is beside the top of her head, at the height of the gold comb and NOT higher than the highest point of the first figure. The arm on the viewer's right is opened to the right at the height of her shoulder blades, softly bent, and its wrist with the pink bow is about 21 squares to the right of her middle. Her head is as large as on the first figure, covered by the same chestnut-brown hair, with the gold comb at the root of the ponytail",
+ "masterAt": [
+  4,
+  -3
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2523,
+  "cells": 2523,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 17023,
+  "flatUnshifted": 17023,
+  "cells": 17024
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 80
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 80.0
+  },
+  "x": 0.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 25.5,
+   "pose": 30.0
+  },
+  "front": 36.5,
+  "back": 29.5,
+  "topCell": 80,
+  "lowestCell": 0
+ },
+ "head": null,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 5,
+  "bareCells": 21,
+  "lineCellsAdded": 26,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dancer-back-take1-onkey.png",
+  "sha256": "40c3dc9e85c6a733e0e5ba7b6a8bc981ea7aefc89326083d6b0502237d3de3df"
+ },
+ "files": {
+  "sprite": "dancer-back.png",
+  "review": "dancer-back-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

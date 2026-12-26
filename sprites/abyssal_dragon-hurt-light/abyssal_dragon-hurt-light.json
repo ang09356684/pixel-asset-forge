@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/abyssal_dragon-hurt_from_master.py",
+ "kind": "pose",
+ "name": "abyssal_dragon-hurt-light",
+ "masterAt": [
+  -2,
+  0
+ ],
+ "anchor": [
+  28.5,
+  87
+ ],
+ "size": [
+  95,
+  88
+ ],
+ "cells": 4334,
+ "madeFrom": "the master: head 3, neck and wing 2, chest 1 to the right; eye shut"
+}

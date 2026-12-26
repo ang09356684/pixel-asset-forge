@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "boar",
+ "size": [
+  72,
+  78
+ ],
+ "cells": 3025,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#140c09",
+  "#1c110d",
+  "#271611",
+  "#311d16",
+  "#322b28",
+  "#3d1310",
+  "#402519",
+  "#463732",
+  "#4d2d1d",
+  "#501712",
+  "#514843",
+  "#5b3622",
+  "#5e6272",
+  "#611e15",
+  "#654f42",
+  "#663f29",
+  "#665958",
+  "#702218",
+  "#726050",
+  "#74462c",
+  "#786f6c",
+  "#804f33",
+  "#862b1e",
+  "#867872",
+  "#8c5939",
+  "#948a82",
+  "#9e6542",
+  "#9f3a2b",
+  "#a08264",
+  "#a49a94",
+  "#ad734c",
+  "#b04332",
+  "#b08f74",
+  "#b67c54",
+  "#b9a48c",
+  "#bfb4ac",
+  "#c4885e",
+  "#c85848",
+  "#cd9469",
+  "#d1c2ac",
+  "#dbd1c4",
+  "#dc2e12",
+  "#dca57a",
+  "#e4836b",
+  "#e6dcca",
+  "#eabe96",
+  "#f4a241"
+ ],
+ "feet": {
+  "middle": 46.5,
+  "row": 76
+ },
+ "anchor": [
+  47.0,
+  77
+ ],
+ "key": "green",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   6.5,
+   6.5
+  ],
+  "lattice": {
+   "cell": 6.5,
+   "offset": [
+    0.0,
+    0.0
+   ],
+   "equal": 2943,
+   "cells": 2949,
+   "share": 0.998
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 15161,
+   "flatUnshifted": 15161,
+   "cells": 15232
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 34,
+   "bareCells": 81,
+   "lineCellsAdded": 97,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 0.998,
+ "heightRows": 77,
+ "masterHeightRows": 61,
+ "solesBelowMasters": 0.0,
+ "warnings": [
+  "the redrawn body is 77 rows tall, its ruler's 61: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/boar-redraw-take1-onkey.png",
+  "sha256": "a7a6e8f5209ac47d3e8fe68e8e637112afbf1844e71d95399da2e274c2817880"
+ },
+ "files": {
+  "sprite": "boar.png",
+  "how": "boar-how.png",
+  "review": "boar-review.png",
+  "grounds": "boar-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   69,
+   75
+  ],
+  "colours": 29,
+  "targetHeight": 76,
+  "heightAsked": 76,
+  "heightMade": 75,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  47.0,
+  77
+ ],
+ "anchorNote": "set by requests/boar-anchor.py: midway between the two feet (the reader takes the rear one)"
+}

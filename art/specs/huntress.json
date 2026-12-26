@@ -1,0 +1,43 @@
+{
+  "name": "huntress",
+  "subject": "a young huntress of the forest holding a big ornate wooden bow, an original character, standing on the ground, full body",
+  "identity": "a slim, alert young woman with a rather LARGE head and a short body, like a small game hero: the figure from the top of the hair to the soles is NOT more than four heads tall; a fair face with a calm, attentive look, a small mouth in soft orange-red and two large, OPEN, clearly visible GREEN eyes with a dark pupil, a clear white and a small light glint, both eyes fully visible below the fringe; one ordinary ROUND human ear visible at the side; long HONEY-BLOND hair: a full, soft fringe of a few broad locks that ends ABOVE her eyes, one shorter lock beside each cheek, and all the rest tied high at the BACK of her head into one long, full PONYTAIL that falls close behind her back in soft waves, past her shoulder down to the height of her belt, where it ends in one curled tip; the hair is painted in at least three clearly different steps, a light straw yellow on top of the locks, a honey blond, and a warm brown in the gaps, so that the single locks can be told apart; where the ponytail is tied sits her hair ornament in exactly the shape of the attached image: a small bunch of dark-green LEAVES with one small emerald, and ONE big upright FEATHER, white in its lower half and orange-brown in its upper half, whose tip is the highest point of the whole figure; around her neck and over both shoulders a short green shoulder CAPE with a broad soft CREAM-WHITE collar and a narrow gold edge, held at the throat by one small round emerald brooch; behind her hangs a long forest-green CLOAK with a leaf-like jagged hem and a narrow tan edge, down to the middle of her shins; puffed CREAM-WHITE upper sleeves; a fitted green bodice with one narrow brown leather strap across it; a broad brown leather BELT with one round gold buckle and one small brown leather pouch on each hip; below the belt a short green SKIRT of a few pointed leaf-shaped panels in two greens that ends above her knees; under it short puffed CREAM-WHITE BREECHES that end at the knee in a green band; brown leather forearm guards with gold edges and brown leather gloves with slender separate fingers; tall dark-brown leather BOOTS with a jagged tan cuff below the knee, both legs and both boots clearly visible; on her back, high behind her rear shoulder, one short brown leather QUIVER with a bundle of golden-yellow arrow ends that reaches no higher than her chin; the cream-white, the greens, the leather and the gold have clearly different lightness, so that the sleeves, the collar, the bodice, the skirt, the breeches and the cloak can be told apart at a very small size; every edge of the figure has a thin dark brown outline; in her forward hand she holds ONE big BOW as in the attached image: a slender recurve bow of dark brown wood with golden edges, both of its tips curled FORWARD into a small golden hook, above and below the grip a piece of twisted vine with a few small yellow-green leaves and one emerald, and one thin, straight, pale bowstring from tip to tip; the bow is about three quarters as long as she is tall",
+  "pose": "almost exactly the pose of the attached image: relaxed ready stance, standing upright, feet a little apart and flat on the ground, her body turned three-quarters toward the right, her head upright and turned to the right with BOTH eyes visible; her forward arm (the arm on the viewer's right) hangs down in front of her and a little forward to the right, its gloved hand closed around the grip of the bow at the height of her hip; the bow stands almost upright in front of her, leaning a little to the right at its top: its upper tip is in the empty space in front of her at the height of her eyes, its lower tip is in front of her forward shin, clearly above the ground, and the bowstring is on the side of the bow that faces her; her rear arm (the arm on the viewer's left) hangs relaxed at her side with a loosely closed EMPTY hand; there is NO arrow on the bow and none in her hands; unlike in the attached image the cloak does NOT blow or spread out to the left, it hangs close behind her legs, and it ends to the left no further out than her ponytail and her quiver; the figure is clearly TALLER than it is wide (about seven tenths as wide as it is tall), and the highest point of the picture is the tip of her feather, clearly higher than the bow",
+  "recap": "slim young huntress with long honey-blond hair in a high, long ponytail, a bunch of green leaves with one big white and orange-brown feather in it, a round human ear and two large open green eyes, a short green shoulder cape with a broad cream-white collar, puffed cream-white sleeves, a green bodice, a brown belt with a round gold buckle and two pouches, a short skirt of pointed green leaf-shaped panels, puffed cream-white breeches, a long green cloak with a jagged leaf-like hem that spreads a little to both sides behind her legs, brown leather forearm guards, gloves and tall boots, a quiver with golden arrow ends behind her rear shoulder, and one slender dark-wood bow with golden curled tips, green leaves and emeralds, held upright and lowered in her forward hand",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "opaque_parts": "the hair, the feather, the cream-white cloth, the cloak, the bow and the bowstring",
+  "extra_bans": [
+    "likeness to a character of any existing film, comic, book or game",
+    "arrow on the bow or in a hand",
+    "drawn bow or bent bowstring",
+    "glow, aura, halo, light rays or shine, also not on the bow, the emeralds or the eyes",
+    "sparkles, smoke, mist, flames, falling leaves or particles",
+    "magic circle",
+    "flying object, orb or projectile",
+    "second bow, sword, dagger, spear, staff or gun",
+    "pointed elf ears",
+    "hood, hat, helmet or crown",
+    "loose hair without the ponytail",
+    "metal armour",
+    "bare belly or bare thighs",
+    "scar or paint on the face",
+    "letters, runes or symbols on the clothes or the bow",
+    "third arm or extra hand",
+    "mittens or thick cartoon hands",
+    "bare feet or high heels",
+    "pink, magenta, purple or violet anywhere on the figure",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ],
+  "identity_ref": {
+    "path": "../refs/huntress-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character in almost exactly this pose (enlarged, so it looks blocky)",
+    "copy": "face, green eyes, honey-blond hair with its fringe and its long high ponytail, the leaf ornament with the big upright feather, body proportions, the green shoulder cape with its cream-white collar, the cream-white sleeves and breeches, the green bodice and leaf-shaped skirt, belt, pouches, forearm guards, gloves, boots, the quiver with its golden arrow ends, the design of the bow with its curled golden tips and green leaves, the way she stands and all colours"
+  }
+}

@@ -1,0 +1,145 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "lich",
+ "size": [
+  47,
+  76
+ ],
+ "cells": 1975,
+ "colours": 29,
+ "palette": [
+  "#24100d",
+  "#351011",
+  "#351e15",
+  "#463a2c",
+  "#4e1719",
+  "#4e2e1c",
+  "#5b3919",
+  "#5d4b37",
+  "#655539",
+  "#6e1f20",
+  "#6f6552",
+  "#70462a",
+  "#7c161c",
+  "#7d3b31",
+  "#875821",
+  "#8b7a57",
+  "#8e2c2b",
+  "#8f162c",
+  "#8f7650",
+  "#9a8d72",
+  "#b1a077",
+  "#b37f2d",
+  "#b8242a",
+  "#bfa87d",
+  "#d1c29a",
+  "#d4404a",
+  "#dcae52",
+  "#e2d2ad",
+  "#f4ebd3"
+ ],
+ "feet": {
+  "middle": 22.5,
+  "row": 75
+ },
+ "anchor": [
+  23.0,
+  76
+ ],
+ "key": "blue",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   8.937,
+   8.937
+  ],
+  "lattice": {
+   "cell": 8.937,
+   "offset": [
+    -0.5,
+    -0.5
+   ],
+   "equal": 1547,
+   "cells": 1547,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    -4.5,
+    0.5
+   ],
+   "flat": 9009,
+   "flatUnshifted": 7847,
+   "cells": 9021
+  },
+  "key": [
+   0,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    41,
+    18,
+    13
+   ],
+   "specks": 9,
+   "bareCells": 11,
+   "lineCellsAdded": 14,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 76,
+ "masterHeightRows": 75,
+ "solesBelowMasters": 0.06,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/lich-redraw-take1-onkey.png",
+  "sha256": "4905202d6a9765454d16c24df27a2494842d89ad6802c98dbc34a2544a53a348"
+ },
+ "files": {
+  "sprite": "lich.png",
+  "how": "lich-how.png",
+  "review": "lich-review.png",
+  "grounds": "lich-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   38,
+   76
+  ],
+  "colours": 15,
+  "targetHeight": 76,
+  "heightAsked": 76,
+  "heightMade": 76,
+  "lowered": []
+ },
+ "fixedBy": "requests/lich-fix_master.py: set cell by cell on the read master after the design, weight added on his back; `source` is the untouched picture"
+}

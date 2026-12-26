@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/scholar-hurt_from_master.py",
+ "kind": "pose",
+ "name": "scholar-hurt",
+ "masterAt": [
+  1,
+  0
+ ],
+ "anchor": [
+  23.0,
+  83
+ ],
+ "size": [
+  52,
+  84
+ ],
+ "cells": 2403,
+ "madeFrom": "the master: head 5, shoulders 4-2, pack 2, arms, rule, belt and coat 1 to the left; eyes shut, mouth open"
+}

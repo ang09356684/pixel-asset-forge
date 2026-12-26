@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/rock_troll-hurt_from_master.py",
+ "kind": "pose",
+ "name": "rock_troll-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  33.0,
+  84
+ ],
+ "size": [
+  64,
+  84
+ ],
+ "cells": 3242,
+ "madeFrom": "the master: head 3-2, chin and shoulder 2-1 to the right; eyes shut"
+}

@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "skeleton_soldier_2-windup",
+ "size": [
+  46,
+  67
+ ],
+ "cells": 1447,
+ "colours": 46,
+ "palette": [
+  "#070605",
+  "#1c1512",
+  "#211815",
+  "#30231e",
+  "#392722",
+  "#3d2b28",
+  "#443e3c",
+  "#462b22",
+  "#49191e",
+  "#4c3832",
+  "#4f4543",
+  "#543328",
+  "#543c2e",
+  "#582024",
+  "#5f524e",
+  "#624735",
+  "#663c2c",
+  "#664440",
+  "#6e4a42",
+  "#70645c",
+  "#765540",
+  "#786c64",
+  "#7e736d",
+  "#80362f",
+  "#837872",
+  "#853930",
+  "#88674c",
+  "#895339",
+  "#8b8078",
+  "#903a34",
+  "#957558",
+  "#a08262",
+  "#a88c6c",
+  "#a89e96",
+  "#ab7454",
+  "#b47f5b",
+  "#b69876",
+  "#c2a57f",
+  "#c4b9b0",
+  "#cbb28e",
+  "#cec2ba",
+  "#dec69f",
+  "#e5d0aa",
+  "#e8d6b4",
+  "#f7eacf",
+  "#fff5d8"
+ ],
+ "feet": {
+  "middle": 24.5,
+  "row": 69
+ },
+ "anchor": [
+  25.0,
+  70
+ ],
+ "change": "he raises his falchion for a big downward slash: his forward arm (the arm on the viewer's left, the one that holds the falchion) lifts the sword up and back so that his sword hand is just above the front of his skull, and the falchion points up and back toward the upper right corner, rising above his head; his upper body leans back a little toward the right; the falchion keeps exactly its size, curve and design: a SHORT curved falchion of rusty dark-red steel with a small iron crossguard, exactly as long as it is now (about fourteen pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the falchion was held before; the round wooden shield with the iron rim stays on his rear forearm (on the viewer's right) exactly as it is now, the same size and in the same place; he keeps facing left with the same skull; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  -6,
+  9
+ ],
+ "lattice": {
+  "cell": 23.975,
+  "offset": [
+   0.85,
+   1.25
+  ],
+  "equal": 1164,
+  "cells": 1345,
+  "share": 0.8654
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1166,
+  "cellsTaken": 447,
+  "newCells": 268,
+  "cellsEmptied": 165,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1166,
+ "masterCells": 1345,
+ "masterKeptShare": 0.8669,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   7,
+   6,
+   5
+  ],
+  "specks": 1,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/skeleton_soldier_2-windup-take1.jpg",
+  "sha256": "ec19ff5a4a0ee8cc1261da84b8f0d4bfba3b6f1dec9be2a0206d75fc51ddddd8"
+ },
+ "files": {
+  "sprite": "skeleton_soldier_2-windup.png",
+  "review": "skeleton_soldier_2-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  -6,
+  12
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/skeleton_soldier_2-windup-g1/skeleton_soldier_2-windup.png",
+  "guard": [
+   10,
+   10
+  ],
+  "tip": [
+   29,
+   1
+  ],
+  "shift": [
+   -7,
+   3
+  ],
+  "keepTip": 8.0,
+  "width": 5.0,
+  "lengthBefore": 21.0,
+  "lengthAfter": 13.4,
+  "cellsCleared": 84,
+  "cellsMoved": 43,
+  "cropMoved": [
+   0,
+   3
+  ]
+ }
+}

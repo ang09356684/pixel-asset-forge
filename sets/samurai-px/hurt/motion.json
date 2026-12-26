@@ -1,0 +1,125 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "samurai_hurt",
+ "frames": {
+  "path": "frames/samurai-hurt-final",
+  "sha256": "354b7358d23b5ecf2bbc740145ff070a5ecc9f0cf808edd5366870d1c3cfc21e"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  4,
+  9,
+  62,
+  94
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": null,
+ "closedOutline": false,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0,
+  0.4194,
+  0.4871,
+  0.4194,
+  0.0
+ ],
+ "clipDrift": [
+  0.0,
+  0.4194,
+  0.4871,
+  0.4194,
+  0.0
+ ],
+ "warnings": [
+  "the drawings differ from the sprite on 27 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 49): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2396,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2390,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2374,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2390,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2396,
+   "videoFrame": 4
+  }
+ ],
+ "durationsMs": [
+  40,
+  70,
+  150,
+  80,
+  80
+ ],
+ "totalMs": 420,
+ "loopPolicy": "oneshot",
+ "events": [],
+ "frameSize": [
+  58,
+  85
+ ],
+ "anchor": [
+  31.0,
+  84.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1308,
+  1282,
+  1282,
+  1308,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

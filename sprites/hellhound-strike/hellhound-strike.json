@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/hellhound-bend.py",
+ "kind": "pose",
+ "name": "hellhound-strike",
+ "masterAt": [
+  15,
+  -3
+ ],
+ "anchor": [
+  54.5,
+  69
+ ],
+ "size": [
+  92,
+  69
+ ],
+ "cells": 3027,
+ "madeFrom": "the model's picture, leaning forward 5 at the head to 1 at row 60"
+}

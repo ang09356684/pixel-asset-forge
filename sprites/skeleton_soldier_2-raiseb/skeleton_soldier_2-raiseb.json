@@ -1,0 +1,169 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "skeleton_soldier_2-raiseb",
+ "size": [
+  48,
+  60
+ ],
+ "cells": 1394,
+ "colours": 47,
+ "palette": [
+  "#070605",
+  "#1c1512",
+  "#211815",
+  "#30231e",
+  "#392722",
+  "#3d2b28",
+  "#443e3c",
+  "#462b22",
+  "#49191e",
+  "#4c3832",
+  "#4f4543",
+  "#543328",
+  "#543c2e",
+  "#582024",
+  "#5f524e",
+  "#624735",
+  "#663c2c",
+  "#664440",
+  "#6e4a42",
+  "#70645c",
+  "#765540",
+  "#786c64",
+  "#7e736d",
+  "#80362f",
+  "#837872",
+  "#853930",
+  "#88674c",
+  "#895339",
+  "#8b8078",
+  "#903a34",
+  "#957558",
+  "#995e3c",
+  "#a08262",
+  "#a88c6c",
+  "#a89e96",
+  "#ab7454",
+  "#b47f5b",
+  "#b69876",
+  "#c2a57f",
+  "#c4b9b0",
+  "#cbb28e",
+  "#cec2ba",
+  "#dec69f",
+  "#e5d0aa",
+  "#e8d6b4",
+  "#f7eacf",
+  "#fff5d8"
+ ],
+ "feet": {
+  "middle": 26.5,
+  "row": 61
+ },
+ "anchor": [
+  27.0,
+  62
+ ],
+ "change": "he lifts his falchion for a big downward slash: his forward arm (the arm on the viewer's left, the one that holds the falchion) is bent and raised so that his sword hand is in front of his skull at the height of his jaw, and the falchion points straight up, rising above the top of his skull; the falchion keeps exactly its size, curve and design: a SHORT curved falchion of rusty dark-red steel with a small iron crossguard, exactly as long as it is now (about fourteen pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the falchion was held before; the round wooden shield with the iron rim stays on his rear forearm (on the viewer's right) exactly as it is now, the same size and in the same place; he keeps facing left with the same skull; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  -4,
+  2
+ ],
+ "lattice": {
+  "cell": 25.975,
+  "offset": [
+   1.0,
+   1.62
+  ],
+  "equal": 1182,
+  "cells": 1345,
+  "share": 0.8788
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1182,
+  "cellsTaken": 361,
+  "newCells": 198,
+  "cellsEmptied": 149,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1182,
+ "masterCells": 1345,
+ "masterKeptShare": 0.8788,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   7,
+   6,
+   5
+  ],
+  "specks": 0,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/skeleton_soldier_2-raiseb-take2.jpg",
+  "sha256": "d6073c2beade9a3395f1842a6c842f087574e0ba3f5393dbd6be17b51e60885c"
+ },
+ "files": {
+  "sprite": "skeleton_soldier_2-raiseb.png",
+  "review": "skeleton_soldier_2-raiseb-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  -4,
+  4
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/skeleton_soldier_2-raiseb-g2/skeleton_soldier_2-raiseb.png",
+  "guard": [
+   5,
+   16
+  ],
+  "tip": [
+   8,
+   1
+  ],
+  "shift": [
+   0,
+   2
+  ],
+  "keepTip": 9.0,
+  "width": 5.0,
+  "lengthBefore": 15.3,
+  "lengthAfter": 13.3,
+  "cellsCleared": 59,
+  "cellsMoved": 48,
+  "cropMoved": [
+   0,
+   2
+  ]
+ }
+}

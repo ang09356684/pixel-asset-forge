@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/tide_captain-fix_attack.py",
+ "kind": "pose",
+ "name": "tide_captain-raise",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  27.0,
+  71
+ ],
+ "size": [
+  42,
+  72
+ ],
+ "cells": 1718,
+ "madeFrom": "the master: fist and anchor 8 rows up, the forearm slanted"
+}

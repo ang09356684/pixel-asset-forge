@@ -1,0 +1,213 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "shadowmancer",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a mature bearded shadow conjurer with very long silver-white hair, a cap with three upright violet feathers and a wide ink-violet cloak with a golden edge, both hands empty",
+ "key": "green",
+ "promptLog": "requests/shadowmancer-index-pending.json",
+ "design": {
+  "spec": "art/specs/shadowmancer.json",
+  "ref": "art/refs/shadowmancer-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "design": "art/master/shadowmancer-narrow",
+  "take": 1,
+  "readColors": 64,
+  "read": "art/pixel/shadowmancer-redraw-t1-c64",
+  "height": 83,
+  "rulerColors": 32,
+  "beside": "sprites/necromancer/necromancer.png",
+  "line": "#1e1318",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the tip of the middle feather to the soles and about {columns} squares wide, and his head from the top of the cap to the tip of the beard is about 21 squares tall; every square is filled with ONE flat colour, and inside a square there is no finer line, no smaller dot and no gradient",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible below the fringe, and each eye is at least TWO squares tall: under one dark upper lash an amber-brown iris two squares tall, its lower square clearly lighter than its upper square, with one square of eye white beside it, the far eye just as clear as the near eye, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; there is at least one row of skin between the eyes and the moustache, the beard is clearly darker than the hair, and no lock of hair crosses an iris.",
+   "more": "The hair is painted in exactly three clearly different steps, a violet-grey in the gaps between the locks, a silver grey on the locks and white as a band of sheen across the fringe and along the two long locks. Each of the three feathers is one solid pointed shape at least THREE squares wide with one light edge, and the background is seen between them. The cloak is ink-violet in three clear steps, its light step is at least TWO steps lighter than the outline, and the robe is at least ONE clear step lighter than the cloak. The golden edge of the cloak is one unbroken line. The lining is one bright magenta-violet area at least THREE squares wide inside the forward sleeve and beside the legs. The buckle is ONE plain, smooth pale-gold oval at least FOUR squares wide without any dark spot in it. The shoulder plate is a plain violet dome of ARMOUR, not a ball: ONE golden band runs across it and divides it into a lighter upper plate and a darker lower plate, without any shine and without any dark spot in it. The fingers of the forward hand are separate, and the background is seen around the whole hand."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "arcane",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--set-root",
+   "$WS/sets/shadowmancer-px",
+   "--master",
+   "$WS/sprites/shadowmancer/shadowmancer.png"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same fair face with the same two open amber-brown eyes, the same grey moustache and short pointed dark grey beard, the same very long silver-white hair with its fringe and the same cap with its gold band and its three upright feathers",
+  "weapon": null,
+  "unarmed": "兩手一直是空的，沒有法杖；影子和影子的手全由特效畫",
+  "keep": [
+   "his rear arm with its hand on his chest stays exactly as it is now, in exactly the same place",
+   "the hair, the cap, the shoulder plate, the robe, the belt with its plain buckle, the cloak behind him and both boots keep their design, their size, their colours and their place"
+  ],
+  "noAdded": "no staff, no other object, no skull, no creature, no third arm and no extra hand is added anywhere",
+  "noEffects": "there is no shadow on the ground, no shadow shape, no glow, no light, no smoke, no magic circle, no orb, no flames and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "施法：手往下壓到一半（來回共用）"
+  },
+  "cast": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：手掌往地面壓＝cast_start（影子從他腳下流向對手，特效畫）",
+   "room": "10,8,14,3",
+   "motion": "he presses his open hand DOWN toward the ground in front of him: his forward arm (the arm on the viewer's right) is stretched out forward and DOWN, halfway between level and hanging, the arm is NOT longer than now; its hand is about THIRTEEN pixels LOWER than now, at the height of his golden belt buckle, about twenty-five pixels to the right of the middle between his feet, clearly in front of the cloak; the hand is bent back at the wrist so that its palm is turned flat DOWN toward the ground, the slender separate fingers spread wide and pointing to the right; the hand is bare and EMPTY; the wide sleeve with its golden edge and its bright magenta-violet lining hangs down from the forearm; nothing is left in the place where the hand and the sleeve were before; his head, face, eyes, beard, hair and feathers stay exactly as they are now, in exactly the same place",
+   "take": 1,
+   "emitter": [
+    48,
+    81
+   ]
+  },
+  "release": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：手往上一抓＝hit（影子的手從對手腳下伸出，特效畫）",
+   "room": "10,9,14,3",
+   "motion": "he has just pulled something invisible UP out of the ground: his forward arm (the arm on the viewer's right) is bent, its elbow is in front of his body, about eighteen pixels to the right of the middle between his feet, at the height of his chest, and the forearm points steeply UP and a little to the right, the arm is NOT longer than now; its hand is about TWELVE pixels HIGHER than now, at the height of his eyes, about twenty-five pixels to the right of the middle between his feet, the palm turned UP and toward him, the slender separate fingers half bent, as in a grip; the hand is bare and EMPTY; the wide sleeve with its golden edge and its bright magenta-violet lining has slid down to the elbow and hangs down from it; there is a wide clear empty gap of about ten pixels between the hand and his face; nothing is left in the place where the hand and the sleeve were before; his head, face, eyes, beard, hair and feathers stay exactly as they are now, in exactly the same place",
+   "take": 1,
+   "emitter": [
+    48,
+    81
+   ]
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ],
+   "closedOutline": false
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,10,18,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 220,
+     "event": "hit"
+    },
+    {
+     "pose": "release",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ],
+   "closedOutline": false
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ],
+   "closedOutline": false
+  }
+ }
+}

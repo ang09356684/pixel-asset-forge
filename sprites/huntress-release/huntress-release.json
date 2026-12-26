@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/huntress-fix_attack.py",
+ "kind": "pose",
+ "name": "huntress-release",
+ "masterAt": [
+  0,
+  5
+ ],
+ "anchor": [
+  29.5,
+  87
+ ],
+ "size": [
+  64,
+  87
+ ],
+ "cells": 2897,
+ "madeFrom": "from the draw: string straight, rear hand 2 back"
+}

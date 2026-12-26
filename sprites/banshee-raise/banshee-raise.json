@@ -1,0 +1,138 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "banshee-raise",
+ "size": [
+  46,
+  69
+ ],
+ "cells": 1576,
+ "colours": 46,
+ "palette": [
+  "#000000",
+  "#010101",
+  "#0f111d",
+  "#101320",
+  "#121625",
+  "#161c2d",
+  "#181e30",
+  "#1a2134",
+  "#1e2438",
+  "#20263c",
+  "#232b42",
+  "#262e47",
+  "#28314d",
+  "#2c3450",
+  "#2d3854",
+  "#303b58",
+  "#323f5d",
+  "#354360",
+  "#374665",
+  "#3a4a68",
+  "#3e5070",
+  "#405373",
+  "#435877",
+  "#485c7c",
+  "#4b6384",
+  "#4e6685",
+  "#526b8a",
+  "#5a7492",
+  "#5e7997",
+  "#6a83a4",
+  "#6c85a3",
+  "#718ba9",
+  "#7a94b4",
+  "#8097b6",
+  "#86a6bc",
+  "#8ba9bf",
+  "#92afc4",
+  "#98b6ca",
+  "#a1bbcc",
+  "#aac5d4",
+  "#bad2df",
+  "#bfd6e2",
+  "#d2e5ec",
+  "#d6e7ee",
+  "#d8e4e4",
+  "#daeaf0"
+ ],
+ "feet": {
+  "middle": 36.0,
+  "row": 64
+ },
+ "anchor": [
+  36.5,
+  65
+ ],
+ "change": "she begins a spell: her forward arm (the arm on the viewer's left) bends and lifts forward so that her open clawed hand is in front of her chest, the fingers curled; her rear arm (on the viewer's right) lifts a little away from her side; her head tilts forward a little; the gown and the ragged skirt strips at the bottom stay exactly as they are; she keeps facing left with the same face; nothing is in or around her hands: no glow, no orb, no light, no smoke, no particles; nothing else changes",
+ "masterAt": [
+  6,
+  0
+ ],
+ "lattice": {
+  "cell": 26.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "equal": 1413,
+  "cells": 1554,
+  "share": 0.9093
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1417,
+  "cellsTaken": 218,
+  "newCells": 97,
+  "cellsEmptied": 74,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1437,
+ "masterCells": 1554,
+ "masterKeptShare": 0.9247,
+ "newColours": 6,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 3,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/banshee-raise-take2.jpg",
+  "sha256": "37a33e388e4c6468cb6900ae6ef1242aca8de236fe48718628a9d4c47e048fed"
+ },
+ "files": {
+  "sprite": "banshee-raise.png",
+  "review": "banshee-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

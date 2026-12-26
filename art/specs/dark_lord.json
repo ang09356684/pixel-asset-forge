@@ -1,0 +1,28 @@
+{
+  "name": "dark_lord",
+  "subject": "a dark lord, an armoured warrior standing on the ground, full body",
+  "identity": "a stocky warrior in heavy blackened-iron plate armour with worn pale steel edges; a closed knight's helmet whose face is a dark iron visor with a narrow eye slit and two small red eyes in it, no skin visible; two big curved horns of grey bone-coloured steel rising from the top of the helmet and sweeping backward, and a few short spikes behind them; a dark red scarf around the neck; one big round pauldron with several long steel spikes on the shoulder nearer to the viewer; plate gauntlets, a belt with a round buckle and a short dark cloth panel hanging from it in front, armour skirt plates, round knee guards and heavy plate boots; a torn dark-red cape with ragged edges hanging from his shoulders behind him down to his calves; the weapon is one short broad curved single-edged sabre: a dark steel blade with a pale steel edge that curves gently upward to a sharp point, a thin jagged dark-red line inlaid along the middle of the blade as plain flat paint, a small spiked dark-iron crossguard and a dark grip",
+  "pose": "ready stance: both feet flat on the ground a step apart, knees bent a little, upper body upright and leaning forward very slightly; his forward arm (the arm on the viewer's left) is bent with the gauntlet in front of his belt and holds the sabre, the blade pointing forward to the left and up at about 45 degrees in the empty space in front of his chest, not covering his body or his helmet, with the tip of the blade LOWER than his eyes; the blade is about as long as the distance from his belt to his eyes; his other arm (on the viewer's right) hangs bent at his side with an empty closed gauntlet; the cape hangs down close behind him and does not stream out; the whole figure is compact and clearly TALLER than it is wide, and the highest point of the picture is the tip of a horn",
+  "recap": "dark lord in blackened spiked plate armour with a closed visor helmet, two small red eyes in the eye slit, two big curved horns, a dark red scarf, one big spiked pauldron, a torn dark-red cape and one short curved sabre with a thin dark-red line along the blade",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/dark_lord-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky)",
+    "copy": "helmet, horns, visor, body proportions, armour, spiked pauldron, scarf, cape, colours and the curved sabre design"
+  },
+  "opaque_parts": "the horns, the spikes, the ragged cape edges and the sabre",
+  "extra_bans": [
+    "second weapon or shield",
+    "motion trail or slash effect",
+    "glow, aura, light, smoke, embers or sparks, also not on the blade or the eyes",
+    "two-handed grip on the sabre",
+    "ground, grass or base under the feet",
+    "blood",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

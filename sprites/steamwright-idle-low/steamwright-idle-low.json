@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "steamwright-idle-low",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "anchor": [
+  24.0,
+  84
+ ],
+ "size": [
+  54,
+  84
+ ],
+ "cells": 2495,
+ "madeFrom": "sprites/steamwright/steamwright.png by requests/steamwright-lean.json"
+}

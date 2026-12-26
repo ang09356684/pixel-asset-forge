@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/rogue-fix_attack.py",
+ "kind": "pose",
+ "name": "rogue-cast",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  27.0,
+  86
+ ],
+ "size": [
+  49,
+  86
+ ],
+ "cells": 2168,
+ "madeFrom": "read picture"
+}

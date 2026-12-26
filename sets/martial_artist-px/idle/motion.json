@@ -1,0 +1,135 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "martial_artist_idle",
+ "frames": {
+  "path": "frames/martial_artist-idle-final",
+  "sha256": "79d9597d929a7192cfbd170f8abe0dc82b056ef21bf6baceae1f4ff2b0214f7d"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  3,
+  2,
+  56,
+  87
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": null,
+ "closedOutline": false,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0021,
+  0.1662,
+  0.0021,
+  0.0119,
+  0.0021,
+  0.1662
+ ],
+ "clipDrift": [
+  0.0,
+  0.165,
+  0.0,
+  0.0098,
+  0.0,
+  0.165
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 2357,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 2313,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 2357,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 2357,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 2357,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 2313,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  640,
+  600,
+  420,
+  120,
+  260,
+  600
+ ],
+ "totalMs": 2640,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  53,
+  85
+ ],
+ "anchor": [
+  25.5,
+  84.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1227,
+  1227,
+  25,
+  25,
+  1227,
+  1227
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

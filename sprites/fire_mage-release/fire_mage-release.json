@@ -1,0 +1,141 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "fire_mage-release",
+ "size": [
+  60,
+  72
+ ],
+ "cells": 1719,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#040303",
+  "#160f0e",
+  "#191210",
+  "#221e1f",
+  "#241412",
+  "#2c1f1b",
+  "#343032",
+  "#393335",
+  "#3c1714",
+  "#40241d",
+  "#441816",
+  "#501915",
+  "#522e21",
+  "#5e1714",
+  "#5e241e",
+  "#623422",
+  "#66281e",
+  "#741c16",
+  "#76362c",
+  "#7e3b22",
+  "#811d17",
+  "#8a3718",
+  "#8c2016",
+  "#8c4325",
+  "#952415",
+  "#9f2816",
+  "#9f3e14",
+  "#a2563e",
+  "#aa2c17",
+  "#ad6045",
+  "#af7558",
+  "#b54916",
+  "#be3213",
+  "#c07556",
+  "#c66118",
+  "#c88460",
+  "#ce3e14",
+  "#d7741a",
+  "#d84a0d",
+  "#da6317",
+  "#e18221",
+  "#e7ad82",
+  "#e98e26",
+  "#eb962a",
+  "#efbe90",
+  "#f5ac39",
+  "#f8bb3f",
+  "#fccb5b"
+ ],
+ "feet": {
+  "middle": 30.5,
+  "row": 70
+ },
+ "anchor": [
+  31.0,
+  71
+ ],
+ "change": "he hurls a spell toward the left: both arms thrust forward toward the left edge, the forward arm fully stretched with the palm pushed out flat and facing left, the rear arm reaching forward at chest height; his upper body and head lean forward toward the left; the long dark robe and its ragged red and orange cloth hem stay exactly as they are; no staff, no book and no extra armour is added anywhere; he keeps facing left with the same pale stern face under the same red-orange hood; nothing is in or around his hands: no fire, no glow, no orb, no light, no smoke, no particles; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  8,
+  0
+ ],
+ "lattice": {
+  "cell": 16.0,
+  "offset": [
+   0.1,
+   -0.0
+  ],
+  "equal": 1369,
+  "cells": 1836,
+  "share": 0.7456
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1375,
+  "cellsTaken": 639,
+  "newCells": 187,
+  "cellsEmptied": 305,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1384,
+ "masterCells": 1836,
+ "masterKeptShare": 0.7538,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 1,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 1,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/fire_mage-release-take1-onkey.png",
+  "sha256": "2aa1cdcec10b8980747b8016314e28f27091e708e7c33f806e1e813bea8a9330"
+ },
+ "files": {
+  "sprite": "fire_mage-release.png",
+  "review": "fire_mage-release-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

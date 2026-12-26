@@ -1,0 +1,29 @@
+{
+  "name": "fire_mage",
+  "subject": "a hooded fire mage man standing on the ground, full body",
+  "identity": "a grim adult man with a pale lean clean-shaven face (smooth chin and cheeks, no beard and no moustache), sharp nose and stern dark eyes under a deep pointed red-orange hood that casts a shadow over his forehead; layered shoulder armour of dark red plates with bright gold-orange trim and swept-back pointed tips; a dark red chest piece with thin gold-orange lines; a gold-orange belt with a round buckle and a long dark-red cloth panel hanging from it in front; a long charcoal-black robe, open at the front over dark trousers, with wide sleeves, the hem and the sleeve ends cut into ragged flame-shaped tongues of CLOTH coloured red and orange; dark boots with gold-orange knee guards; bare hands",
+  "pose": "standing upright and calm, both feet flat on the ground a little apart, the body turned three-quarters toward the left, both arms hanging loosely at his sides, a little away from the body, with the hands empty and half open, the robe hem hanging and spreading a little behind him",
+  "recap": "stern hooded fire mage with a red-orange hood, gold-trimmed dark red shoulder armour, a gold-orange belt and a long charcoal-black robe with ragged flame-shaped red and orange cloth edges, both hands empty",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/fire_mage-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky)",
+    "copy": "hood, body proportions, shoulder armour, belt, robe, colours and the ragged flame-shaped cloth edges"
+  },
+  "opaque_parts": "the hood, the ragged flame-shaped robe edges and the sleeve ends",
+  "extra_bans": [
+    "fire, fireball, flames, embers or sparks anywhere",
+    "anything in or around his hands",
+    "glow, aura or smoke",
+    "staff, wand, book or any weapon",
+    "floating or feet off the ground",
+    "no pixelation, no blocky pixels, no blur",
+    "blood",
+    "beard or moustache"
+  ]
+}

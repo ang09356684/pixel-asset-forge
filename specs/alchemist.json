@@ -1,0 +1,186 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "alchemist",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a young alchemist man with short tousled white-grey hair, brass goggles pushed up on his hair, a long dark-brown leather coat with a cream-white inside and a gold border, holding one long-necked round glass flask of bright yellow-green liquid by its neck",
+ "key": "blue",
+ "promptLog": "requests/alchemist-index-pending.json",
+ "design": {
+  "spec": "art/specs/alchemist.json",
+  "ref": "art/refs/alchemist-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 82,
+  "rulerColors": 32,
+  "beside": "sprites/spellblade/spellblade.png",
+  "take": 1
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "nature",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same fair face with the same two dark-grey eyes, the same tousled white-grey hair and the same brass goggles pushed up on his hair",
+  "weapon": {
+   "noun": "flask",
+   "design": "one glass flask with a small brown cork, one long straight narrow neck of pale glass and one round glass belly half full of bright yellow-green liquid with one flat surface line, a dark outline all around it",
+   "lengthCells": 28,
+   "lengthFrom": "its cork",
+   "heldIn": "his forward hand (the hand on the viewer's right), which grips its neck"
+  },
+  "keep": [
+   "his rear arm (the arm on the viewer's left) stays bent with its hand on his hip, exactly as it is now",
+   "the belt, the satchel, the amber bottle, the coat below the belt with its cream inside and its gold border, the trousers and the boots keep their design, their size, their colours and their place"
+  ],
+  "noAdded": "no second flask, no weapon, no third arm, no hat and no extra bag is added anywhere",
+  "noEffects": "there is no glow, no light, no steam, no smoke, no bubble, drop or splash outside the glass, no magic circle, no orb, no motion lines and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：收手把瓶子拉近（來回共用）",
+   "room": "10,8,12,3",
+   "motion": "his forward arm (the arm on the viewer's right, the one that holds the flask) bends sharply at the elbow and draws the flask in toward his body, ready to swing it up: his fist is about four pixels further to the LEFT and about five pixels LOWER than now, in front of his front shoulder at the height of his collar, the elbow pointing down; the flask moves as ONE rigid piece together with the fist by the same distance, it still hangs exactly upright, he grips it at the same point of its neck as now, and its whole round belly hangs free in front of his belt with a small clear empty gap between the glass and his coat; his head, face, eyes, hair and goggles stay exactly as they are now, in exactly the same place",
+   "take": 1
+  },
+  "cast": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：握瓶頸高高舉起停住＝cast_start（藥水沸騰由特效畫）",
+   "room": "10,12,14,3",
+   "motion": "his forward arm (the arm on the viewer's right, the one that holds the flask) lifts the flask HIGH up in front of him and holds it there: the arm reaches up and forward to the right, the elbow almost straight, so that his fist is about nine pixels HIGHER than now, at the height of his goggles, and not further to the right than now; the flask moves as ONE rigid piece together with the fist by the same distance, straight up, it still hangs exactly upright, he grips it at the same point of its neck as now, and its whole round belly with the yellow-green liquid is now in front of his face at the height of his chin, with a wide clear empty gap between the glass and his face; nothing covers the belly; his head, face, eyes, hair and goggles stay exactly as they are now, in exactly the same place",
+   "take": 1,
+   "emitter": [
+    53,
+    30
+   ]
+  },
+  "release": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：手臂往前甩、手張開、瓶子已經離手＝hit",
+   "room": "10,8,18,3",
+   "motion": "he has just THROWN the flask away toward the right and it is already out of the picture: his forward arm (the arm on the viewer's right) has swung forward and is stretched out COMPLETELY STRAIGHT toward the right edge, level at the height of his chest, and its gloved hand is OPEN and EMPTY: the palm turned forward and down, the slender fingers spread and pointing to the right, the fingertips about three pixels further to the right than the flask reaches now; there is NO flask anywhere in the picture: the place where the glass, the cork and the yellow-green liquid were is completely empty and transparent, and no yellow-green is left anywhere; his shoulders and his head with the hair and the goggles lean about two pixels to the RIGHT into the throw, without any other change to them",
+   "take": 1,
+   "emitter": [
+    54,
+    27
+   ]
+  },
+  "belt": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "丟完：手伸到腰間拿下一瓶（瓶子才不會憑空出現）",
+   "room": "10,8,12,3",
+   "motion": "he reaches for the next flask at his belt: his forward arm (the arm on the viewer's right) is lowered and bent at the elbow, close to his body, and its gloved hand is closed at the top of the small brown leather pouch at his front hip (the pouch on the viewer's right, just below the belt), as if he takes something out of it; the hand is in front of the pouch and nothing sticks out of the hand; there is NO flask anywhere in the picture: the place in front of him where the raised arm, the glass, the cork and the yellow-green liquid were is completely empty and transparent, and no yellow-green is left anywhere; his head, face, eyes, hair and goggles stay exactly as they are now, in exactly the same place",
+   "take": 1
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    710,
+    660,
+    380,
+    120,
+    200,
+    660
+   ],
+   "eyes": "23,17:24,17:25,17:23,18:24,18:29,17:30,17:29,18:30,18",
+   "lid": "#f9ddb4"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "20,10,20,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "belt",
+     "ms": 360
+    },
+    {
+     "pose": "raise",
+     "ms": 60
+    },
+    {
+     "pose": "master",
+     "ms": 40
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "20,10,20,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

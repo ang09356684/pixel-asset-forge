@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "goblin_2",
+ "size": [
+  71,
+  77
+ ],
+ "cells": 2832,
+ "colours": 48,
+ "palette": [
+  "#010100",
+  "#17140c",
+  "#1e190f",
+  "#2c280e",
+  "#33310f",
+  "#372212",
+  "#403127",
+  "#423f11",
+  "#4f2a16",
+  "#4f5214",
+  "#523e30",
+  "#5e3219",
+  "#621f1e",
+  "#654f3e",
+  "#686a19",
+  "#6b2422",
+  "#6b3d1c",
+  "#745c47",
+  "#783028",
+  "#784d27",
+  "#793f20",
+  "#7a791e",
+  "#826d58",
+  "#885e36",
+  "#898922",
+  "#8f7a63",
+  "#945024",
+  "#989623",
+  "#a0896d",
+  "#a5642e",
+  "#a9a428",
+  "#ab8359",
+  "#b29476",
+  "#b57b42",
+  "#c48650",
+  "#c5af8d",
+  "#c89f6b",
+  "#cabc38",
+  "#d0c0a1",
+  "#d7be88",
+  "#daa567",
+  "#db5d0f",
+  "#e1ccaa",
+  "#ec690f",
+  "#efe1c6",
+  "#f3d69c",
+  "#fae9d0",
+  "#fbc42d"
+ ],
+ "feet": {
+  "middle": 45.5,
+  "row": 75
+ },
+ "anchor": [
+  45.5,
+  76
+ ],
+ "key": "magenta",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    0.05,
+    0.2
+   ],
+   "equal": 2573,
+   "cells": 2573,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.5
+   ],
+   "flat": 15739,
+   "flatUnshifted": 15739,
+   "cells": 15744
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 1,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    1,
+    1,
+    0
+   ],
+   "specks": 21,
+   "bareCells": 23,
+   "lineCellsAdded": 27,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 76,
+ "masterHeightRows": 72,
+ "solesBelowMasters": 0.04,
+ "warnings": [
+  "the redrawn body is 76 rows tall, its ruler's 72: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/goblin_2-redraw-take1-onkey.png",
+  "sha256": "7a7757f7860072a57b62f1f11e085c7f1b855b659780184b2cb16670f82055e3"
+ },
+ "files": {
+  "sprite": "goblin_2.png",
+  "how": "goblin_2-how.png",
+  "review": "goblin_2-review.png",
+  "grounds": "goblin_2-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   65,
+   72
+  ],
+  "colours": 29,
+  "targetHeight": 72,
+  "heightAsked": 72,
+  "heightMade": 72,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  46.0,
+  76
+ ],
+ "anchorNote": "set by requests/goblin_2-anchor.py: midway between the two feet (the reader takes the rear one)"
+}

@@ -1,0 +1,199 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "death_knight-raise",
+ "size": [
+  58,
+  82
+ ],
+ "cells": 2825,
+ "colours": 46,
+ "palette": [
+  "#000000",
+  "#000200",
+  "#010101",
+  "#020202",
+  "#0e0e0e",
+  "#141213",
+  "#1d1c1c",
+  "#232121",
+  "#251622",
+  "#2a1a27",
+  "#2e2b2c",
+  "#3a3637",
+  "#412f29",
+  "#42273b",
+  "#433650",
+  "#482940",
+  "#484344",
+  "#51362a",
+  "#524270",
+  "#531d7c",
+  "#565252",
+  "#5a4032",
+  "#635d58",
+  "#6b4535",
+  "#6c6666",
+  "#766d6c",
+  "#7d5534",
+  "#807976",
+  "#8c30be",
+  "#908986",
+  "#96663c",
+  "#9a86a8",
+  "#a29c94",
+  "#a690ba",
+  "#a72fde",
+  "#a77242",
+  "#b6b1a8",
+  "#c48c51",
+  "#c7c0b6",
+  "#cfc2e3",
+  "#d19a5e",
+  "#d2c8b5",
+  "#deaa6e",
+  "#e759fe",
+  "#e7dfd3",
+  "#f568ff"
+ ],
+ "feet": {
+  "middle": 28.0,
+  "row": 85
+ },
+ "anchor": [
+  28.5,
+  86
+ ],
+ "change": "he begins a big sword slash: his sword arm (the arm on the viewer's left) bends and pulls the greatsword back toward his body, so that his sword hand is in the empty gap between the horse's ears and his helm, about ten pixels further to the RIGHT than now and NOT higher than now, at the height of his chin, and the greatsword stands straight up from his fist, close in front of his helm but not covering the helm or its eyes, the end of the sword not higher than it is now; his upper body straightens a little; where his fist was before, right above the horse's head, only the horse's two short pointed black ears and the top of its head are left, with empty background above them; the greatsword keeps exactly its size, curve and design: one BROAD straight single-edged greatsword, about five pixels wide, with a pale-violet and dark-violet blade, a slanted end and a small bronze crossguard, exactly as long as it is now (about eighteen pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the greatsword was held before; the horse does not move at all: its head, steel face plate, violet eye, neck, mane, body, all four legs, tail, gold chain reins, chest band with the white skull and the ragged purple cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, helm and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right, with the small skull on its elbow) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps facing left with the same closed black helm with the same two violet eyes in its slit and the same crown of spikes, all exactly the same size; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  -2
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 2616,
+  "cells": 2874,
+  "share": 0.9102
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 2 cells or more",
+  "pictureEqual": 2618,
+  "cellsTaken": 418,
+  "newCells": 165,
+  "cellsEmptied": 215,
+  "extraGroups": [
+   {
+    "cells": 4,
+    "emptied": 0,
+    "box": [
+     51,
+     33,
+     54,
+     36
+    ]
+   },
+   {
+    "cells": 8,
+    "emptied": 3,
+    "box": [
+     30,
+     40,
+     33,
+     45
+    ]
+   },
+   {
+    "cells": 3,
+    "emptied": 1,
+    "box": [
+     44,
+     42,
+     47,
+     44
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2621,
+ "masterCells": 2874,
+ "masterKeptShare": 0.912,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 0,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/death_knight-raise-take1-onkey.png",
+  "sha256": "c506985cf02424ce13df215f94ea826100c157621db6660577bf527d9247dedb"
+ },
+ "files": {
+  "sprite": "death_knight-raise.png",
+  "review": "death_knight-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  0,
+  2
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/death_knight-raise-g1/death_knight-raise.png",
+  "guard": [
+   17,
+   24
+  ],
+  "tip": [
+   18,
+   0
+  ],
+  "shift": [
+   0,
+   4
+  ],
+  "keepTip": 14.5,
+  "width": 4.0,
+  "lengthBefore": 24.0,
+  "lengthAfter": 20.0,
+  "cellsCleared": 103,
+  "cellsMoved": 79,
+  "cropMoved": [
+   0,
+   4
+  ]
+ }
+}

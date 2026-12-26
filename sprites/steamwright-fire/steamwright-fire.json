@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/steamwright-fix_attack.py",
+ "kind": "pose",
+ "name": "steamwright-fire",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  24.0,
+  85
+ ],
+ "size": [
+  56,
+  85
+ ],
+ "cells": 2503,
+ "madeFrom": "the aim, muzzle 1 up, upper body back"
+}

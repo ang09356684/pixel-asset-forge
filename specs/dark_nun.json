@@ -1,0 +1,190 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "dark_nun",
+ "side": "enemy",
+ "facing": "left",
+ "type": "cast",
+ "walks": false,
+ "subject": "a dark nun in a long black habit and veil with a gold spiked halo headpiece, holding a gold cross on a long handle",
+ "design": {
+  "spec": "art/specs/dark_nun.json",
+  "ref": "art/refs/dark_nun-rest-ref.png",
+  "take": 1,
+  "still": "art/inbox/dark_nun-take1-lift.png"
+ },
+ "master": {
+  "height": 76,
+  "beside": "sprites/fire_mage/fire_mage.png",
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same pale face, the same silver-white fringe, the same black veil and the same gold spiked halo",
+  "weapon": {
+   "noun": "cross",
+   "design": "one plain solid gold Latin cross on one long thin straight gold handle, all one piece",
+   "lengthCells": 25,
+   "lengthFrom": "the lower end of its handle",
+   "heldIn": "her forward hand (the hand on the viewer's left)",
+   "stillClause": "the cross stays in her forward hand (the hand on the viewer's left), upright, exactly as long as it is now and exactly the same design, and the whole cross stays visible"
+  },
+  "keep": [
+   "the gold halo is solid metal and keeps exactly its shape, its size and its spikes, fixed to the back of her veil",
+   "her habit from the belt down to the hem stays exactly as it is now, in exactly the same place, with the hem flat on the ground"
+  ],
+  "noAdded": "no second cross, no chain, no book, no third arm and no extra armour is added anywhere",
+  "noEffects": "there is no magic circle, no glow, no light, no flame, no smoke, no orb and no particles anywhere, also not on the cross, the halo or her hands"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：舉起十字架（來回共用）",
+   "room": "12,8,14,3",
+   "motion": "she raises her cross high for a spell: her forward arm (the arm on the viewer's left, the one that holds the cross) bends at the elbow and lifts the cross straight up in front of her, so that her fist is at the height of her eyes, about twenty pixels higher than now and in the same column as now, with a wide empty gap between her fist and her face, and the wide sleeve slides down to her elbow; she holds the handle at the same point as now, and the cross stands perfectly UPRIGHT, so that the top of the cross is about two pixels HIGHER than the middle spike of the halo; the crossbar does not touch the halo or the veil; the whole cross is visible from its top to the lower end of its handle; her head, face, eyes, hair, veil and halo stay exactly as they are now, in exactly the same place; her rear arm stays as it is",
+   "take": 1,
+   "given": true
+  },
+  "cast": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：伸出十字架停住＝cast_start",
+   "room": "20,8,12,3",
+   "motion": "she casts a spell toward the left and holds the cross out in front of her: her forward arm (the arm on the viewer's left, the one that holds the cross) is stretched out toward the left edge at the height of her shoulder, so that her fist is about four pixels further to the LEFT and about eleven pixels higher than now, with the wide sleeve hanging from her forearm; she holds the handle at the same point as now, and the cross leans FORWARD to the left by about thirty degrees from upright, so that the top of the cross is about nine pixels further to the LEFT than her fist and at the height of the gold edge of her veil, clearly LOWER than the halo; the lower end of the handle points down and a little back toward her; the whole cross is visible from its top to the lower end of its handle; her head, face, eyes, hair, veil and halo stay exactly as they are now, in exactly the same place; her rear arm stays as it is",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    7,
+    17
+   ]
+  },
+  "release": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：推出＝hit",
+   "room": "26,8,12,3",
+   "motion": "she hurls a spell toward the left with a sharp thrust of the cross: her forward arm (the arm on the viewer's left, the one that holds the cross) is stretched out straight toward the left edge at the height of her shoulder, so that her fist is about four pixels further to the LEFT and about nine pixels higher than now, with the wide sleeve swinging back under her forearm; she holds the handle at the same point as now, and the cross is tipped far FORWARD and points at an enemy on the left, almost LEVEL, only about twenty degrees above level, so that the top of the cross is about sixteen pixels further to the LEFT than her fist and at the height of her collar, the foremost point of the whole picture; the lower end of the handle runs back along her forearm; the whole cross is visible from its top to the lower end of its handle; her upper body leans a little forward into the thrust: her shoulders and her head, together with the veil and the halo, move about two pixels to the LEFT, with exactly the same face, the same open dark-red eyes and the same halo; her rear arm (on the viewer's right) swings back a little but not further to the right than the veil",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    8,
+    22
+   ]
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕",
+   "room": "10,8,18,3",
+   "motion": "she flinches from a hit coming from the left (the side she faces): her head is thrown back a little toward the right edge of the picture, and the veil and the gold halo move back together with her head by the same distance; her eyes are squeezed shut as two short dark lines, her mouth is pressed together in pain and her upper body leans back a little toward the right; the ends of her veil do not reach further to the right than now",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重",
+   "room": "8,8,21,3",
+   "motion": "she is knocked back by a hard hit coming from the left (the side she faces): her whole upper body and her head tilt back toward the right edge of the picture (the shoulders move about three pixels and the head about five pixels to the right), and the veil and the gold halo tilt back together with her head, the halo still fixed behind it; her eyes are squeezed shut as two short dark lines and her mouth is wide open in a cry of pain; her white hair swings forward to the left; her free rear arm (on the viewer's right) flies out a little beside her; the ends of her veil do not reach further to the right than now",
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "eyes": "21,16:24,16:25,16",
+   "lid": "#fae4d3"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "34,10,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ],
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "34,10,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "arcane",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ }
+}

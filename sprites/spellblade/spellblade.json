@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "spellblade",
+ "size": [
+  63,
+  81
+ ],
+ "cells": 2454,
+ "colours": 48,
+ "palette": [
+  "#0e3574",
+  "#108ae8",
+  "#121015",
+  "#17161b",
+  "#1c1a20",
+  "#1c263f",
+  "#1e2a44",
+  "#293952",
+  "#2b3e61",
+  "#324a73",
+  "#3a2925",
+  "#456894",
+  "#494e62",
+  "#4a709d",
+  "#50576c",
+  "#565c70",
+  "#583427",
+  "#59493e",
+  "#5c88bc",
+  "#666c7e",
+  "#6a402b",
+  "#6ca2d2",
+  "#75482e",
+  "#777d8b",
+  "#83685c",
+  "#868f9a",
+  "#905836",
+  "#979ca9",
+  "#9e643c",
+  "#aa7041",
+  "#ac8e70",
+  "#b0afb0",
+  "#c08850",
+  "#c1bfbd",
+  "#c4a688",
+  "#c8ae90",
+  "#c9c8c6",
+  "#cd9651",
+  "#daa45e",
+  "#dadad5",
+  "#e79e78",
+  "#e8b666",
+  "#f3f4f3",
+  "#f4c676",
+  "#faf3de",
+  "#fdd688",
+  "#feddb6",
+  "#fef2cf"
+ ],
+ "feet": {
+  "middle": 43.0,
+  "row": 79
+ },
+ "anchor": [
+  43.5,
+  80
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    0.15,
+    0.1
+   ],
+   "equal": 2411,
+   "cells": 2411,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 15993,
+   "flatUnshifted": 15993,
+   "cells": 16000
+  },
+  "key": [
+   0,
+   254,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 1
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    18,
+    16,
+    21
+   ],
+   "specks": 3,
+   "bareCells": 93,
+   "lineCellsAdded": 94,
+   "closed": true,
+   "offset": [
+    0,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 80,
+ "masterHeightRows": 79,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/spellblade-redraw-take2.jpg",
+  "sha256": "61071a8bc04f39ac4d21d336eb55bf6d03141bdcb13e605ce5c7f9b65dfc2cf4"
+ },
+ "files": {
+  "sprite": "spellblade.png",
+  "how": "spellblade-how.png",
+  "review": "spellblade-review.png",
+  "grounds": "spellblade-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   63,
+   80
+  ],
+  "colours": 16,
+  "targetHeight": 80,
+  "heightAsked": 80,
+  "heightMade": 80,
+  "lowered": []
+ }
+}

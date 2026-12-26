@@ -1,0 +1,298 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "dragoon",
+ "side": "player",
+ "facing": "right",
+ "type": "melee",
+ "walks": false,
+ "subject": "a graceful young dragon knight with long honey-gold hair, two small crimson dragon horns, rose-crimson armour and one long lance",
+ "key": "green",
+ "promptLog": "requests/dragoon-index-pending.json",
+ "design": {
+  "spec": "art/specs/dragoon.json",
+  "take": 1,
+  "still": "art/inbox/dragoon-new-A-fix.png",
+  "run": "art/master/dragoon-words",
+  "out": "art/master/dragoon"
+ },
+ "master": {
+  "design": "art/master/dragoon",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/spellblade/spellblade.png",
+  "request": "art/pixel/dragoon-ask-h83",
+  "take": 1,
+  "readColors": 64,
+  "read": "art/pixel/dragoon-redraw-t1-c64",
+  "words": {
+   "size": "the second figure is the SAME character in the SAME pose and in the SAME size as the first figure, only drawn more cleanly: if it were moved to the left and laid over the first figure, the two outlines would cover each other square for square, the tips of both horns, the top of the hair, both ends of the lance, the ends of the hair and both soles in the same places, and it is neither taller nor wider than the first figure; counted in squares, the whole second figure is {rows} squares tall from the tip of the far horn to the soles and about {columns} squares wide; the top of the hair is only ONE or TWO squares lower than the tips of the horns, and her head from the top of the hair to the chin is about 20 squares tall; the lance is about 85 squares long from its golden rear cap to the tip of its blade, and the tip of the blade is about 14 squares above the soles; the hem of the skirt is about 8 squares above the soles, so that both boots are seen whole; every square is filled with ONE flat colour, and inside a square there is no finer line, no smaller dot and no gradient",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are large, wide open and bright, never one dark bar across the face. Each eye has ONE nearly black upper lash line, exactly ONE square high, straight and level, FOUR squares long on the near eye and THREE squares long on the far eye, clearly darker than the hair; at its OUTER end, the end away from the nose, this line folds down by ONE square, and no dark line lies below the eye. Under the lash line the open eye is exactly THREE squares tall, and BOTH eyes have the same height. In EACH eye the iris lies on the side of the NOSE and the clear eye white lies on the OUTER side, away from the nose: read from left to right, the near eye is white, then iris, then skin, and the far eye is skin, then iris, then white, then hair, so that the two eyes mirror each other. The iris is dark brown at the top, right under the lash line, and warm amber below, a deeper and more orange colour than the hair; the near iris is TWO squares wide, the far one ONE square; the eye white is ONE square wide in both eyes, light grey in its top square and clear white below; THREE squares of skin lie between the two eyes; the far eye (on the viewer's right) is drawn just as clearly as the near eye, with hair between it and the edge of the head, and it is never left out, never a dot or a line smaller than one square; between the fringe and each eye lies one full row of skin; her look is calm, awake and brave, never sleepy and never angry; the mouth is one thin line about THREE squares wide. The golden circlet is ONE straight, unbroken line exactly ONE square high across the hair above the forehead, darker and more orange than the hair, and in its middle ONE ruby one square wide and two squares high.",
+   "more": "The hair is painted in exactly three clearly different tones, a golden brown in the gaps, a warm honey gold on the locks and a pale yellow as one band of shine, and it is NOT painted in straight upright stripes or blocks as on the first figure: it falls in soft WAVES, in locks of different width, mostly TWO or THREE squares, that swing a little to the left and to the right, overlap each other, run together and end in points; the fringe consists of several pointed locks, the long hair behind her back parts into four or five curved bundles with pointed ends; there are no single loose hairs, and nothing in the hair is nearly black. The two HORNS are the mark of this character and are read at once: the near horn is ONE clear, solid crimson shape about THREE squares thick at its root, with one light line along its upper side and a golden tip, and a nearly black outline ONE square wide separates it from the hair on every side, so that it never looks like a ribbon; of the far horn one crimson piece with a golden tip is seen behind the hair, with the same dark outline. The CRIMSON armour has exactly three clearly different steps, a light rose red, a strong crimson and a deep wine red; the shape of each plate is read from light and shadow, the lower side of every plate lies in shadow, and each golden edge is one unbroken line ONE square wide. All plates are smooth and plain, without scroll, knot, filigree or pattern: no single golden squares lie on them. The breastplate is plain crimson below a small golden collar plate, with ONE golden line in the form of an upside-down V below the chest. The puffed sleeves and the skirt are cream-white in three clear steps, with a few long folds; along each panel of the skirt runs one golden edge ONE square wide, and along the hem ONE unbroken golden line ONE square high and nothing else, no second line and no pattern above it. The lance is one perfectly STRAIGHT line from its rear cap to its tip, interrupted only where her body, her arm and her hair lie in front of it: the shaft is THREE squares thick, one light red line above, one crimson line in the middle and one nearly black line below, also where it passes in front of or behind the golden hair, so that it is never lost there; the hand on the viewer's right is ONE clear FIST in a dark brown leather glove, a rounded knot SIX squares wide and FOUR squares high with two or three light brown knuckles and a nearly black outline all around, one square wider than her forearm and thicker than the shaft; a golden cuff ONE square high separates it from the crimson forearm, and the shaft comes out in front of it; the fingers of the other hand, which hangs empty beside her hip, are of the same brown leather; the golden guard is two small, clear dragon wings, one above and one below the shaft, with one ruby between them; the blade is one long, slim, leaf-shaped piece of steel, in exactly two flat tones, nearly white along its whole upper half and cool grey along its whole lower half, with a sharp point; there is NO red line, no dot and no pattern on the blade."
+  },
+  "head": {
+   "box": "12,0,40,21",
+   "without": [
+    "12,11,20,21"
+   ]
+  }
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same gentle, calm young face seen from the same side, with the same two large, open amber-gold eyes, the same very long, loose, wavy honey-gold hair without a braid, the same thin golden circlet with one small red gem and the same two small crimson dragon horns with golden bands",
+  "looks": "she wears the same clothes in the same colours as now: the rose-crimson armour with golden edges (round shoulder plates, a smooth breastplate with one golden V, arm guards, a golden belt with one red gem, hip plates, leg plates and pointed boots), short cream-white sleeves, brown leather gloves, and the long cream-white skirt in three panels with one golden edge; she holds the SAME lance as on the first figure, with exactly its size and design: one straight, slim, crimson red shaft with a small golden cap at its plain end, and at its other end a golden guard like two small dragon wings with one red gem, and in front of it ONE long, slender, leaf-shaped blade of bright silver steel, about 21 squares long; from the small golden cap to the tip of the blade the lance is about 88 squares long, exactly as long as on the first figure and only a little longer than she herself is tall there (83 squares), NOT longer, and its shaft is only two or three squares thick",
+  "weapon": {
+   "noun": "lance",
+   "design": "one straight, slim, crimson red shaft with a small golden cap at its plain end, and at its other end a golden guard like two small dragon wings with one red gem, and in front of it ONE long, slender, leaf-shaped blade of bright silver steel, about 21 squares long",
+   "lengthCells": 88,
+   "lengthFrom": "the small golden cap",
+   "heldIn": "both her hands"
+  },
+  "keep": [
+   "she faces right as she does now, and her face is seen from the same side",
+   "her armour, her gloves, her boots and her skirt have the same parts, the same size and the same colours as now"
+  ],
+  "noAdded": "no second lance, no second blade, no shield, no helmet, no wing on her back, no tail, no cape and no dragon is added anywhere",
+  "noEffects": "there is no fire, no light, no glow, no spark, no scale in the air, no dust and no motion line anywhere"
+ },
+ "poses": {
+  "hit": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 3：大弓步、兩手把槍平刺到底＝hit（紅金色的龍由特效畫）",
+   "stand": {
+    "lift": 0,
+    "top": 77,
+    "x": 4,
+    "wide": 108
+   },
+   "motion": "She THRUSTS the lance forward with her whole body, at the end of a charge. It is a long, low lunge to the right: the front foot (on the viewer's right) is flat on the ground and the front knee is bent deeply right above it; the rear leg (on the viewer's left) is stretched out almost STRAIGHT behind her, and the rear foot is about 44 squares behind the front foot, with its toes on the ground. Her belt is about 12 squares closer to the ground than on the first figure and nearer to the front foot. Her upper body leans FORWARD to the right, about 30 degrees from upright, and her shoulders are turned into the thrust. On the first figure only one hand holds the lance; here BOTH hands hold it, and no hand is empty: two fists in BROWN leather gloves, each clearly seen as one brown patch about 5 squares wide on the red shaft. The front arm is stretched out forward to the right, almost straight, at the height of her chest and lower than her chin, and its fist closes around the shaft about 36 squares behind the tip of the blade; this front fist is farther to the right than her face. The rear arm is bent, its elbow points back, and its fist closes around the shaft beside her ribs, about 22 squares behind the front fist. The lance is exactly LEVEL, one straight horizontal line about 41 squares above the ground line, in FRONT of her body: the small golden cap is behind her back on the left, the shaft runs past her ribs through both fists, then come the golden guard and the whole silver blade. The tip of the blade is the part of the figure that is farthest to the RIGHT, about 42 squares in front of her front foot. Her head is held up, her chin is a little forward, and she looks to the right along the lance; nothing covers her face",
+   "swing": "her loose hair is as long as now (from her head to her hips) and stays one broad mass, it flies back to the left behind her shoulders, lower than the top of her head; the three panels of the long skirt are as long as now (from her belt to the middle of her shins), they are flung back to the left behind her hips and lie over the stretched rear leg, so that the bent front knee and both boots are seen whole; hair and skirt do not reach farther to the left than the golden cap of the lance or the rear boot",
+   "detail": [
+    "Under the lance, in front of her front knee, is empty background"
+   ],
+   "take": 1
+  },
+  "coil": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 0：壓低、重心在後腳，兩手把槍往後拉，槍尖朝前上方",
+   "stand": {
+    "lift": 0,
+    "top": 78,
+    "x": 0,
+    "wide": 80
+   },
+   "motion": "She draws the lance BACK and gathers her strength for a charge. Her feet are apart, both flat on the ground, the front foot (on the viewer's right) about 32 squares in front of the rear foot (on the viewer's left). BOTH knees are bent, the rear knee deeply, and most of her weight rests on the REAR leg; her belt is about 9 squares closer to the ground than on the first figure and nearer to the rear foot. Her upper body is upright and TWISTED to the back: the shoulder nearer to the viewer is pulled back to the left. On the first figure only one hand holds the lance; here BOTH hands hold it, and no hand is empty: two fists in BROWN leather gloves, each clearly seen as one brown patch about 5 squares wide on the red shaft. The rear arm is pulled far back, its elbow behind her back, and its fist closes around the shaft behind her rear hip, lower than her belt; the front arm lies bent across her belly, and its fist closes around the shaft in front of her breastplate, about 26 squares in front of the rear fist. The lance is one straight slanting line in FRONT of her body, about 28 degrees, that RISES to the right: the small golden cap is at the far left behind her, about 22 squares above the ground, the shaft rises past her hip and her breastplate, and the golden guard and the whole silver blade are up in front of her on the right, the tip about as high as her chin and about 30 squares in front of her front foot. Her head is upright, her chin is a little pulled in, and she looks to the right past the shaft; neither the shaft nor a hand covers her face",
+   "swing": "her loose hair is as long as now (from her head to her hips) and stays one broad mass, it hangs down behind her back as on the first figure; the three panels of the long skirt are as long as now (from her belt to the middle of her shins), the front panel hangs down between her bent knees, the side panels lie over her thighs and hang down, both boots are seen whole",
+   "detail": [
+    "The place in front of her knees where the blade is on the first figure is empty background"
+   ],
+   "take": 1
+  },
+  "dash": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 1：衝刺的一步，槍壓平，頭髮和裙襬往後飛",
+   "stand": {
+    "lift": 0,
+    "top": 79,
+    "x": 0,
+    "wide": 92
+   },
+   "motion": "She CHARGES forward to the right in one long running step, low and fast. Her rear leg (on the viewer's left) is stretched out behind her and pushes off, only the toes of the rear boot touch the ground; her front leg (on the viewer's right) is swung forward, the front knee is raised almost as high as her belt and bent at a right angle, and the front boot hangs in the air about 10 squares above the ground. Her belt is about 6 squares closer to the ground than on the first figure. Her upper body leans FORWARD to the right, about 35 degrees from upright. On the first figure only one hand holds the lance; here BOTH hands hold it, and no hand is empty: two fists in BROWN leather gloves, each clearly seen as one brown patch about 5 squares wide on the red shaft. She has lowered the lance: it is almost LEVEL, one straight line about 40 squares above the ground line, in FRONT of her body: the small golden cap is behind her back on the left, the rear fist closes around the shaft beside her rear hip with the elbow pointing back, the front fist closes around the shaft in front of her breastplate about 24 squares in front of the rear fist, the arm still bent, then come the golden guard and the whole silver blade, whose tip is the part of the figure that is farthest to the RIGHT. Her head is held up and she looks to the right along the lance; nothing covers her face",
+   "swing": "her loose hair is as long as now (from her head to her hips) and stays one broad mass, it streams straight back to the left behind her head, lower than the top of her head; the three panels of the long skirt are as long as now (from her belt to the middle of her shins), they stream back to the left behind her, so that the raised front knee and both boots are seen; hair and skirt do not reach farther to the left than the golden cap of the lance",
+   "detail": [
+    "Under the raised front boot is empty background"
+   ],
+   "take": 1
+  },
+  "pull": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 5：重心往後，把槍抽回來，槍尖往下（接回站姿）",
+   "stand": {
+    "lift": 0,
+    "top": 82,
+    "x": 0,
+    "wide": 82
+   },
+   "motion": "She draws the lance back OUT and comes up again. Her weight has gone back onto the REAR leg (on the viewer's left), whose knee is bent; the front leg (on the viewer's right) is stretched out almost straight in front of her with the heel on the ground, about 34 squares in front of the rear foot. Her belt is about 5 squares closer to the ground than on the first figure. Her upper body leans a little BACK to the left, about 8 degrees, with a proud, straight back. On the first figure only one hand holds the lance; here BOTH hands hold it, and no hand is empty: two fists in BROWN leather gloves, each clearly seen as one brown patch about 5 squares wide on the red shaft. The rear arm is pulled back and up, and its fist closes around the shaft beside her rear shoulder, lower than her chin; the front arm is bent, and its fist closes around the shaft in front of her belt, about 24 squares in front of the rear fist. The lance is one straight slanting line in FRONT of her body, about 25 degrees, that goes DOWN to the right: the small golden cap is up behind her rear shoulder on the left, the shaft runs down across her breastplate through both fists, and the golden guard and the whole silver blade are in front of her on the right, the tip about 25 squares above the ground line. Her head is upright and she looks to the right; neither the shaft nor a hand covers her face",
+   "swing": "her loose hair is as long as now (from her head to her hips) and stays one broad mass, it swings forward again and lies over her rear shoulder and her back; the three panels of the long skirt are as long as now (from her belt to the middle of her shins), they swing forward around her legs, the front panel hangs between them, both boots are seen whole",
+   "detail": [],
+   "take": 1
+  },
+  "rush-coil": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 0：壓低蓄力，兩手把槍往後拉"
+  },
+  "rush-dash": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 1：衝刺的一步"
+  },
+  "rush-hit": {
+   "given": true,
+   "weapon": "none",
+   "tip": [
+    98,
+    34
+   ],
+   "label": "攻擊 2、3：大弓步平刺，第 3 格＝hit（龍由特效畫）"
+  },
+  "rush-pull": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 4：把槍抽回來"
+  },
+  "idle-low": {
+   "given": true,
+   "weapon": "none",
+   "label": "待機：上半身低 1 格"
+  },
+  "idle-blink": {
+   "given": true,
+   "weapon": "none",
+   "label": "待機：眨眼"
+  },
+  "hurt-light": {
+   "given": true,
+   "weapon": "none",
+   "label": "受傷：輕"
+  },
+  "hurt": {
+   "given": true,
+   "weapon": "none",
+   "label": "受傷：重"
+  }
+ },
+ "clips": {},
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "4,4,40,4"
+   },
+   "frames": [
+    {
+     "pose": "rush-coil",
+     "ms": 240
+    },
+    {
+     "pose": "rush-dash",
+     "ms": 110,
+     "event": "custom:dash"
+    },
+    {
+     "pose": "rush-hit",
+     "ms": 110
+    },
+    {
+     "pose": "rush-hit",
+     "ms": 270,
+     "event": "hit"
+    },
+    {
+     "pose": "rush-pull",
+     "ms": 130
+    },
+    {
+     "pose": "master",
+     "ms": 120
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ }
+}

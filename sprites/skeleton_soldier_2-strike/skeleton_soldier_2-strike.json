@@ -1,0 +1,180 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "skeleton_soldier_2-strike",
+ "size": [
+  66,
+  58
+ ],
+ "cells": 1376,
+ "colours": 47,
+ "palette": [
+  "#070605",
+  "#1c1512",
+  "#211815",
+  "#30231e",
+  "#392722",
+  "#3d2b28",
+  "#443e3c",
+  "#462b22",
+  "#49191e",
+  "#4c3832",
+  "#4f4543",
+  "#543328",
+  "#543c2e",
+  "#582024",
+  "#5f524e",
+  "#624735",
+  "#663c2c",
+  "#664440",
+  "#6e4a42",
+  "#70645c",
+  "#765540",
+  "#786c64",
+  "#7e736d",
+  "#80362f",
+  "#837872",
+  "#853930",
+  "#88674c",
+  "#895339",
+  "#8b8078",
+  "#903a34",
+  "#957558",
+  "#995e3c",
+  "#a08262",
+  "#a88c6c",
+  "#a89e96",
+  "#ab7454",
+  "#b47f5b",
+  "#b69876",
+  "#c2a57f",
+  "#c4b9b0",
+  "#cbb28e",
+  "#cec2ba",
+  "#dec69f",
+  "#e5d0aa",
+  "#e8d6b4",
+  "#f7eacf",
+  "#fff5d8"
+ ],
+ "feet": {
+  "middle": 46.5,
+  "row": 57
+ },
+ "anchor": [
+  47.0,
+  58
+ ],
+ "change": "he is in the middle of a fast slash toward the left: his forward arm (the arm that holds the falchion, on the viewer's left) has swung down from above his head and is stretched straight out toward the left edge at shoulder height, and the falchion points straight forward to the left, level, ahead of his fist; his upper body leans forward a little toward the left; the falchion keeps exactly its size, curve and design: a SHORT curved falchion of rusty dark-red steel with a small iron crossguard, exactly as long as it is now (about fourteen pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the falchion was held before; the round wooden shield with the iron rim stays on his rear forearm (on the viewer's right) exactly as it is now, the same size and in the same place; he keeps facing left with the same skull; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  14,
+  0
+ ],
+ "lattice": {
+  "cell": 23.975,
+  "offset": [
+   1.3,
+   0.9
+  ],
+  "equal": 1171,
+  "cells": 1345,
+  "share": 0.8706
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1172,
+  "cellsTaken": 363,
+  "newCells": 190,
+  "cellsEmptied": 159,
+  "extraGroups": [
+   {
+    "cells": 167,
+    "emptied": 159,
+    "box": [
+     22,
+     32,
+     45,
+     55
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1172,
+ "masterCells": 1345,
+ "masterKeptShare": 0.8714,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   7,
+   6,
+   5
+  ],
+  "specks": 0,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/skeleton_soldier_2-strike-take1.jpg",
+  "sha256": "661077da20cc2be214a4ffd962c4ad116a33997f8f21521d4c569f239f4f80e9"
+ },
+ "files": {
+  "sprite": "skeleton_soldier_2-strike.png",
+  "review": "skeleton_soldier_2-strike-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  16,
+  0
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/skeleton_soldier_2-strike-g1/skeleton_soldier_2-strike.png",
+  "guard": [
+   16,
+   20
+  ],
+  "tip": [
+   1,
+   16
+  ],
+  "shift": [
+   2,
+   0
+  ],
+  "keepTip": 9.0,
+  "width": 5.0,
+  "lengthBefore": 15.5,
+  "lengthAfter": 13.5,
+  "cellsCleared": 63,
+  "cellsMoved": 52,
+  "cropMoved": [
+   2,
+   0
+  ]
+ }
+}

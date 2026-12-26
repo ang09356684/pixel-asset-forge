@@ -1,0 +1,185 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "shadowmancer",
+ "size": [
+  58,
+  83
+ ],
+ "cells": 2779,
+ "colours": 64,
+ "palette": [
+  "#1e1318",
+  "#271922",
+  "#2b1d25",
+  "#2e2128",
+  "#2f2234",
+  "#342c3e",
+  "#372827",
+  "#3b3047",
+  "#462d34",
+  "#473560",
+  "#4d2f13",
+  "#4e4c50",
+  "#503c33",
+  "#503e65",
+  "#514659",
+  "#531e4c",
+  "#554739",
+  "#593d36",
+  "#5d4364",
+  "#5d4c6a",
+  "#675a76",
+  "#6c441f",
+  "#6c4f40",
+  "#6e4f98",
+  "#716b7f",
+  "#723c3a",
+  "#745d92",
+  "#776151",
+  "#7e544e",
+  "#822d74",
+  "#82788b",
+  "#83573f",
+  "#886c9f",
+  "#8a8192",
+  "#8b3179",
+  "#8c6142",
+  "#947862",
+  "#966644",
+  "#96706f",
+  "#9676a4",
+  "#9877c2",
+  "#9890a0",
+  "#a37144",
+  "#a39eab",
+  "#aea8b2",
+  "#b09182",
+  "#b37861",
+  "#b6824a",
+  "#c4836d",
+  "#c6924e",
+  "#cecfcf",
+  "#cf9279",
+  "#d2a38f",
+  "#d5a351",
+  "#d9d8d9",
+  "#dbab59",
+  "#e0e1e0",
+  "#e3caac",
+  "#e4b898",
+  "#f0d28a",
+  "#f3cca6",
+  "#f4d2af",
+  "#f5dc98",
+  "#fefcfc"
+ ],
+ "feet": {
+  "middle": 27.5,
+  "row": 81
+ },
+ "anchor": [
+  28.0,
+  82
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2608,
+   "cells": 2608,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 17133,
+   "flatUnshifted": 17133,
+   "cells": 17152
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    24
+   ],
+   "specks": 15,
+   "bareCells": 123,
+   "lineCellsAdded": 131,
+   "closed": true,
+   "offset": [
+    0,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 82,
+ "masterHeightRows": 81,
+ "solesBelowMasters": -1.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/shadowmancer-redraw-take1-onkey.png",
+  "sha256": "5fe05fe2a3adf59c97fdfd045a96ccee1e114d3a0b68311d8c28143951754117"
+ },
+ "files": {
+  "sprite": "shadowmancer.png",
+  "how": "shadowmancer-how.png",
+  "review": "shadowmancer-review.png",
+  "grounds": "shadowmancer-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   54,
+   82
+  ],
+  "colours": 26,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 82,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  28.0,
+  82
+ ],
+ "anchorNote": "midway between the outer edges of the two feet, measured by requests/shadowmancer-fix_master.py (the reader already gave the same)",
+ "fixedBy": "requests/shadowmancer-fix_master.py: the cells of both eyes; three rows of feathers out, three rows of robe and boots doubled"
+}

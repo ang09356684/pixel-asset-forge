@@ -1,0 +1,123 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "dark_lord",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 75,
+ "master": {
+  "path": "sprites/dark_lord/dark_lord.png",
+  "size": [
+   70,
+   75
+  ],
+  "anchor": [
+   39.0,
+   75.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    83,
+    89
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    100,
+    260,
+    120,
+    170,
+    90
+   ],
+   "anchor": [
+    52.0,
+    89.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 420,
+     "frame": 3
+    }
+   ],
+   "source": "sets/dark_lord-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    70,
+    76
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    39.0,
+    76.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/dark_lord-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    70,
+    75
+   ],
+   "columns": 2,
+   "frames": 2,
+   "durationsMs": [
+    700,
+    650
+   ],
+   "anchor": [
+    39.0,
+    75.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/dark_lord-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "wave",
+ "wave": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   39
+  ],
+  "ramp": "blood",
+  "offsetFromAnchor": [
+   -51.5,
+   -49.5
+  ],
+  "note": "tip: the blade tip cell of the hit drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); the crescent starts there. offsetFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/dark_lord-px"
+}

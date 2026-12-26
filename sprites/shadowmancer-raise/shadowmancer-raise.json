@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/shadowmancer-fix_attack.py",
+ "kind": "pose",
+ "name": "shadowmancer-raise",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  28.0,
+  82
+ ],
+ "size": [
+  58,
+  83
+ ],
+ "cells": 2773,
+ "madeFrom": "the master, forward arm sheared halfway down to the cast"
+}

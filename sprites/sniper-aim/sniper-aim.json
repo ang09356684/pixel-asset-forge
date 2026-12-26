@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/sniper-fix_attack.py",
+ "kind": "pose",
+ "name": "sniper-aim",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  26.0,
+  83
+ ],
+ "size": [
+  61,
+  83
+ ],
+ "cells": 2419,
+ "madeFrom": "read picture, 9 columns out of the barrel"
+}

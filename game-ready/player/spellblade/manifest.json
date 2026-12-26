@@ -1,0 +1,130 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "spellblade",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 81,
+ "master": {
+  "path": "sprites/spellblade/spellblade.png",
+  "size": [
+   63,
+   81
+  ],
+  "anchor": [
+   43.5,
+   80.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    110,
+    104
+   ],
+   "columns": 8,
+   "frames": 12,
+   "durationsMs": [
+    40,
+    50,
+    50,
+    50,
+    130,
+    40,
+    40,
+    120,
+    60,
+    50,
+    50,
+    60
+   ],
+   "anchor": [
+    60.5,
+    103.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 360,
+     "frame": 6
+    }
+   ],
+   "source": "sets/spellblade-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    66,
+    81
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    43.5,
+    80.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/spellblade-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    65,
+    81
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    125
+   ],
+   "anchor": [
+    43.5,
+    80.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/spellblade-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 6,
+  "tip": [
+   109,
+   52
+  ],
+  "reach": 49.5
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/spellblade-px"
+}

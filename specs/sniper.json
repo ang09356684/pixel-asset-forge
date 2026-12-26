@@ -1,0 +1,218 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "sniper",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a slim young marksman with dark blue-grey hair and a wide round charcoal violet-grey peaked cap with a gold band, a long charcoal coat with clean gold edges, a light warm-grey waistcoat, holding one short rifle with a wooden stock, a steel-blue barrel and a golden muzzle ring",
+ "key": "green",
+ "promptLog": "requests/sniper-index-pending.json",
+ "design": {
+  "take": 1,
+  "spec": "art/specs/sniper.json",
+  "ref": "art/refs/sniper-rest-ref.png"
+ },
+ "master": {
+  "design": "art/master/sniper-narrow",
+  "take": 1,
+  "request": "art/pixel/sniper-ask-h83",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/necromancer/necromancer.png",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the top of the cap to the soles and about {columns} squares wide, and his head from the top of the cap to the chin is about 24 squares tall",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible below the peak of the cap, and each eye is at least TWO squares tall: a dark steel-grey pupil two squares tall with one square of eye white beside it, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; there is at least one row of skin or fringe between the peak and the eyes; no lock of hair and no part of the outline crosses a pupil.",
+   "more": "The cap is charcoal violet-grey in three clear steps, its peak is one light-grey patch at least TWO squares high, so that the cap and the dark hair can be told apart at once. The hair is a dark blue-grey in exactly three clear steps. The coat is charcoal violet-grey in three clear steps, its gold edge is one unbroken line; the waistcoat is one light warm-grey patch at least SIX squares wide, and the trousers are at least ONE clear step lighter than the coat. The belt buckle is ONE round ring in a very pale gold, at least FOUR squares wide. The rifle is one straight, clear shape: the barrel is THREE squares thick in three steps of steel blue with a light line along its top, the muzzle ring is one solid gold block FIVE squares high, the sight is one gold bar at least SIX squares long with one dark line between it and the barrel."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "steel",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--set-root",
+   "$WS/sets/sniper-px",
+   "--master",
+   "$WS/sprites/sniper/sniper.png"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same fair face with the same two open steel-grey eyes, the same dark blue-grey hair, the same wide round cap with its light peak, gold band and golden badge",
+  "weapon": {
+   "noun": "rifle",
+   "design": "a slim stock of golden-brown wood, one straight steel-blue barrel with one broad golden muzzle ring and one short golden sight on top of its middle",
+   "lengthCells": 35,
+   "lengthFrom": "the end of its stock",
+   "heldIn": "his forward hand (the hand on the viewer's right)"
+  },
+  "keep": [
+   "the coat below the belt, the belt, the pouch, the trousers and both boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second weapon, no bayonet, no bipod, no third arm and no extra ornament is added anywhere",
+  "noEffects": "there is no muzzle flash, no smoke, no steam, no glow, no light, no laser, no aiming line, no sparks, no motion lines and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "take": 1,
+   "given": true,
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "舉槍：抬到腰前（來回共用）",
+   "room": "8,8,18,3",
+   "motion": "he begins to raise the rifle: he has brought it up in front of his belt with BOTH hands and holds it LEVEL: his rear hand (the hand on the viewer's left) is closed around the stock behind the trigger, close in front of his belly, its elbow close to his ribs; his forward hand (the hand on the viewer's right) supports the barrel from below just in front of the sight; the rifle runs straight and horizontally to the RIGHT at the height of the lower edge of his chest, and its golden muzzle is about thirty-three pixels to the right of the middle between his feet; nothing covers his face; the place in front of his thigh where the rifle was before now shows the coat, the trousers or empty background; his head, face, eyes, hair and cap stay exactly as they are now, in exactly the same place"
+  },
+  "aim": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    59,
+    23
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "瞄準停住＝cast_start（準星由特效畫）",
+   "room": "8,8,22,3",
+   "motion": "he aims the rifle at an enemy at the right: the rifle is exactly LEVEL and points to the RIGHT at the height of his shoulder, completely BELOW his chin; the end of its stock rests against the middle of his chest, just below his collar and right above the middle between his feet; his rear hand (the hand on the viewer's left) is closed around the stock behind the trigger in front of his chest, its elbow is bent down and close to his ribs and NOT further to the left than his coat; his forward hand (the hand on the viewer's right) supports the barrel from below just in front of the sight, that elbow is bent; the golden sight is in the empty space to the RIGHT of his chin; the golden muzzle is about thirty-three pixels to the right of the middle between his feet; neither the rifle nor the sight nor a hand touches or covers his face: his chin, his mouth and both eyes are completely free, his eyes look along the rifle to the right; the place in front of his thigh where the rifle was before now shows the coat, the trousers or empty background; his head, face, eyes, hair and cap stay exactly as they are now, in exactly the same place"
+  },
+  "fire": {
+   "emitter": [
+    58,
+    22
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "開火＝hit（後座由遊戲往後推）"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,10,24,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "aim",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "fire",
+     "ms": 240,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 60
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "archer_hurt",
+ "frames": {
+  "path": "frames/archer-hurt3-fixed",
+  "sha256": "1e4929768c0d1ca9b0ab13c7515bd37fc49c54379c403339f0feece6d330a284"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  28,
+  31,
+  34,
+  31,
+  0
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  92,
+  50,
+  161,
+  132
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#19110a",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": false,
+  "leaningColours": 1,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0012,
+  0.7493,
+  0.5345,
+  0.3988,
+  0.5345,
+  0.0012
+ ],
+ "clipDrift": [
+  0.0,
+  0.7505,
+  0.5353,
+  0.3992,
+  0.5353,
+  0.0
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2508,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 169,
+   "cells": 2600,
+   "videoFrame": 28
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 79,
+   "cells": 2559,
+   "videoFrame": 31
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 13,
+   "cells": 2555,
+   "videoFrame": 34
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 79,
+   "cells": 2559,
+   "videoFrame": 31
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2508,
+   "videoFrame": 0
+  }
+ ],
+ "durationsMs": [
+  40,
+  70,
+  60,
+  120,
+  70,
+  60
+ ],
+ "totalMs": 420,
+ "loopPolicy": "oneshot",
+ "events": [],
+ "frameSize": [
+  69,
+  82
+ ],
+ "anchor": [
+  31.5,
+  81.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  2595,
+  1983,
+  1982,
+  1982,
+  2215,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

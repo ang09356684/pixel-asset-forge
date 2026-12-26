@@ -1,0 +1,142 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "martial_artist",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 83,
+ "master": {
+  "path": "sprites/martial_artist/martial_artist.png",
+  "size": [
+   51,
+   83
+  ],
+  "anchor": [
+   24.5,
+   83.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    79,
+    83
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    140,
+    110,
+    100,
+    80,
+    40,
+    140,
+    140,
+    180
+   ],
+   "anchor": [
+    26.5,
+    83.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 470,
+     "frame": 5
+    }
+   ],
+   "source": "sets/martial_artist-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    53,
+    83
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    26.5,
+    83.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/martial_artist-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    51,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    24.5,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/martial_artist-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 5,
+  "tip": [
+   76,
+   31
+  ],
+  "reach": 50.5,
+  "bladeTips": {
+   "1": [
+    78,
+    32
+   ],
+   "2": [
+    74,
+    24
+   ],
+   "4": [
+    60,
+    35
+   ],
+   "5": [
+    76,
+    31
+   ]
+  }
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/martial_artist-px"
+}

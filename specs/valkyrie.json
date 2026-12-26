@@ -1,0 +1,321 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "valkyrie",
+ "side": "player",
+ "facing": "right",
+ "type": "melee",
+ "walks": false,
+ "subject": "a graceful young battle maiden with long copper-rose hair, ivory-white armour and one long battle axe",
+ "key": "magenta",
+ "promptLog": "requests/valkyrie-index-pending.json",
+ "design": {
+  "spec": "art/specs/valkyrie-new.json",
+  "take": 1,
+  "still": "art/inbox/valkyrie-new-C-fix.png",
+  "run": "art/master/valkyrie-new-words",
+  "out": "art/master/valkyrie-new"
+ },
+ "master": {
+  "design": "art/master/valkyrie-new",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/spellblade/spellblade.png",
+  "request": "art/pixel/valkyrie-ask-h83-r9",
+  "take": 3,
+  "readColors": 64,
+  "read": "art/pixel/valkyrie-redraw-t3-c64",
+  "head": {
+   "box": "11,0,41,23",
+   "without": [
+    "11,14,18,23"
+   ]
+  },
+  "words": {
+   "size": "the second figure is the SAME character in the SAME pose and in the SAME size as the first figure, only drawn more cleanly: if it were moved to the left and laid over the first figure, the two outlines would cover each other square for square, the tips of both small wings, the top of the hair, both ends of the axe, the edge of the cape and both soles in the same places, and it is neither taller nor wider than the first figure; counted in squares, the whole second figure is {rows} squares tall from the tips of the small wings to the soles and about {columns} squares wide; the top of the hair is only ONE or TWO squares lower than the tips of the wings, and her head from the top of the hair to the chin is about 21 squares tall; the axe is about 64 squares long from the golden point at its rear end to its front end, the cutting edge of its blade is about 21 squares long from corner to corner, and the lowest point of the blade is about 9 squares above the soles; the hem of the skirt is about 8 squares above the soles, so that both boots are seen whole; a strip of empty background at least TWO squares wide lies between the blade and the skirt; every square is filled with ONE flat colour, and inside a square there is no finer line, no smaller dot and no gradient",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are large, wide open and bright, never one dark bar across the face. Each eye has ONE nearly black upper lash line, exactly ONE square high, straight and level, FOUR squares long on the near eye and THREE squares long on the far eye; at its OUTER end, the end away from the nose, this line folds down by ONE square, and no dark line lies below the eye. Under the lash line the open eye is exactly THREE squares tall, and BOTH eyes have the same height. In EACH eye the iris lies on the side of the NOSE and the clear eye white lies on the OUTER side, away from the nose: read from left to right, the near eye is white, then iris, then skin, and the far eye is skin, then iris, then white, then hair, so that the two eyes mirror each other. The iris is dark brown at the top, right under the lash line, and bright amber-gold below; the near iris is TWO squares wide, the far one ONE square; the eye white is ONE square wide in both eyes, light grey in its top square and clear white below; FOUR squares of skin lie between the two eyes; the far eye (on the viewer's right) is drawn just as clearly as the near eye, with hair between it and the edge of the head, and it is never left out, never a dot or a line smaller than one square; above each eye lies one thin, light auburn eyebrow ONE square high, softly curved, with one full row of skin between eyebrow and eye; her look is gentle, awake and friendly, never sleepy; the mouth is one thin line about THREE squares wide, calm and gentle. The golden circlet is ONE straight, unbroken, bright golden line exactly ONE square high across the forehead, with one row of skin above it and one row of skin below it, and in its middle ONE amber-orange gem one square wide and two squares high; there is nothing else on the forehead.",
+   "more": "The hair is painted in exactly three clearly different tones, a deep auburn in the gaps, a warm copper-rose on the locks and a light peach as one band of shine, in broad waving locks at least TWO squares wide without single loose hairs, and nothing in the hair is nearly black. The near wing is ONE clear shape of three broad ivory-white feathers, each at least TWO squares thick, with one cool grey line below each feather and one golden line at its root; of the far wing one single ivory-white feather is seen behind the hair, at least TWO squares wide; no loose white squares lie around the wings. The IVORY armour and the skirt have exactly three clearly different steps, a light ivory, a cool blue-grey that is clearly darker, and a dark blue-grey in the folds and under the plates; the lower side of every plate lies in shadow, and the shape of each plate is read from light and shadow; each golden edge is one unbroken line ONE square wide. The breastplate carries ONE plain mark: a golden line ONE square wide in the form of a wide, open V from the two sides of the chest down to its middle, and where its two lines meet ONE small golden diamond THREE squares wide with a light square in its centre; the rest of the breastplate, the arm guards and the hip plates are smooth, without zigzag, scroll or pattern. Near the hem of the skirt runs ONE unbroken level golden line, ONE square high; on the front panel exactly TWO small solid golden triangles stand on this line, each THREE squares wide and TWO squares high, with at least TWO squares of ivory between them; there is no zigzag line and no other pattern on the skirt. The shaft of the axe is slim and DARK, it is not the brightest thing in the picture: on its whole length it is only TWO squares wide, one line of muted dark teal above and one line of very dark teal below it, also where it passes in front of the skirt, and there is no bright turquoise on it; the cape is a pale greyish blue in two steps, clearly lighter and bluer than the shaft, so that the shaft and its golden point are clearly told apart from the cape. The socket of the axe is one plain golden piece without crossed lines; the blade is one large plain blue-grey area with one unbroken nearly white cutting edge TWO squares wide, without any hole, scroll or picture; the small wing on top of the socket is one clear ivory shape of three broad feathers with a golden root."
+  }
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same gentle, calm young face seen from the same side, with the same two large, open amber-gold eyes, the same very long, loose, wavy copper-rose hair without a braid, the same plain golden circlet with one small amber-orange gem and the same one small ivory-white wing above each ear",
+  "weapon": {
+   "noun": "axe",
+   "design": "one straight, slim, dark teal shaft with one fine lighter line along it and a small golden point at its plain end, and at its other end a golden socket with ONE single broad crescent blade of plain blue-grey steel on one side of the shaft and a nearly white curved cutting edge; on the other side of the socket there is only one small ornament like an ivory feather wing, no second blade; the blade is about 21 squares from corner to corner",
+   "lengthCells": 66,
+   "lengthFrom": "the small golden point",
+   "heldIn": "both her hands"
+  },
+  "keep": [
+   "she faces right as she does now, and her face is seen from the same side",
+   "her ivory-white armour with golden edges (the shoulder plates, the smooth closed breastplate with its one plain golden V and the small golden diamond in the middle, the arm guards and gauntlets, the hip plates, the leg plates and the pointed boots) and her teal sleeves and collar have the same parts and the same colours as now",
+   "the long ivory-white skirt has the same three panels with the dark teal lining between them and the same one golden band near the hem, and the pale blue cape has the same size as now"
+  ],
+  "noAdded": "no second axe, no second blade, no shield, no helmet, no braid, no second cape and no large wing on her back is added anywhere",
+  "noEffects": "there is no lightning, no light, no glow, no spark, no feather in the air, no dust, no crack, no stone and no motion line anywhere"
+ },
+ "poses": {
+  "coil": {
+   "how": "beside",
+   "weapon": "moves",
+   "label": "攻擊 1：屈膝、身體扭緊，兩手把斧頭拖在身後低處",
+   "stand": {
+    "lift": 0,
+    "top": 76,
+    "x": 7,
+    "wide": 68
+   },
+   "motion": "She gathers all her strength before a leap, and the heavy axe drags BEHIND her. Her feet are apart, the rear foot (on the viewer's left) flat on the ground and the front foot (on the viewer's right) flat on the ground about 34 squares in front of it. BOTH knees are deeply bent and point to the right, her hips have sunk about 10 squares lower than on the first figure, and most of her weight rests on the bent rear leg. Her upper body leans a little forward and is TWISTED to the back: the shoulder nearer to the viewer is pulled back to the left. On the first figure only one hand holds the axe; here BOTH hands hold it, and no hand is empty. Both arms reach down and back, both fists close around the shaft in front of her hips, one fist about 14 squares away from the other. The shaft slopes DOWN to the LEFT, about 12 degrees: the small golden point is about 10 squares in front of her front knee and a little higher than her belt, the shaft runs from there across the front of her hips to the axe head, which is at the far LEFT behind her rear knee. The blade hangs DOWN from the shaft, its curved cutting edge points to the ground and stays about 6 squares above it. Her head is held up and she looks to the right; nothing covers her face",
+   "swing": "her loose hair is as long as now (from her head to her hips) and stays one broad mass, it hangs down behind her shoulders; the cape hangs down behind her back; the panels of the long skirt are as long as now (from her belt to the middle of her shins), the front panel hangs down between her bent knees and the side panels lie over her thighs, both boots are seen whole",
+   "detail": [
+    "The place in front of her where the axe head is on the first figure is empty background."
+   ],
+   "take": 1
+  },
+  "leap": {
+   "how": "beside",
+   "round": 2,
+   "weapon": "moves",
+   "label": "攻擊 2：躍起，兩腳離地、兩腿收著，兩手把斧頭甩在身後",
+   "stand": {
+    "lift": 14,
+    "top": 97,
+    "x": 10,
+    "wide": 68
+   },
+   "motion": "She LEAPS, both feet are off the ground, and BOTH legs are folded up under her like a person who jumps over a high fence. Her front thigh (on the viewer's right) is raised until it is LEVEL and points to the right, the knee is as high as her belt, and the shin hangs down from the knee. Her rear leg (on the viewer's left) is folded as well: the thigh points down and a little to the right, the knee is bent at a right angle, and the shin points BACK to the left, almost level, so that the boot is behind her hips. NEITHER leg is stretched, and no foot is far below her body: from her belt to the lowest boot is only about 30 squares, much shorter than on the first figure, where it is about 41 squares. Because the legs are folded, her belt is only about 3 squares higher above the ground line than on the first figure, and so is her head. Her upper body is upright, and her shoulders are turned back to the left. On the first figure only one hand holds the axe; here BOTH hands hold it, and no hand is empty. Both arms are pulled back to the left at the height of her chest, elbows bent, and both fists close around the MIDDLE of the shaft, one beside her rear shoulder and one in front of her breastplate, about 14 squares apart and well BELOW her chin. The shaft slopes only a little, about 10 degrees: the axe head is at the far LEFT behind her back, a little higher than her belt, and the shaft rises from there across her chest to the small golden point, which is about 20 squares in FRONT of her breastplate on the right and lower than her chin. The blade hangs DOWN from the shaft behind her back, its curved cutting edge points down and to the left. The whole axe stays lower than her chin. Her head is upright, she looks to the right and a little down; nothing covers her face",
+   "swing": "her loose hair is as long as now (from her head to her hips) and stays one broad mass, it flies back to the left behind her neck, never higher than the top of her head; the cape flies back to the left under the axe; the panels of the long skirt are as long as now (from her belt to the middle of her shins), the front panel lies over the raised thigh and falls from the knee, the side panels are blown back to the left behind her, so that both knees and both boots are seen",
+   "detail": [
+    "The strip between her boots and the ground line is empty background."
+   ],
+   "take": 1
+  },
+  "slam": {
+   "how": "beside",
+   "weapon": "moves",
+   "label": "攻擊 3：重重落地、兩手劈到底＝hit，斧刃碰到地面（金色閃電、地裂和翅膀由特效從那一點畫出來）",
+   "stand": {
+    "lift": 0,
+    "top": 71,
+    "x": -2,
+    "wide": 98,
+    "head": {
+     "turn": 0,
+     "at": [
+      21,
+      2
+     ]
+    }
+   },
+   "motion": "She has LANDED heavily and has struck the axe down into the ground line in front of her. Her feet are far apart in a long, low stance: the front foot (on the viewer's right) flat on the ground with the knee bent deeply above it, the rear foot (on the viewer's left) about 44 squares behind it, the rear knee bent as well and near the ground. Her hips are low, about 13 squares lower than on the first figure, between the two feet and nearer to the rear foot. Her upper body leans FORWARD to the right, about 40 degrees from upright, and her whole weight follows the axe. On the first figure only one hand holds the axe; here BOTH hands hold it, and no hand is empty. BOTH arms are stretched out forward and down to the right, almost straight, and both fists close around the shaft in front of her front knee, one fist about 14 squares behind the other. The shaft slopes DOWN to the right, about 20 degrees: the small golden point is beside her ribs under her arms, and the axe head is at the far RIGHT in front of her front foot. The blade is under the end of the shaft, its curved cutting edge points DOWN, and the lowest point of the cutting edge TOUCHES the ground line at the same height as her soles; no part of the blade lies below the line and no gap is seen under it. The ground itself is not drawn. Her head is in front of her shoulders, above her arms, her chin raised, and she looks to the right at the axe head; nothing covers her face",
+   "swing": "her loose hair is as long as now (from her head to her hips) and stays one broad mass, it is flung UP and back to the left behind her head, not higher than the tips of the small wings; the cape is flung back to the left; the panels of the long skirt are as long as now (from her belt to the middle of her shins), they are flung back to the left behind her hips and lie over the rear thigh, both boots are seen whole",
+   "detail": [
+    "Between the front boot and the blade a narrow strip of background stays empty."
+   ],
+   "take": 1
+  },
+  "pull": {
+   "how": "beside",
+   "weapon": "moves",
+   "label": "攻擊 4：身體後仰，兩手把斧頭從地上拔起來",
+   "stand": {
+    "lift": 0,
+    "top": 79,
+    "x": -12,
+    "wide": 100
+   },
+   "motion": "She leans BACK with her whole weight and heaves the heavy axe up again. Her rear foot (on the viewer's left) is flat on the ground with the knee bent deeply and carries her weight; her front leg (on the viewer's right) is stretched out to the right and braced, with the heel about 34 squares in front of the rear heel. Her hips have moved back to the left, above the rear foot, about 8 squares lower than on the first figure. Her upper body leans BACKWARD to the left, about 16 degrees from upright, so that her head is above her rear foot. On the first figure only one hand holds the axe; here BOTH hands hold it, and no hand is empty. BOTH arms are stretched out straight to the right and a little down, pulled tight by the weight, and both fists close around the shaft above her front knee, one fist about 14 squares behind the other. The shaft is almost level: the small golden point is in front of her belt under her arms, and the axe head is at the far RIGHT, in front of and higher than her front foot, about as high as her belt. The blade hangs DOWN from the end of the shaft, its curved cutting edge points to the ground and stays about 14 squares above it. Her head stays upright, and she looks to the right at the axe head; nothing covers her face",
+   "swing": "her loose hair is as long as now (from her head to her hips) and stays one broad mass, it falls down behind her shoulders again; the cape hangs down behind her back; the panels of the long skirt are as long as now (from her belt to the middle of her shins), they hang down and swing a little to the right, both boots are seen whole",
+   "detail": [
+    "Under the blade and in front of her front boot is empty background."
+   ],
+   "take": 1
+  },
+  "axe-coil": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 1：屈膝、斧頭拖在身後"
+  },
+  "axe-leap": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 2：離地的那一下"
+  },
+  "axe-fly": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 3：飛在空中"
+  },
+  "axe-slam": {
+   "given": true,
+   "weapon": "none",
+   "tip": [
+    93,
+    69
+   ],
+   "label": "攻擊 4、5：劈到底，第 4 格＝hit（金色閃電和翅膀由特效畫）"
+  },
+  "axe-pull": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 6：後仰，把斧頭拔起來"
+  },
+  "idle-low": {
+   "given": true,
+   "weapon": "none",
+   "label": "待機：上半身低 1 格"
+  },
+  "idle-blink": {
+   "given": true,
+   "weapon": "none",
+   "label": "待機：眨眼"
+  },
+  "hurt-light": {
+   "given": true,
+   "weapon": "none",
+   "label": "受傷：輕"
+  },
+  "hurt": {
+   "given": true,
+   "weapon": "none",
+   "label": "受傷：重"
+  }
+ },
+ "clips": {},
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "8,9,38,4"
+   },
+   "frames": [
+    {
+     "pose": "axe-coil",
+     "ms": 240
+    },
+    {
+     "pose": "axe-leap",
+     "ms": 33,
+     "event": "custom:dash"
+    },
+    {
+     "pose": "axe-fly",
+     "ms": 167
+    },
+    {
+     "pose": "axe-slam",
+     "ms": 130,
+     "event": "hit"
+    },
+    {
+     "pose": "axe-slam",
+     "ms": 240
+    },
+    {
+     "pose": "axe-pull",
+     "ms": 150
+    },
+    {
+     "pose": "master",
+     "ms": 140
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

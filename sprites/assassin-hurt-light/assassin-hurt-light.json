@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "assassin-hurt-light",
+ "masterAt": [
+  1,
+  0
+ ],
+ "anchor": [
+  31,
+  81
+ ],
+ "size": [
+  62,
+  82
+ ],
+ "cells": 2145,
+ "madeFrom": "sprites/assassin/assassin.png by requests/assassin-lean.json"
+}

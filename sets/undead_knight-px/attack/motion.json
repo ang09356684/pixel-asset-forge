@@ -1,0 +1,140 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "undead_knight_attack",
+ "frames": {
+  "path": "frames/undead_knight-attack-final",
+  "sha256": "a1da4bcdc7d48df46a26ab99ec20af5fa522be00e31f1538fe5922577f4e04a5"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  0,
+  9,
+  88,
+  101
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 7,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0011,
+  0.0809,
+  0.1577,
+  0.2708,
+  0.3038,
+  0.0011
+ ],
+ "clipDrift": [
+  0.0,
+  0.0757,
+  0.1507,
+  0.2642,
+  0.2975,
+  0.0
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2857,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 13,
+   "cells": 2897,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 18,
+   "cells": 2967,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 17,
+   "cells": 2889,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 17,
+   "cells": 3000,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2857,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  60,
+  100,
+  240,
+  90,
+  160,
+  90
+ ],
+ "totalMs": 740,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "hit",
+   "atMs": 400
+  }
+ ],
+ "frameSize": [
+  88,
+  92
+ ],
+ "anchor": [
+  59.5,
+  90.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  232,
+  462,
+  955,
+  814,
+  894,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

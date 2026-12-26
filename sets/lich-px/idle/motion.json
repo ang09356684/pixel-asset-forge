@@ -1,0 +1,135 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "lich_idle",
+ "frames": {
+  "path": "frames/lich-idle-prog",
+  "sha256": "466250f2ecc81ef12a7c3ff0c405d1dbfd67ac57b344bdb0e9fdf2d113d3df5e"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  1,
+  50,
+  79
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#24100d",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0,
+  0.0628,
+  0.0,
+  0.002,
+  0.0,
+  0.0628
+ ],
+ "clipDrift": [
+  0.0,
+  0.0628,
+  0.0,
+  0.002,
+  0.0,
+  0.0628
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1975,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1941,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1975,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1975,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1975,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1941,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  700,
+  650,
+  380,
+  120,
+  200,
+  650
+ ],
+ "totalMs": 2700,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  49,
+  78
+ ],
+ "anchor": [
+  24.0,
+  77.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  909,
+  909,
+  4,
+  4,
+  909,
+  909
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

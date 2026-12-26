@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "sniper",
+ "size": [
+  60,
+  83
+ ],
+ "cells": 2390,
+ "colours": 48,
+ "palette": [
+  "#1e130f",
+  "#251d1b",
+  "#2b221f",
+  "#353239",
+  "#3b383e",
+  "#433027",
+  "#4c4542",
+  "#51372a",
+  "#564d53",
+  "#5a5156",
+  "#5e6a76",
+  "#624736",
+  "#684f3a",
+  "#6c615c",
+  "#6c7680",
+  "#76868e",
+  "#7a4224",
+  "#7a7165",
+  "#7c5036",
+  "#825932",
+  "#88949c",
+  "#8a6341",
+  "#958b7a",
+  "#986a3a",
+  "#9eaebb",
+  "#9f5c33",
+  "#a49684",
+  "#a57a42",
+  "#a6b6c2",
+  "#ac9d8a",
+  "#ae693a",
+  "#b68b4a",
+  "#b87556",
+  "#c89c51",
+  "#ccc3b2",
+  "#d08f6c",
+  "#d0bd8c",
+  "#d1a556",
+  "#d7ac5f",
+  "#d9d9dc",
+  "#e0cba2",
+  "#e19e76",
+  "#e9be6c",
+  "#f4d686",
+  "#f8e8b7",
+  "#f9e093",
+  "#faf8f4",
+  "#ffd4a7"
+ ],
+ "feet": {
+  "middle": 25.5,
+  "row": 82
+ },
+ "anchor": [
+  26.0,
+  83
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.5,
+    0.5
+   ],
+   "equal": 2504,
+   "cells": 2504,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.5,
+    0.0
+   ],
+   "flat": 16381,
+   "flatUnshifted": 16381,
+   "cells": 16384
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 4,
+   "bareCells": 15,
+   "lineCellsAdded": 19,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 83,
+ "masterHeightRows": 83,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/sniper-redraw-take1-onkey.png",
+  "sha256": "f4fb42cdef393e36fb90eb1b969b177f8ad8bf0e3e60299632b2922c22221a29"
+ },
+ "files": {
+  "sprite": "sniper.png",
+  "how": "sniper-how.png",
+  "review": "sniper-review.png",
+  "grounds": "sniper-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   60,
+   83
+  ],
+  "colours": 16,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 83,
+  "lowered": []
+ }
+}

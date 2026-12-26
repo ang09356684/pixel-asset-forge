@@ -1,0 +1,190 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "skeleton_soldier_2-recover",
+ "size": [
+  55,
+  58
+ ],
+ "cells": 1368,
+ "colours": 47,
+ "palette": [
+  "#070605",
+  "#1c1512",
+  "#211815",
+  "#30231e",
+  "#392722",
+  "#3d2b28",
+  "#443e3c",
+  "#462b22",
+  "#49191e",
+  "#4c3832",
+  "#4f4543",
+  "#543328",
+  "#543c2e",
+  "#582024",
+  "#5f524e",
+  "#624735",
+  "#663c2c",
+  "#664440",
+  "#6e4a42",
+  "#70645c",
+  "#765540",
+  "#786c64",
+  "#7e736d",
+  "#80362f",
+  "#837872",
+  "#853930",
+  "#88674c",
+  "#895339",
+  "#8b8078",
+  "#903a34",
+  "#957558",
+  "#a08262",
+  "#a88c6c",
+  "#a89e96",
+  "#ab7454",
+  "#b2a399",
+  "#b47f5b",
+  "#b69876",
+  "#c2a57f",
+  "#c4b9b0",
+  "#cbb28e",
+  "#cec2ba",
+  "#dec69f",
+  "#e5d0aa",
+  "#e8d6b4",
+  "#f7eacf",
+  "#fff5d8"
+ ],
+ "feet": {
+  "middle": 36.5,
+  "row": 57
+ },
+ "anchor": [
+  37.0,
+  58
+ ],
+ "change": "he brings his falchion back toward his ready stance after a slash: his forward arm (the arm that holds the falchion, on the viewer's left) is in front of his hips and the falchion is held level, pointing straight forward to the left at hip height; his upper body is upright; the falchion keeps exactly its size, curve and design: a SHORT curved falchion of rusty dark-red steel with a small iron crossguard, exactly as long as it is now (about fourteen pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the falchion was held before; the round wooden shield with the iron rim stays on his rear forearm (on the viewer's right) exactly as it is now, the same size and in the same place; he keeps facing left with the same skull; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  3,
+  0
+ ],
+ "lattice": {
+  "cell": 26.0,
+  "offset": [
+   0.2,
+   0.2
+  ],
+  "equal": 1238,
+  "cells": 1345,
+  "share": 0.9204
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1238,
+  "cellsTaken": 158,
+  "newCells": 60,
+  "cellsEmptied": 37,
+  "extraGroups": [
+   {
+    "cells": 14,
+    "emptied": 1,
+    "box": [
+     36,
+     35,
+     41,
+     40
+    ]
+   },
+   {
+    "cells": 13,
+    "emptied": 3,
+    "box": [
+     35,
+     44,
+     39,
+     49
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1247,
+ "masterCells": 1345,
+ "masterKeptShare": 0.9271,
+ "newColours": 1,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   7,
+   6,
+   5
+  ],
+  "specks": 0,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/skeleton_soldier_2-recover-take1.jpg",
+  "sha256": "e847c4462a7e27f3b3f42ba231cd53e395cb2cf8a0740116d7b5c48b55a9a4d5"
+ },
+ "files": {
+  "sprite": "skeleton_soldier_2-recover.png",
+  "review": "skeleton_soldier_2-recover-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  6,
+  0
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/skeleton_soldier_2-recover-g1/skeleton_soldier_2-recover.png",
+  "guard": [
+   17,
+   35
+  ],
+  "tip": [
+   1,
+   32
+  ],
+  "shift": [
+   3,
+   0
+  ],
+  "keepTip": 9.0,
+  "width": 5.0,
+  "lengthBefore": 16.3,
+  "lengthAfter": 13.3,
+  "cellsCleared": 59,
+  "cellsMoved": 46,
+  "cropMoved": [
+   3,
+   0
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "abyssal_dragon",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 88,
+ "master": {
+  "path": "sprites/abyssal_dragon/abyssal_dragon.png",
+  "size": [
+   97,
+   88
+  ],
+  "anchor": [
+   30.5,
+   87.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    100,
+    88
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    360,
+    100,
+    90
+   ],
+   "anchor": [
+    33.5,
+    87.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/abyssal_dragon-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    97,
+    88
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    30.5,
+    87.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/abyssal_dragon-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    97,
+    88
+   ],
+   "columns": 8,
+   "frames": 10,
+   "durationsMs": [
+    520,
+    130,
+    520,
+    130,
+    380,
+    120,
+    200,
+    130,
+    520,
+    130
+   ],
+   "anchor": [
+    30.5,
+    87.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/abyssal_dragon-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    5,
+    32
+   ],
+   [
+    5,
+    32
+   ],
+   [
+    5,
+    32
+   ],
+   [
+    3,
+    34
+   ],
+   [
+    3,
+    34
+   ],
+   [
+    3,
+    34
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "arcane",
+  "offsetsFromAnchor": [
+   [
+    -28.0,
+    -54.5
+   ],
+   [
+    -28.0,
+    -54.5
+   ],
+   [
+    -28.0,
+    -54.5
+   ],
+   [
+    -30.0,
+    -52.5
+   ],
+   [
+    -30.0,
+    -52.5
+   ],
+   [
+    -30.0,
+    -52.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/abyssal_dragon-px"
+}

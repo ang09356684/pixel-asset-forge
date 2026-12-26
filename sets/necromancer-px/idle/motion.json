@@ -1,0 +1,135 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "necromancer_idle",
+ "frames": {
+  "path": "frames/necromancer-idle-prog",
+  "sha256": "a69ae0cc8e927eccdeec9a643ee95f4e5a5ac33c27c1fc08efca6581bb8b2ef3"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  1,
+  77,
+  86
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#100d0e",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 5,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0013,
+  0.0126,
+  0.0013,
+  0.0019,
+  0.0013,
+  0.0126
+ ],
+ "clipDrift": [
+  0.0,
+  0.0113,
+  0.0,
+  0.0006,
+  0.0,
+  0.0113
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 3102,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 3096,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 3102,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 3102,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 3102,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 3096,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  700,
+  650,
+  380,
+  120,
+  200,
+  650
+ ],
+ "totalMs": 2700,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  76,
+  85
+ ],
+ "anchor": [
+  37.0,
+  84.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  2051,
+  2051,
+  3,
+  3,
+  2051,
+  2051
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

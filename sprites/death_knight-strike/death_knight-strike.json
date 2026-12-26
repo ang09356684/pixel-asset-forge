@@ -1,0 +1,275 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "death_knight-strike",
+ "size": [
+  82,
+  76
+ ],
+ "cells": 2903,
+ "colours": 52,
+ "palette": [
+  "#000000",
+  "#000100",
+  "#010201",
+  "#020202",
+  "#0e0e0e",
+  "#141213",
+  "#1d1c1c",
+  "#232121",
+  "#251622",
+  "#2a1a27",
+  "#2e2b2c",
+  "#3a3637",
+  "#412f29",
+  "#42273b",
+  "#433650",
+  "#482940",
+  "#484344",
+  "#51362a",
+  "#524270",
+  "#531d7c",
+  "#565252",
+  "#5a4032",
+  "#635d58",
+  "#654a8c",
+  "#6b4535",
+  "#6c6666",
+  "#715a91",
+  "#766d6c",
+  "#7d5534",
+  "#807976",
+  "#886d9a",
+  "#8c30be",
+  "#908986",
+  "#96663c",
+  "#9a86a8",
+  "#a29c94",
+  "#a690ba",
+  "#a77242",
+  "#b6834f",
+  "#b69ec6",
+  "#b6b1a8",
+  "#c48c51",
+  "#c7afd6",
+  "#c7c0b6",
+  "#cfc2e3",
+  "#d19a5e",
+  "#d2c8b5",
+  "#deaa6e",
+  "#e6b57c",
+  "#e759fe",
+  "#e7dfd3",
+  "#f568ff"
+ ],
+ "feet": {
+  "middle": 57.0,
+  "row": 75
+ },
+ "anchor": [
+  57.5,
+  76
+ ],
+ "change": "he is in the middle of a fast slash toward the left: his whole upper body and helm lean far FORWARD toward the left, low over the horse's mane (his helm moves about nine pixels to the left and about four pixels down), and his sword arm (the arm on the viewer's left) is stretched out COMPLETELY STRAIGHT toward the left edge, passing just above the horse's ears, so that his fist is IN FRONT OF THE HORSE'S NOSE: the fist is in the empty space to the LEFT of the horse's nose, at about the height of the horse's ears, and the greatsword points straight on to the left from his fist, in line with his arm, level or slightly down, so that the whole blade is in the empty space to the left of the horse and the end of the sword is more than twenty pixels to the LEFT of the horse's nose; he reaches this far by leaning forward and stretching his arm, not by a longer sword; the sword and the fist do not cover the horse's face; where his fist was before, right above the horse's head, only the horse's two short pointed black ears and the top of its head are left, with empty background above them; the greatsword keeps exactly its size, curve and design: one BROAD straight single-edged greatsword, about five pixels wide, with a pale-violet and dark-violet blade, a slanted end and a small bronze crossguard, exactly as long as it is now (about eighteen pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the greatsword was held before; the horse does not move at all: its head, steel face plate, violet eye, neck, mane, body, all four legs, tail, gold chain reins, chest band with the white skull and the ragged purple cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, helm and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right, with the small skull on its elbow) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps facing left with the same closed black helm with the same two violet eyes in its slit and the same crown of spikes, all exactly the same size; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  25,
+  -8
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 2159,
+  "cells": 2874,
+  "share": 0.7512
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 2 cells or more",
+  "pictureEqual": 2166,
+  "cellsTaken": 1092,
+  "newCells": 392,
+  "cellsEmptied": 362,
+  "extraGroups": [
+   {
+    "cells": 3,
+    "emptied": 0,
+    "box": [
+     58,
+     37,
+     60,
+     40
+    ]
+   },
+   {
+    "cells": 7,
+    "emptied": 3,
+    "box": [
+     38,
+     40,
+     41,
+     44
+    ]
+   },
+   {
+    "cells": 3,
+    "emptied": 0,
+    "box": [
+     77,
+     40,
+     79,
+     42
+    ]
+   },
+   {
+    "cells": 3,
+    "emptied": 0,
+    "box": [
+     64,
+     41,
+     67,
+     44
+    ]
+   },
+   {
+    "cells": 3,
+    "emptied": 2,
+    "box": [
+     80,
+     41,
+     82,
+     43
+    ]
+   },
+   {
+    "cells": 2,
+    "emptied": 0,
+    "box": [
+     61,
+     44,
+     63,
+     46
+    ]
+   },
+   {
+    "cells": 19,
+    "emptied": 0,
+    "box": [
+     67,
+     46,
+     76,
+     55
+    ]
+   },
+   {
+    "cells": 2,
+    "emptied": 0,
+    "box": [
+     60,
+     47,
+     61,
+     49
+    ]
+   },
+   {
+    "cells": 2,
+    "emptied": 0,
+    "box": [
+     67,
+     48,
+     69,
+     49
+    ]
+   },
+   {
+    "cells": 2,
+    "emptied": 0,
+    "box": [
+     66,
+     53,
+     68,
+     55
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2176,
+ "masterCells": 2874,
+ "masterKeptShare": 0.7571,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 4,
+  "bareCells": 3,
+  "lineCellsAdded": 3,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/death_knight-strike-take1-onkey.png",
+  "sha256": "d79cdd8c7b83e3ea2b1823a54b418bb938c6f4dec92f1ed21a6fe87fdee4468e"
+ },
+ "files": {
+  "sprite": "death_knight-strike.png",
+  "review": "death_knight-strike-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  29,
+  -8
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/death_knight-strike-g1/death_knight-strike.png",
+  "guard": [
+   23,
+   17
+  ],
+  "tip": [
+   0,
+   17
+  ],
+  "shift": [
+   4,
+   0
+  ],
+  "keepTip": 12.0,
+  "width": 4.0,
+  "lengthBefore": 23.0,
+  "lengthAfter": 19.0,
+  "cellsCleared": 90,
+  "cellsMoved": 66,
+  "cropMoved": [
+   4,
+   0
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/skeleton_soldier_1-hurt_from_master.py",
+ "kind": "pose",
+ "name": "skeleton_soldier_1-hurt",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  39.5,
+  72
+ ],
+ "size": [
+  70,
+  72
+ ],
+ "cells": 2031,
+ "madeFrom": "the master: skull 6-5, jaw 4, breastplate and shield top 3-1 to the right; the windup's open jaw"
+}

@@ -1,0 +1,140 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "undead_knight-raise",
+ "size": [
+  61,
+  90
+ ],
+ "cells": 2895,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#000209",
+  "#0e0e0f",
+  "#121213",
+  "#1b1a1e",
+  "#231922",
+  "#231f24",
+  "#282328",
+  "#2b292c",
+  "#2c1d28",
+  "#312d30",
+  "#382433",
+  "#383236",
+  "#3f393a",
+  "#423431",
+  "#433948",
+  "#452e50",
+  "#473e3d",
+  "#492d42",
+  "#4e3931",
+  "#4f3146",
+  "#4f4440",
+  "#514a48",
+  "#563a64",
+  "#56504d",
+  "#5e3e6c",
+  "#5e5a5a",
+  "#605653",
+  "#665d58",
+  "#6a467a",
+  "#6c635e",
+  "#76685e",
+  "#786e68",
+  "#81776e",
+  "#8626b8",
+  "#8a8c8c",
+  "#8b8279",
+  "#929191",
+  "#94877a",
+  "#9e9184",
+  "#aa9c8e",
+  "#b5a997",
+  "#c1b49c",
+  "#ccbfae",
+  "#d4caac",
+  "#dcdddb",
+  "#ded4b4",
+  "#f8f0d8"
+ ],
+ "feet": {
+  "middle": 33.0,
+  "row": 88
+ },
+ "anchor": [
+  33.5,
+  89
+ ],
+ "change": "he begins a big sword slash: his sword arm (the arm on the viewer's left) bends and pulls the sword up and back, so that his sword hand is close in front of his chin, on the left side of his skull, and the sword points straight up from his fist, not covering his face, its tip only a little higher than the top of his crown; his upper body straightens a little; the place beside the horse's ears where the sword stood before is now empty background; the sword keeps exactly its size, curve and design: one straight double-edged sword with a plain dark steel blade with pale edges and a short spiked dark-iron crossguard, exactly as long as it is now (about twenty-one pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the sword was held before; the horse does not move at all: its head, ears, neck, mane, body, all four legs, tail, bridle, chest strap and saddle cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, head and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps facing left with the same bare skull face under the same spiked crown; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  6
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.15,
+   0.1
+  ],
+  "equal": 2732,
+  "cells": 2854,
+  "share": 0.9573
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2734,
+  "cellsTaken": 219,
+  "newCells": 100,
+  "cellsEmptied": 61,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2737,
+ "masterCells": 2854,
+ "masterKeptShare": 0.959,
+ "newColours": 1,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 20,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 1,
+  "bareCells": 3,
+  "lineCellsAdded": 3,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/undead_knight-raise-take1-onkey.png",
+  "sha256": "7781e5fb101e581f304845727491d4f2227dbf5a0cc1b8eb1ff95f77560b117f"
+ },
+ "files": {
+  "sprite": "undead_knight-raise.png",
+  "review": "undead_knight-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

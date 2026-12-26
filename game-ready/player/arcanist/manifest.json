@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "arcanist",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 83,
+ "master": {
+  "path": "sprites/arcanist/arcanist.png",
+  "size": [
+   55,
+   83
+  ],
+  "anchor": [
+   26.0,
+   83.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    65,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    220,
+    100,
+    90
+   ],
+   "anchor": [
+    29.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/arcanist-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    55,
+    83
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    26.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/arcanist-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    55,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    26.0,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/arcanist-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    55,
+    30
+   ],
+   [
+    55,
+    30
+   ],
+   [
+    55,
+    30
+   ],
+   [
+    60,
+    28
+   ],
+   [
+    60,
+    28
+   ],
+   [
+    60,
+    28
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "holy",
+  "offsetsFromAnchor": [
+   [
+    26.5,
+    -52.5
+   ],
+   [
+    26.5,
+    -52.5
+   ],
+   [
+    26.5,
+    -52.5
+   ],
+   [
+    31.5,
+    -54.5
+   ],
+   [
+    31.5,
+    -54.5
+   ],
+   [
+    31.5,
+    -54.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/arcanist-px"
+}

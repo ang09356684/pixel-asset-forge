@@ -1,0 +1,176 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "werewolf",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 80,
+ "master": {
+  "path": "sprites/werewolf/werewolf.png",
+  "size": [
+   67,
+   80
+  ],
+  "anchor": [
+   36.0,
+   79.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    85,
+    80
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    80,
+    170,
+    90,
+    130,
+    90
+   ],
+   "anchor": [
+    54.0,
+    79.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 310,
+     "frame": 3
+    }
+   ],
+   "source": "sets/werewolf-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    67,
+    80
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    36.0,
+    79.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/werewolf-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    67,
+    80
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    460,
+    120,
+    130,
+    620
+   ],
+   "anchor": [
+    36.0,
+    79.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/werewolf-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    74,
+    80
+   ],
+   "columns": 8,
+   "frames": 10,
+   "durationsMs": [
+    89,
+    89,
+    91,
+    96,
+    91,
+    99,
+    79,
+    69,
+    108,
+    89
+   ],
+   "anchor": [
+    39.0,
+    79.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/werewolf-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   34
+  ],
+  "reach": 54.0,
+  "bladeTips": {
+   "1": [
+    16,
+    22
+   ],
+   "2": [
+    21,
+    13
+   ],
+   "3": [
+    1,
+    32
+   ],
+   "4": [
+    14,
+    54
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 46.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/werewolf-px"
+}

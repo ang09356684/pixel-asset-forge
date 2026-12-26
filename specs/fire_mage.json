@@ -1,0 +1,159 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "fire_mage",
+ "side": "enemy",
+ "facing": "left",
+ "type": "cast",
+ "walks": false,
+ "subject": "a hooded fire mage in a long dark robe with red and orange flame-shaped cloth edges",
+ "design": {
+  "spec": "art/specs/fire_mage.json",
+  "ref": "art/refs/fire_mage-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 72,
+  "take": 1,
+  "beside": "sprites/banshee/banshee.png"
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same pale stern face under the same red-orange hood",
+  "weapon": null,
+  "unarmed": "he casts with bare hands",
+  "keep": [
+   "the long dark robe and its ragged red and orange cloth hem stay exactly as they are"
+  ],
+  "noAdded": "no staff, no book and no extra armour is added anywhere",
+  "noEffects": "nothing is in or around his hands: no fire, no glow, no orb, no light, no smoke, no particles"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：舉手（來回共用）",
+   "emitter": [
+    3,
+    21
+   ],
+   "motion": "he begins a spell: his forward arm (the arm on the viewer's left) bends and lifts forward so that his open hand is in front of his chest, the fingers curled; his head tilts forward a little",
+   "take": 1
+  },
+  "cast": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：伸手停住＝cast_start",
+   "emitter": [
+    2,
+    14
+   ],
+   "motion": "he casts a spell toward the left: his forward arm (the arm on the viewer's left) is stretched straight out toward the left edge at shoulder height with the palm open and facing left and the fingers spread wide; his rear arm (on the viewer's right) is pulled back behind him",
+   "take": 1
+  },
+  "release": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：推出＝hit",
+   "emitter": [
+    1,
+    12
+   ],
+   "motion": "he hurls a spell toward the left: both arms thrust forward toward the left edge, the forward arm fully stretched with the palm pushed out flat and facing left, the rear arm reaching forward at chest height; his upper body and head lean forward toward the left",
+   "take": 1
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：輕",
+   "motion": "he flinches from a hit coming from the left (the side he faces): his head is thrown back a little, his eyes are squeezed shut and his upper body leans back a little toward the right edge of the picture",
+   "take": 1
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：重",
+   "motion": "he is knocked back by a hard hit coming from the left (the side he faces): his whole upper body and head tilt back toward the right edge of the picture (the shoulders move about three pixels to the right), his eyes are squeezed shut and his mouth is wide open, his arms fly out a little to the sides",
+   "take": 1,
+   "smallest": 2
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d",
+   "ms": [
+    700,
+    650
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "24,16,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 90
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "24,16,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "fire"
+ }
+}

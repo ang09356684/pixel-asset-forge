@@ -1,0 +1,173 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "abyssal_dragon",
+ "side": "enemy",
+ "facing": "left",
+ "type": "cast",
+ "walks": false,
+ "subject": "a big heavy old black dragon standing on all four legs, with a horizontal body, an S-curved neck, one pair of half-folded purple wings leaning back, bright violet belly plates, two long dark horns and a long tail with a forked end",
+ "key": "green",
+ "promptLog": "requests/abyssal_dragon-index-pending.json",
+ "design": {
+  "spec": "art/specs/abyssal_dragon.json",
+  "ref": "art/refs/abyssal_dragon-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 88,
+  "beside": "sprites/death_knight/death_knight.png",
+  "rulerColors": 32,
+  "take": 2
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "arcane",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ },
+ "prompt": {
+  "pronoun": "it",
+  "identity": "the same long wedge-shaped head, the same two dark horns, the same bright violet-pink eye and the same two small cream-white fangs",
+  "weapon": null,
+  "unarmed": "龍沒有武器，紫火從嘴出來；火由遊戲用程式畫",
+  "keep": [
+   "all four legs, all four feet, the belly, the hip, the hind thigh and the whole tail with its forked end stay exactly as they are now, in exactly the same place",
+   "the head keeps exactly its size, and both horns keep exactly their length and their curve and move together with the head"
+  ],
+  "noAdded": "no third horn, no extra spike, no second pair of wings and no rider is added anywhere",
+  "noEffects": "there is no fire, no flame, no smoke, no spark, no orb, no light ray, no glow around the body and no particles anywhere, also not in the mouth"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "噴火：吸氣、頭往後收（來回共用）",
+   "room": "7,12,6,3",
+   "motion": "it breathes in deeply before a breath attack: the neck bends back into a tighter S curve and draws the whole head back and slightly up, so that the nose is about four pixels further to the RIGHT and the whole head about three pixels HIGHER than now, the nose pointing a little upward; the mouth stays CLOSED; the chest swells forward by about one pixel, and the violet belly plates on the neck and the chest are painted one clear step BRIGHTER than now, in light violet and lavender, with the same dark lines between them; the horns do not touch the wing; the wings stay exactly as they are now, in exactly the same place; the place where the head was before is now empty background",
+   "take": 1
+  },
+  "cast": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "噴火：張大嘴停住＝cast_start",
+   "room": "8,12,6,3",
+   "emitter": [
+    2,
+    32
+   ],
+   "motion": "it is about to breathe fire toward the left and holds still with its MOUTH WIDE OPEN: the upper half of the head, the eye and the horns stay where they are now, and the lower jaw swings far DOWN about its hinge below the eye, so that the front ends of the two jaws are about nine pixels apart, with an open wedge between them that is plain dark purple inside; one small cream-white fang hangs from the upper jaw and one stands on the lower jaw; the open lower jaw does not touch the chest; the violet belly plates on the neck and the chest are painted one clear step BRIGHTER than now, in light violet and lavender, with the same dark lines between them; the near wing is lifted for the force of the attack: it turns up about its shoulder as one piece, so that its hooked top claw is about four pixels HIGHER than now and its lower pointed tips are higher by about the same distance, with exactly the same size, bones and deep purple skin, and it does NOT reach further to the right than now",
+   "take": 1,
+   "given": true
+  },
+  "release": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "噴火：吐出＝hit",
+   "room": "10,12,5,3",
+   "emitter": [
+    3,
+    31
+   ],
+   "motion": "it breathes out with full force toward the lower left: the neck stretches and pushes the whole head DOWN and only a little forward, so that the nose is about four pixels LOWER and only about two pixels further to the LEFT than now, NOT more, the snout tipped a little downward; its MOUTH is open as wide as it can, the front ends of the two jaws about twelve pixels apart, with an open wedge between them that is plain dark purple inside; one small cream-white fang hangs from the upper jaw and one stands on the lower jaw; the open lower jaw does not touch the chest or the front legs; the violet belly plates on the neck and the chest are painted one clear step BRIGHTER than now, in light violet and lavender, with the same dark lines between them; the near wing is lifted for the force of the attack: it turns up about its shoulder as one piece, so that its hooked top claw is about seven pixels HIGHER than now and its lower pointed tips are higher by about the same distance, with exactly the same size, bones and deep purple skin, and it does NOT reach further to the right than now; the place where the head was before is now empty background",
+   "take": 1,
+   "given": true
+  },
+  "hurt-light": {
+   "given": true,
+   "label": "受傷：輕（由母圖做）"
+  },
+  "hurt": {
+   "given": true,
+   "label": "受傷：重（由母圖做）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,h,d,h,b,bk,b,h,d,h",
+   "ms": [
+    520,
+    130,
+    520,
+    130,
+    380,
+    120,
+    200,
+    130,
+    520,
+    130
+   ],
+   "eyes": "11,19:10,20:11,20",
+   "lid": "#4e4c5c",
+   "headBox": "0,0,97,34",
+   "room": "2,2,2,2"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,12,6,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 360,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,12,6,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

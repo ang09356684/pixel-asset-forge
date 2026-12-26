@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "bard",
+ "size": [
+  56,
+  83
+ ],
+ "cells": 2232,
+ "colours": 48,
+ "palette": [
+  "#303420",
+  "#341f15",
+  "#362013",
+  "#363d27",
+  "#3b2317",
+  "#3b432b",
+  "#434a30",
+  "#4d2c1e",
+  "#4e5a38",
+  "#583121",
+  "#5b653b",
+  "#633a29",
+  "#6d733e",
+  "#6e422a",
+  "#6f5a41",
+  "#78482e",
+  "#7c614a",
+  "#848542",
+  "#865032",
+  "#915738",
+  "#93673a",
+  "#959246",
+  "#9b5b39",
+  "#9e7251",
+  "#a1826a",
+  "#a47643",
+  "#ad8056",
+  "#ae4d35",
+  "#b5987a",
+  "#b77040",
+  "#b99d81",
+  "#bb984f",
+  "#c0b4a2",
+  "#c67c39",
+  "#c69e55",
+  "#caab8a",
+  "#cb813e",
+  "#d38b5e",
+  "#d6b490",
+  "#d79648",
+  "#d9a85c",
+  "#e0966a",
+  "#e39f73",
+  "#e5cda9",
+  "#f0b387",
+  "#f7e0bb",
+  "#fcdaad",
+  "#fff7e7"
+ ],
+ "feet": {
+  "middle": 23.5,
+  "row": 81
+ },
+ "anchor": [
+  24.0,
+  82
+ ],
+ "key": "magenta",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2213,
+   "cells": 2213,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 17152,
+   "flatUnshifted": 17152,
+   "cells": 17152
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    54,
+    32,
+    19
+   ],
+   "specks": 6,
+   "bareCells": 31,
+   "lineCellsAdded": 47,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 82,
+ "masterHeightRows": 81,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/bard-redraw-take1-onkey.png",
+  "sha256": "b5636c780f64476d7c259fe0609e1732fc8a601ae9a2edcb959cd37761e7a7bb"
+ },
+ "files": {
+  "sprite": "bard.png",
+  "how": "bard-how.png",
+  "review": "bard-review.png",
+  "grounds": "bard-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   54,
+   83
+  ],
+  "colours": 16,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 83,
+  "lowered": []
+ }
+}

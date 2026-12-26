@@ -1,0 +1,172 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "death_knight-hurt",
+ "size": [
+  58,
+  84
+ ],
+ "cells": 2860,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#020102",
+  "#040300",
+  "#0e0e0e",
+  "#141213",
+  "#1d1c1c",
+  "#232121",
+  "#251622",
+  "#2a1a27",
+  "#2e2b2c",
+  "#3a3637",
+  "#412f29",
+  "#42273b",
+  "#433650",
+  "#482940",
+  "#484344",
+  "#51362a",
+  "#524270",
+  "#531d7c",
+  "#565252",
+  "#5a4032",
+  "#635d58",
+  "#654a8c",
+  "#6b4535",
+  "#6c6666",
+  "#715a91",
+  "#766d6c",
+  "#7d5534",
+  "#807976",
+  "#8c30be",
+  "#908986",
+  "#96663c",
+  "#9a86a8",
+  "#a29c94",
+  "#a690ba",
+  "#a77242",
+  "#b6834f",
+  "#b69ec6",
+  "#b6b1a8",
+  "#c48c51",
+  "#c7c0b6",
+  "#cfc2e3",
+  "#d19a5e",
+  "#d2c8b5",
+  "#deaa6e",
+  "#e6b57c",
+  "#e759fe",
+  "#e7dfd3",
+  "#f568ff"
+ ],
+ "feet": {
+  "middle": 28.0,
+  "row": 83
+ },
+ "anchor": [
+  28.5,
+  84
+ ],
+ "change": "the rider is knocked back by a hard hit coming from the left (the side he faces): his whole upper body, his helm and his crown tilt back toward the right edge of the picture (his shoulders move about four pixels to the right), his helm tips back so that its visor faces up toward the upper left, and his sword arm is pulled straight; it is the same closed helm with the same two violet eyes in its slit; the greatsword, the hand that holds it and that hand's forearm stay exactly where they are now, upright above the horse's head, the greatsword exactly as long, as broad and exactly the same design; the horse does not move at all: its head, steel face plate, violet eye, neck, mane, body, all four legs, tail, gold chain reins, chest band with the white skull and the ragged purple cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, helm and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right, with the small skull on its elbow) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps exactly the same view facing left; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 2695,
+  "cells": 2874,
+  "share": 0.9377
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 2 cells or more",
+  "pictureEqual": 2697,
+  "cellsTaken": 230,
+  "newCells": 54,
+  "cellsEmptied": 65,
+  "extraGroups": [
+   {
+    "cells": 5,
+    "emptied": 5,
+    "box": [
+     58,
+     18,
+     61,
+     21
+    ]
+   },
+   {
+    "cells": 66,
+    "emptied": 3,
+    "box": [
+     48,
+     31,
+     58,
+     46
+    ]
+   },
+   {
+    "cells": 2,
+    "emptied": 0,
+    "box": [
+     48,
+     38,
+     50,
+     39
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2699,
+ "masterCells": 2874,
+ "masterKeptShare": 0.9391,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 4,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/death_knight-hurt-take1-onkey.png",
+  "sha256": "5132eba1eaf336493f56e32e45ca8cd3bbcf03d62516fa4d280d144ed9e1b5ea"
+ },
+ "files": {
+  "sprite": "death_knight-hurt.png",
+  "review": "death_knight-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

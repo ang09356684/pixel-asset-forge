@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/huntress-fix_attack.py",
+ "kind": "pose",
+ "name": "huntress-lift",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  29.5,
+  82
+ ],
+ "size": [
+  64,
+  82
+ ],
+ "cells": 2849,
+ "madeFrom": "old string removed, one-cell string"
+}

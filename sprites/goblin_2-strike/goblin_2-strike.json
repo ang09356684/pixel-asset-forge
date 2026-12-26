@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/goblin_2-fix_poses.py",
+ "kind": "pose",
+ "name": "goblin_2-strike",
+ "masterAt": [
+  20,
+  0
+ ],
+ "anchor": [
+  65.5,
+  76
+ ],
+ "size": [
+  91,
+  77
+ ],
+ "cells": 2905,
+ "madeFrom": "art/pixel/goblin_2-strike-r2-g1, sword cut shorter: 5 cuts"
+}

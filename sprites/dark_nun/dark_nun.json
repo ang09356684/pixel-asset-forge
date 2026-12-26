@@ -1,0 +1,169 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "dark_nun",
+ "size": [
+  54,
+  76
+ ],
+ "cells": 2091,
+ "colours": 51,
+ "palette": [
+  "#03040a",
+  "#0f0b0e",
+  "#141115",
+  "#211c25",
+  "#291216",
+  "#332c39",
+  "#381018",
+  "#392a22",
+  "#463e50",
+  "#4a414f",
+  "#4e3227",
+  "#521a22",
+  "#52495f",
+  "#5a3a2b",
+  "#625771",
+  "#661c25",
+  "#663b2d",
+  "#6b452e",
+  "#6f6471",
+  "#724e34",
+  "#736682",
+  "#754448",
+  "#7d5944",
+  "#805537",
+  "#82747f",
+  "#82768f",
+  "#895e3c",
+  "#948792",
+  "#96663c",
+  "#995b55",
+  "#9a7853",
+  "#9c2430",
+  "#9f949e",
+  "#a57543",
+  "#aa7772",
+  "#ada2aa",
+  "#b2824c",
+  "#b9b3b4",
+  "#bb8f5c",
+  "#be8a80",
+  "#ca9992",
+  "#cac2c3",
+  "#cca162",
+  "#d9ac60",
+  "#dcd6d5",
+  "#e1b0a4",
+  "#ebc574",
+  "#f0d0b8",
+  "#fae4d3",
+  "#fbde88",
+  "#fcfafa"
+ ],
+ "feet": {
+  "middle": 28.0,
+  "row": 75
+ },
+ "anchor": [
+  28.5,
+  76
+ ],
+ "key": "green",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   14.625,
+   14.625
+  ],
+  "lattice": {
+   "cell": 14.625,
+   "offset": [
+    -0.15,
+    0.35
+   ],
+   "equal": 1999,
+   "cells": 1999,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    -4.0,
+    -0.5
+   ],
+   "flat": 12315,
+   "flatUnshifted": 11915,
+   "cells": 13221
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 2
+   },
+   "keyTinted": 3,
+   "keyNear": 0,
+   "keyHoles": 1,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    15,
+    11,
+    14
+   ],
+   "specks": 20,
+   "bareCells": 141,
+   "lineCellsAdded": 148,
+   "closed": true,
+   "offset": [
+    1,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 76,
+ "masterHeightRows": 75,
+ "solesBelowMasters": -0.03,
+ "warnings": [
+  "the redrawn body is 78 rows tall, its ruler's 75: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/dark_nun-redraw-take1-onkey.png",
+  "sha256": "d49cf2f445538c33afa1419baebb70783a317be39b24d06c71a2d8a2b32385fc"
+ },
+ "files": {
+  "sprite": "dark_nun.png",
+  "how": "dark_nun-how.png",
+  "review": "dark_nun-review.png",
+  "grounds": "dark_nun-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   49,
+   75
+  ],
+  "colours": 15,
+  "targetHeight": 76,
+  "heightAsked": 76,
+  "heightMade": 75,
+  "lowered": []
+ },
+ "fixedBy": "requests/dark_nun-fix_master.py 0.8: rows 59 and 68 removed, 6 loose hair cells, 7 eye cells, cloth colours lighter; `source` is the untouched picture"
+}

@@ -1,0 +1,138 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "spellblade-follow",
+ "size": [
+  69,
+  81
+ ],
+ "cells": 2360,
+ "colours": 47,
+ "palette": [
+  "#0e3574",
+  "#108ae8",
+  "#121015",
+  "#17161b",
+  "#1c1a20",
+  "#1c263f",
+  "#1e2a44",
+  "#293952",
+  "#2b3e61",
+  "#324a73",
+  "#3a2925",
+  "#456894",
+  "#494e62",
+  "#4a709d",
+  "#50576c",
+  "#565c70",
+  "#583427",
+  "#59493e",
+  "#5c88bc",
+  "#666c7e",
+  "#6a402b",
+  "#75482e",
+  "#777d8b",
+  "#83685c",
+  "#868f9a",
+  "#905836",
+  "#979ca9",
+  "#9e643c",
+  "#aa7041",
+  "#ac8e70",
+  "#b0afb0",
+  "#c08850",
+  "#c1bfbd",
+  "#c4a688",
+  "#c8ae90",
+  "#c9c8c6",
+  "#cd9651",
+  "#daa45e",
+  "#dadad5",
+  "#e79e78",
+  "#e8b666",
+  "#f3f4f3",
+  "#f4c676",
+  "#faf3de",
+  "#fdd688",
+  "#feddb6",
+  "#fef2cf"
+ ],
+ "feet": {
+  "middle": 27.0,
+  "row": 79
+ },
+ "anchor": [
+  27.5,
+  80
+ ],
+ "change": "she has just finished a fast diagonal downward slash toward the right: her rear arm (the arm that holds the sword, on the viewer's left) has swung across in front of her body and is stretched forward and down toward the lower right, so that her sword hand is in front of her hips on the right side and the straight blade points down and forward toward the lower right, its tip at knee height well ahead of her front foot; her forward arm (on the viewer's right) swings back a little behind her; her upper body leans forward a little toward the right; the sword keeps exactly its length and design (a slender silver blade with a gold crossguard); she keeps facing right with the same face; her feet stay where they are; nothing else changes",
+ "masterAt": [
+  -16,
+  0
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 1900,
+  "cells": 2454,
+  "share": 0.7742
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 1902,
+  "cellsTaken": 713,
+  "newCells": 182,
+  "cellsEmptied": 276
+ },
+ "masterCellsKept": 1923,
+ "masterCells": 2454,
+ "masterKeptShare": 0.7836,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   18,
+   16,
+   21
+  ],
+  "specks": 1,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/spellblade-follow-take1.jpg",
+  "sha256": "cfa1b4b9123e6db4c7547a1d3d8e2df77d0deee1446839fd2889a4be6e7f1a1e"
+ },
+ "files": {
+  "sprite": "spellblade-follow.png",
+  "review": "spellblade-follow-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

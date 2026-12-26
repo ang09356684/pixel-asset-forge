@@ -1,0 +1,216 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "astronomer",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a slim young astronomer with short tousled dark slate-blue hair and a thin gold circlet, one upright golden rod with a big four-pointed star behind his head, a long navy-blue coat with gold edges and a cream-white lining, wide mid-blue trousers, holding one golden brass telescope",
+ "key": "green",
+ "promptLog": "requests/astronomer-index-pending.json",
+ "design": {
+  "spec": "art/specs/astronomer.json",
+  "ref": "art/refs/astronomer-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 83,
+  "rulerColors": 32,
+  "take": 2,
+  "request": "art/pixel/astronomer-ask-h83-r2",
+  "line": "#1e130f",
+  "beside": "sprites/scholar/scholar.png",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the upper point of the golden star to the soles and about {columns} squares wide, the upper point of the golden star of the second figure lies on the same horizontal line as the upper point of the golden star of the first figure, NOTHING of the second figure lies in the upper third of the picture, and his head from the top of the hair to the chin is about 20 squares tall",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible below the fringe, and each eye is at least TWO squares tall: a deep-blue pupil two squares tall with one square of eye white beside it, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; no lock of hair and no part of the outline crosses a pupil.",
+   "more": "The hair has the dark slate blue of the SECOND image and is never pure black: exactly three clearly different blues, a very dark blue in the gaps between the locks, a medium slate blue on the locks and a light grey-blue as a band of sheen across the fringe, so that the single locks can be told apart. The trousers are at least ONE clear step lighter than the coat. The cream-white lining is one unbroken light stripe at least THREE squares wide along the open front of the coat. The belt buckle is ONE round ring in a very pale gold, at least FOUR squares wide and clearly lighter than the belt around it. The golden rod is one straight unbroken line TWO squares wide, the star on it is one solid shape of at least NINE squares from point to point, and between the rod and the hair there is one dark line or empty background. The chain is one unbroken golden line TWO squares wide with ONE solid golden drop at its end. The telescope is one straight tube with three clear steps of gold: a light line along its top, a medium gold and a dark brown gold along its lower side. In ONE place the second figure is narrower than the first figure: the rear hem of the coat, the one toward the left edge of the picture, hangs straight down close to the leg and ends about TWO squares nearer to the leg than on the first figure."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "frost",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--emitter-shift",
+   "12,20"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same fair face with the same two open deep-blue eyes, the same tousled dark slate-blue hair with its loose tufts and its thin gold circlet",
+  "weapon": {
+   "noun": "telescope",
+   "design": "one plain, straight, round golden brass tube of two sections, the far one a little thicker, with one broad raised ring at its far end",
+   "lengthCells": 23,
+   "lengthFrom": "its near end",
+   "heldIn": "his forward hand (the hand on the viewer's right)"
+  },
+  "keep": [
+   "the golden rod with its four-pointed star, the brass instrument, its chain and its golden weight behind his rear shoulder stay exactly as they are now, in exactly the same place",
+   "the coat below the belt, the blue panel, the pouch, the belt, the trousers and both boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second telescope, no book, no paper, no glasses, no third arm and no extra ornament is added anywhere",
+  "noEffects": "there is no star chart, no constellation, no magic circle, no glow, no light, no orb, no sparkles and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "take": 1,
+   "given": true,
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：望遠鏡抬到水平（來回共用）",
+   "room": "10,8,14,3",
+   "motion": "he begins to raise the telescope: he has brought it up in front of his belt with BOTH hands and holds it LEVEL: his rear forearm (the arm on the viewer's left) lies across the front of his belly, its elbow just in front of his ribs, and its hand is closed around the near end of the tube about seven pixels to the right of the middle between his feet; his forward arm (the arm on the viewer's right) is bent, its elbow close to his ribs, and its hand supports the middle of the tube from below, about seventeen pixels to the right of the middle between his feet; the tube runs straight and horizontally to the RIGHT at the height of the lower edge of his chest, and the middle of its ringed far end is in the empty space in front of him, about thirty pixels to the right of the middle between his feet; nothing covers his face; the place in front of his thigh where the telescope and the forward hand were before now shows the coat, the trousers or empty background; his head, face, eyes, hair and circlet stay exactly as they are now, in exactly the same place"
+  },
+  "cast": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    59,
+    27
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：望遠鏡斜舉、鏡口朝右上＝cast_start（星座由特效畫）",
+   "room": "10,8,16,3",
+   "motion": "he points the telescope up at the sky in front of him: he holds it with BOTH hands in front of his chest; his rear arm (the arm on the viewer's left) reaches across in front of his chest, its elbow in front of his ribs as high as the lower edge of his chest, and its hand is closed around the near end of the tube about seven pixels to the right of the middle between his feet and about eight pixels BELOW his chin; his forward arm (the arm on the viewer's right) is bent, its elbow points DOWN and lies about sixteen pixels to the right of the middle between his feet, as high as the lower edge of his chest, and its hand supports the tube from below, just behind the middle of the tube, about sixteen pixels to the right of the middle between his feet; the tube slants UP to the RIGHT at an angle of about twenty-five degrees, so that the middle of its ringed far end is in the empty space in front of him at the height of his chin, about twenty-eight pixels to the right of the middle between his feet and not further; between the ringed end and his face there is a wide clear empty gap, and neither the tube nor a hand touches or covers his face: he does NOT look through the telescope, his eyes look along it to the right; the place in front of his thigh where the telescope and the forward hand were before now shows the coat, the trousers or empty background, and the place at his belt where the rear hand was before now shows the coat and the belt; his head, face, hair and circlet stay exactly as they are now, in exactly the same place"
+  },
+  "release": {
+   "emitter": [
+    59,
+    27
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "施法：上身往前 2 格、望遠鏡不動＝hit"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,10,18,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 220,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

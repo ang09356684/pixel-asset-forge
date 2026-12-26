@@ -1,0 +1,219 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "sorceress",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 86,
+ "master": {
+  "path": "sprites/sorceress/sorceress.png",
+  "size": [
+   65,
+   86
+  ],
+  "anchor": [
+   35.0,
+   85.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    74,
+    87
+   ],
+   "columns": 8,
+   "frames": 10,
+   "durationsMs": [
+    60,
+    70,
+    70,
+    80,
+    380,
+    70,
+    70,
+    70,
+    70,
+    90
+   ],
+   "anchor": [
+    35.0,
+    86.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 280,
+     "frame": 4
+    },
+    {
+     "name": "hit",
+     "atMs": 660,
+     "frame": 5
+    }
+   ],
+   "source": "sets/sorceress-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    67,
+    86
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    37.0,
+    85.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/sorceress-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    65,
+    86
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    130,
+    131,
+    130,
+    130,
+    130,
+    131,
+    130,
+    130
+   ],
+   "anchor": [
+    35.0,
+    85.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/sorceress-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ],
+   [
+    67,
+    14
+   ]
+  ],
+  "emittersGiven": [
+   4,
+   5
+  ],
+  "ramp": "arcane",
+  "offsetsFromAnchor": [
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ],
+   [
+    32.5,
+    -71.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 12,
+   "byColour": {
+    "#746b3b": 12
+   }
+  }
+ },
+ "setRoot": "sets/sorceress-px"
+}

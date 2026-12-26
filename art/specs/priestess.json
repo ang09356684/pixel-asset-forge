@@ -1,0 +1,36 @@
+{
+  "name": "priestess",
+  "subject": "a young priestess woman standing on the ground, full body",
+  "identity": "a gentle young woman with a rather LARGE head and a short body, like a small game hero: the figure from the tip of the crown to the soles is NOT more than three and three quarter heads tall; a fair face with a small calm mouth and two large, clearly visible dark-brown eyes with a small light glint; long golden-blonde hair with a full fringe that ends ABOVE her eyes, one long strand in front of each shoulder and the rest falling down her back to the waist; on her head a slim polished gold crown with one small plain gold cross at its top, worn over a white cloth veil that covers the back of her head and falls behind her shoulders to the middle of her back, the veil solid and NOT see-through, with a thin gold edge; a long white-and-gold priestess robe: a white bodice with a gold collar and gold clasp, short white shoulder capes with gold edges, long wide white bell sleeves with broad gold borders, a gold belt with one long gold ornament hanging from it in front, and a long white over-robe that is open at the front and has broad gold borders, over a pale grey pleated underskirt with a gold hem; the white cloth is NOT one flat white: it is painted as warm ivory with clearly darker folds in several steps down to a medium cool grey, and the inside of the sleeves, of the veil and of the over-robe is dark grey, so that the veil, the shoulders, both arms and every panel of the robe can be told apart at a very small size; every edge of the figure has a thin dark brown outline; dark brown leather boots with small gold buckles, both boots clearly visible below the hem; the staff is one thin straight polished gold staff, its head ONE round gold ring as wide as her face, standing upright and seen flat from the front, with a plain thin gold cross inside the ring whose four ends reach just a little beyond the ring, the four openings of the ring empty",
+  "pose": "relaxed ready stance: standing upright, feet a little apart and flat on the ground; her forward arm (the arm on the viewer's right) is bent and held a little in front of her body, and that hand grips the staff in its middle at the height of her belt; the staff stands almost upright in the empty space in front of her, leaning forward only a little, with its ring at the height of her face, the very top of the staff clearly LOWER than the top of her crown, with an empty gap between the ring and her face, and with its lower end near her forward ankle; the staff is therefore SHORTER than she is, about three quarters of her height; the WHOLE staff is visible from the top of the ring to the lower end, in front of the robe and never hidden behind it; her rear arm (on the viewer's left) is bent and its empty hand rests on her belt; the over-robe and the veil hang down close behind her, the hem spreads only a little and does not trail on the ground; the figure is clearly TALLER than it is wide, and the highest point of the picture is the small cross on her crown",
+  "recap": "gentle young priestess with long golden-blonde hair and large dark-brown eyes, a slim gold crown with a small cross over a white veil, a long white robe with clear grey folds and broad gold borders, dark brown boots and one thin gold staff topped with one round gold ring with a cross inside",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "identity_ref": {
+    "path": "../refs/priestess-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky, and with a few ragged white cells at its edges that are only copy damage)",
+    "copy": "face, golden-blonde hair, gold crown, white veil, body proportions, white and gold robe, boots, colours, the pose and the design and length of the ring staff"
+  },
+  "opaque_parts": "the hair, the white veil, the white sleeves and robe, the crown, the staff and its ring",
+  "extra_bans": [
+    "magic circle",
+    "glow, aura, halo, light rays or shine, also not on the ring, the crown or the hands",
+    "flames, smoke, mist, sparkles or particles",
+    "flying object, orb or projectile",
+    "crystal or gem on the staff",
+    "tassels, chains, bells or ribbons hanging from the staff",
+    "loose ribbons or cords flying out from the robe",
+    "second staff or other weapon",
+    "book",
+    "wings",
+    "third arm or extra hand",
+    "bare feet",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

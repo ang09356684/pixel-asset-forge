@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/valkyrie-fix_attack.py",
+ "kind": "pose",
+ "name": "valkyrie-axe-pull",
+ "masterAt": [
+  6,
+  -6
+ ],
+ "anchor": [
+  34.5,
+  76
+ ],
+ "size": [
+  103,
+  78
+ ],
+ "cells": 3379,
+ "madeFrom": "pull, take 1, lining; 19 columns forward, 0 rows off the ground"
+}

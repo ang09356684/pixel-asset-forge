@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "valkyrie-hurt-light",
+ "masterAt": [
+  1,
+  0
+ ],
+ "anchor": [
+  29.5,
+  82
+ ],
+ "size": [
+  69,
+  84
+ ],
+ "cells": 3076,
+ "madeFrom": "sprites/valkyrie/valkyrie.png by requests/valkyrie-lean.json"
+}

@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "huntress",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 82,
+ "master": {
+  "path": "sprites/huntress/huntress.png",
+  "size": [
+   59,
+   82
+  ],
+  "anchor": [
+   29.5,
+   82.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    64,
+    87
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    220,
+    100,
+    90
+   ],
+   "anchor": [
+    29.5,
+    87.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/huntress-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    59,
+    82
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    29.5,
+    82.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/huntress-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    59,
+    82
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    29.5,
+    82.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/huntress-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    47,
+    34
+   ],
+   [
+    47,
+    34
+   ],
+   [
+    47,
+    34
+   ],
+   [
+    47,
+    34
+   ],
+   [
+    47,
+    34
+   ],
+   [
+    47,
+    34
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "nature",
+  "offsetsFromAnchor": [
+   [
+    18.0,
+    -52.5
+   ],
+   [
+    18.0,
+    -52.5
+   ],
+   [
+    18.0,
+    -52.5
+   ],
+   [
+    18.0,
+    -52.5
+   ],
+   [
+    18.0,
+    -52.5
+   ],
+   [
+    18.0,
+    -52.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/huntress-px"
+}

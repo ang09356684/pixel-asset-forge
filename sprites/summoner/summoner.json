@@ -1,0 +1,166 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "summoner",
+ "size": [
+  69,
+  86
+ ],
+ "cells": 3345,
+ "colours": 48,
+ "palette": [
+  "#1b0d15",
+  "#1e1318",
+  "#2b1d25",
+  "#302128",
+  "#34242d",
+  "#3a2b44",
+  "#3b2c2d",
+  "#473958",
+  "#4d3d5c",
+  "#52322a",
+  "#52444c",
+  "#573e64",
+  "#5d4777",
+  "#60382a",
+  "#6a5481",
+  "#714838",
+  "#745355",
+  "#795da3",
+  "#7f5a90",
+  "#855739",
+  "#85635c",
+  "#916e64",
+  "#94799a",
+  "#95643e",
+  "#966ab3",
+  "#a272be",
+  "#a486aa",
+  "#a77443",
+  "#a9867c",
+  "#b38049",
+  "#b39585",
+  "#bb894d",
+  "#bd7a66",
+  "#bea290",
+  "#c0a4c2",
+  "#cb9653",
+  "#d7bea5",
+  "#d8bbdb",
+  "#dcad62",
+  "#e0caaf",
+  "#e3a081",
+  "#e3cfb6",
+  "#e6e6e6",
+  "#e8be70",
+  "#f2bc9c",
+  "#faedd8",
+  "#fee69a",
+  "#ffe4c8"
+ ],
+ "feet": {
+  "middle": 31.5,
+  "row": 84
+ },
+ "anchor": [
+  32.0,
+  85
+ ],
+ "key": "green",
+ "howZoom": 10,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.5,
+    0.5
+   ],
+   "equal": 2540,
+   "cells": 2541,
+   "share": 0.9996
+  },
+  "ownLattice": {
+   "shift": [
+    0.5,
+    0.0
+   ],
+   "flat": 16471,
+   "flatUnshifted": 16471,
+   "cells": 16512
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    24
+   ],
+   "specks": 4,
+   "bareCells": 268,
+   "lineCellsAdded": 265,
+   "closed": true,
+   "offset": [
+    0,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 0.9996,
+ "heightRows": 82,
+ "masterHeightRows": 74,
+ "solesBelowMasters": -1.0,
+ "warnings": [
+  "the redrawn body is 82 rows tall, its ruler's 74: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/summoner-redraw-take1-onkey.png",
+  "sha256": "485ee1bb16a2247a33c7227c7e0fa09e7919d853ea913d0b44746dfc3e33c7bf"
+ },
+ "files": {
+  "sprite": "summoner.png",
+  "how": "summoner-how.png",
+  "review": "summoner-review.png",
+  "grounds": "summoner-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   59,
+   82
+  ],
+  "colours": 28,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 82,
+  "lowered": []
+ },
+ "fixedBy": "requests/summoner-fix_master.py: feather shortened, 9 rows cut off the top"
+}

@@ -1,0 +1,221 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "steamwright",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a sturdy young steam mechanic with chestnut-brown hair and brass goggles on his forehead, a red neckerchief, a long rust-brown leather coat with a cream-coloured fleece collar and a small copper-red boiler on his back, carrying one short fat brass steam cannon in both hands",
+ "key": "green",
+ "promptLog": "requests/steamwright-index-pending.json",
+ "design": {
+  "spec": "art/specs/steamwright.json",
+  "ref": "art/refs/steamwright-rest-narrow.png",
+  "take": 1
+ },
+ "master": {
+  "take": 2,
+  "request": "art/pixel/steamwright-ask-h83-r2",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/alchemist/alchemist.png",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the top of the hair to the soles and about {columns} squares wide, and his head from the top of the hair to the chin is about 21 squares tall",
+   "face": "The face reads at this size, as pixel artists draw it, and BOTH eyes are complete: his head is turned a little more toward the viewer than the first figure's, a three-quarter view in which both eyes are completely seen, so that the bare face between the hair on both sides is ELEVEN squares wide. Counted from the left edge of the bare face: square 1 is skin, the near eye fills squares 2 to 4, squares 5 to 7 are bright bare skin, the FAR eye fills squares 8 to 10, and square 11 is bright skin again, before the hair begins. Both eyes stand on the same row, are equally high and equally clear: each has a dark amber-brown pupil two squares tall with one square of eye white beside it and one dark lash line above it. The hair at the viewer's right springs OUTWARD from the temple, away from the face, and does not hang down over the face. The fringe is short and ends ABOVE the eyebrows, as in the SECOND image: no lock of hair, no shadow and no part of the outline covers or touches either eye; never a dot or a line smaller than one square; the goggles stay on his forehead, clearly above the eyebrows.",
+   "more": "The hair has the chestnut brown of the SECOND image: exactly three clearly different browns. EACH glass of the goggles is one pale grey-white patch at least THREE squares wide inside a gold ring. The neckerchief is one bright red patch at least FOUR squares wide with two reds. The coat is rust brown in three clear steps, its collar and EACH cuff are cream-coloured patches at least THREE squares wide, and the trousers are a clearly greyer brown than the coat. The belt buckle is ONE square ring in a very pale gold, at least FOUR squares wide. The boiler is one simple upright cylinder in three copper reds with one gold ring. The cannon is one big, simple, round shape at least FOURTEEN squares thick, in four clear steps of brass with one broad light band along its upper side; the rim of the muzzle is pale gold, TWO squares wide, around one very dark brown oval, and one dark line, one square wide, separates the cannon from the coat behind it."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "steel",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--set-root",
+   "$WS/sets/steamwright-px",
+   "--master",
+   "$WS/sprites/steamwright/steamwright.png"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "exactly the same fair face in the same view as now, with the same amber-brown eye, the same small mouth, the same tousled chestnut-brown hair, the same brass goggles on his forehead and the same red neckerchief",
+  "weapon": {
+   "noun": "steam cannon",
+   "design": "one round golden brass barrel with a few narrow darker rings, which is a little thicker toward the front, and a wide open muzzle with a pale-gold rim and a dark brown inside",
+   "lengthCells": 30,
+   "lengthFrom": "its rear end at his rear hand",
+   "heldIn": "both hands"
+  },
+  "keep": [
+   "the boiler on his back, the coat below the belt, the belt, the wrench, the trousers and both boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second weapon, no hose, no wheel, no third arm and no extra ornament is added anywhere",
+  "noEffects": "there is no muzzle flash, no smoke, no steam, no glow, no light, no laser, no aiming line, no sparks, no motion lines and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    52,
+    44
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "舉槍：抬到腰前（來回共用）",
+   "room": "8,8,18,3",
+   "motion": "he begins to lift the heavy cannon: he holds it with BOTH hands exactly LEVEL in front of his belt: his rear hand (the hand on the viewer's left) is closed around its rear end close in front of his belly, a little to the right of the place where it is now, its elbow close to his ribs; his forward hand (the hand on the viewer's right) holds the barrel from above, as it does now, about seventeen pixels to the right of the middle between his feet; the barrel points straight to the RIGHT and is no longer tilted down, its axis is at the height at which his rear hand is now, just below his belt buckle; only about ten pixels of the barrel are seen to the right of his forward hand, and its muzzle ends about fourteen pixels to the right of the toe of his front boot and NOT further; nothing covers his face; the place in front of his thigh where the cannon was before now shows the coat, the trousers or empty background; his head, face, eye, hair and goggles stay exactly as they are now, in exactly the same place"
+  },
+  "aim": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    54,
+    39
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "瞄準停住＝cast_start（齒輪和蒸汽由特效畫）",
+   "room": "8,8,22,3",
+   "motion": "he aims the heavy cannon at an enemy at the right: he has lifted it in front of his chest with BOTH hands, the barrel is exactly LEVEL and points to the RIGHT, its axis is at the height of the lower edge of his chest, just above his belt buckle, and its upper side stays clearly BELOW his chin and his neckerchief; his rear hand (the hand on the viewer's left) is closed around its rear end and presses it against his ribs, this hand is about six pixels to the right of the middle between his feet, its elbow is bent, points back and is NOT further to the left than the boiler on his back; his forward hand (the hand on the viewer's right) holds the barrel from above, as it does now, about twenty-two pixels to the right of the middle between his feet, that arm is a little more stretched out than now; the front third of the barrel and the whole muzzle are completely free: no hand, no sleeve and no part of the coat touches them; only about eleven pixels of the barrel are seen to the right of his forward hand, and its muzzle ends about nineteen pixels to the right of the toe of his front boot and NOT further; neither the cannon nor a hand touches or covers his face: his chin, his mouth and his eye are completely free; the place in front of his thigh where the cannon was before now shows the coat, the trousers or empty background; his head, face, eye, hair and goggles stay exactly as they are now, in exactly the same place"
+  },
+  "fire": {
+   "emitter": [
+    52,
+    38
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "開火＝hit（後座由遊戲往後推）"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,10,24,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "aim",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "fire",
+     "ms": 240,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 60
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

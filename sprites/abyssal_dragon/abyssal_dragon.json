@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "abyssal_dragon",
+ "size": [
+  97,
+  88
+ ],
+ "cells": 4333,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#101016",
+  "#14141c",
+  "#1c1d26",
+  "#201a2b",
+  "#242130",
+  "#282836",
+  "#2e2d3b",
+  "#342645",
+  "#343441",
+  "#3a274e",
+  "#3b314b",
+  "#3b3b64",
+  "#3c3b4a",
+  "#442a66",
+  "#44425f",
+  "#454555",
+  "#47417c",
+  "#492e78",
+  "#4e4c5c",
+  "#503760",
+  "#57348e",
+  "#575669",
+  "#5e4074",
+  "#6262a2",
+  "#63637a",
+  "#656164",
+  "#6a3aa4",
+  "#6a4a83",
+  "#6f6f84",
+  "#7b44b9",
+  "#7b7c92",
+  "#7f308e",
+  "#806d96",
+  "#82807e",
+  "#888ea1",
+  "#8a4dc8",
+  "#908d8a",
+  "#989796",
+  "#9d58dd",
+  "#a4adba",
+  "#a868de",
+  "#bf7de8",
+  "#c6ba96",
+  "#d28af0",
+  "#dc9af3",
+  "#f35cf4",
+  "#fe85fe"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 86
+ },
+ "anchor": [
+  30.5,
+  87
+ ],
+ "key": "green",
+ "howZoom": 9,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   11.35,
+   11.35
+  ],
+  "lattice": {
+   "cell": 11.35,
+   "offset": [
+    1.22,
+    2.46
+   ],
+   "equal": 4472,
+   "cells": 4472,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    -2.5,
+    0.0
+   ],
+   "flat": 17663,
+   "flatUnshifted": 17253,
+   "cells": 17666
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 45,
+   "bareCells": 16,
+   "lineCellsAdded": 22,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 87,
+ "masterHeightRows": 87,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/abyssal_dragon-redraw-take2-onkey.png",
+  "sha256": "d10716f07c3e8122f80367325e6651d1c174baa4255c4be78b6752c2c3d334cf"
+ },
+ "files": {
+  "sprite": "abyssal_dragon.png",
+  "how": "abyssal_dragon-how.png",
+  "review": "abyssal_dragon-review.png",
+  "grounds": "abyssal_dragon-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   94,
+   87
+  ],
+  "colours": 22,
+  "targetHeight": 88,
+  "heightAsked": 88,
+  "heightMade": 87,
+  "lowered": []
+ }
+}

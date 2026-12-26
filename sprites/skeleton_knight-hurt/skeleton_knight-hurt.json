@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/skeleton_knight-hurt_from_master.py",
+ "kind": "pose",
+ "name": "skeleton_knight-hurt",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  35.5,
+  78
+ ],
+ "size": [
+  64,
+  78
+ ],
+ "cells": 2564,
+ "madeFrom": "the master: skull 6, scarf 5-4, shoulder and ribs 3-1 to the right"
+}

@@ -1,0 +1,164 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "shaman",
+ "size": [
+  58,
+  76
+ ],
+ "cells": 2376,
+ "colours": 46,
+ "palette": [
+  "#182628",
+  "#191413",
+  "#1a1412",
+  "#1e1816",
+  "#261c18",
+  "#2c2d2e",
+  "#2d484b",
+  "#2e1f18",
+  "#333638",
+  "#336664",
+  "#345c5a",
+  "#39251b",
+  "#3e3f44",
+  "#427874",
+  "#432a1e",
+  "#484c4d",
+  "#499492",
+  "#4c3220",
+  "#4d5a5e",
+  "#546961",
+  "#56b5b0",
+  "#593422",
+  "#5e7d70",
+  "#5f4029",
+  "#668a94",
+  "#685542",
+  "#6c8779",
+  "#6e492e",
+  "#723c26",
+  "#796550",
+  "#82472e",
+  "#8a7356",
+  "#8e7f68",
+  "#905435",
+  "#987d57",
+  "#a18a70",
+  "#a35f3e",
+  "#ac9474",
+  "#b06e48",
+  "#b5a182",
+  "#bf7850",
+  "#c3ae88",
+  "#c67f57",
+  "#cfba8e",
+  "#decca4",
+  "#f0deb4"
+ ],
+ "feet": {
+  "middle": 34.5,
+  "row": 75
+ },
+ "anchor": [
+  35.0,
+  76
+ ],
+ "key": "magenta",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   7.312,
+   7.312
+  ],
+  "lattice": {
+   "cell": 7.312,
+   "offset": [
+    0.0,
+    -0.5
+   ],
+   "equal": 2211,
+   "cells": 2215,
+   "share": 0.9982
+  },
+  "ownLattice": {
+   "shift": [
+    -1.0,
+    2.0
+   ],
+   "flat": 10874,
+   "flatUnshifted": 10870,
+   "cells": 12882
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 40
+   },
+   "keyTinted": 3,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 3,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    26,
+    20,
+    18
+   ],
+   "specks": 13,
+   "bareCells": 89,
+   "lineCellsAdded": 95,
+   "closed": true,
+   "offset": [
+    1,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 0.9982,
+ "heightRows": 76,
+ "masterHeightRows": 75,
+ "solesBelowMasters": 0.27,
+ "warnings": [
+  "the redrawn body is 80 rows tall, its ruler's 75: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/shaman-redraw-take1-onkey.png",
+  "sha256": "55cfa2a62b1e02358f20d69132c4da0bd1767abac9c1f1c968bc08704fa5ffd7"
+ },
+ "files": {
+  "sprite": "shaman.png",
+  "how": "shaman-how.png",
+  "review": "shaman-review.png",
+  "grounds": "shaman-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   52,
+   75
+  ],
+  "colours": 16,
+  "targetHeight": 76,
+  "heightAsked": 76,
+  "heightMade": 75,
+  "lowered": []
+ },
+ "fixedBy": "requests/shaman-fix_master.py: 82 cells set (skull after the picture, 2 tinted cells), rows [1, 51, 56, 61] removed, anchor between both boots; `source` is the untouched picture"
+}

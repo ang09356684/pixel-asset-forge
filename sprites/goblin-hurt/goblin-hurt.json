@@ -1,0 +1,134 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "goblin-hurt",
+ "size": [
+  59,
+  57
+ ],
+ "cells": 1658,
+ "colours": 43,
+ "palette": [
+  "#0e0a05",
+  "#221a12",
+  "#271d15",
+  "#312419",
+  "#3c2c22",
+  "#433b1b",
+  "#44372e",
+  "#4a2f1e",
+  "#4d451d",
+  "#4e4035",
+  "#523420",
+  "#574c1d",
+  "#5a5047",
+  "#60561e",
+  "#6a4122",
+  "#6c6020",
+  "#714f3a",
+  "#71594a",
+  "#765f4d",
+  "#7a4926",
+  "#807023",
+  "#816a5b",
+  "#84572b",
+  "#854f2a",
+  "#866848",
+  "#8d7563",
+  "#917e26",
+  "#968372",
+  "#9a8527",
+  "#9f7b5c",
+  "#a0682e",
+  "#a78d2c",
+  "#ac7931",
+  "#ac937a",
+  "#ae8044",
+  "#b2a08e",
+  "#b79e35",
+  "#bbad9d",
+  "#c3a271",
+  "#c9baaa",
+  "#d8b246",
+  "#e0cebe",
+  "#ecdaaa"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 56
+ },
+ "anchor": [
+  30.5,
+  57
+ ],
+ "change": "he is knocked back by a hard hit coming from the left (the side he faces): his head is thrown back so that his face tilts up toward the upper left, his eyes are squeezed shut and his mouth is wide open in a yell; his helmet tilts back together with his head; his shoulders and upper body lean back toward the right edge of the picture by about two pixels; his rear arm (on the viewer's right, with the steel bracer) flies out a little behind him; he keeps exactly the same three-quarter view facing left, with the one spiked pauldron only on his rear shoulder and nothing added on his front shoulder; the curved blade stays lowered in his forward hand (the hand on the viewer's left), exactly as it is held now and exactly as long; his legs and feet stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  1
+ ],
+ "lattice": {
+  "cell": 28.0,
+  "offset": [
+   -0.1,
+   0.1
+  ],
+  "equal": 934,
+  "cells": 1609,
+  "share": 0.5805
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 957,
+  "cellsTaken": 694,
+  "newCells": 152,
+  "cellsEmptied": 103
+ },
+ "masterCellsKept": 1067,
+ "masterCells": 1609,
+ "masterKeptShare": 0.6631,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   14,
+   10,
+   5
+  ],
+  "specks": 5,
+  "bareCells": 5,
+  "lineCellsAdded": 5,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/goblin-hurt-r2-take2.jpg",
+  "sha256": "c5a3222cb590954978da59fcc01eab21e475d6d307b2b06e6cdb6a400580aed5"
+ },
+ "files": {
+  "sprite": "goblin-hurt.png",
+  "review": "goblin-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

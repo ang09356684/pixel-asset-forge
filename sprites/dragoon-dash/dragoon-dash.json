@@ -1,0 +1,187 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dragoon-dash",
+ "size": [
+  104,
+  77
+ ],
+ "cells": 3065,
+ "colours": 63,
+ "palette": [
+  "#0e0a0a",
+  "#1e130f",
+  "#38282e",
+  "#3e343d",
+  "#461b25",
+  "#4a4044",
+  "#4d1e29",
+  "#54202c",
+  "#545568",
+  "#5a282c",
+  "#5c5e70",
+  "#653a25",
+  "#69272f",
+  "#754232",
+  "#772535",
+  "#7d4736",
+  "#808293",
+  "#884e38",
+  "#8e543b",
+  "#8f2b3d",
+  "#9397a6",
+  "#974d3e",
+  "#985b3d",
+  "#992e41",
+  "#a5663b",
+  "#a68684",
+  "#a83444",
+  "#ac8e8b",
+  "#ae6f43",
+  "#b39478",
+  "#b97a3e",
+  "#bca29a",
+  "#c08341",
+  "#c14050",
+  "#c68050",
+  "#c84854",
+  "#c8ccd8",
+  "#cbceda",
+  "#cc4e58",
+  "#ce8b4a",
+  "#cfb9aa",
+  "#d1beb1",
+  "#d79759",
+  "#d85761",
+  "#dda25b",
+  "#de941e",
+  "#dee0e5",
+  "#e6ae5b",
+  "#e73257",
+  "#eaa582",
+  "#ee687b",
+  "#ef7882",
+  "#f0c26c",
+  "#f1c8a8",
+  "#f2b593",
+  "#f6f8fb",
+  "#f7cd78",
+  "#f7d282",
+  "#f7efda",
+  "#fbda8f",
+  "#fede78",
+  "#ffdfc0",
+  "#fff4cd"
+ ],
+ "feet": {
+  "middle": 14.0,
+  "row": 76
+ },
+ "anchor": [
+  27.5,
+  77
+ ],
+ "change": "She CHARGES forward to the right in one long running step, low and fast. Her rear leg (on the viewer's left) is stretched out behind her and pushes off, only the toes of the rear boot touch the ground; her front leg (on the viewer's right) is swung forward, the front knee is raised almost as high as her belt and bent at a right angle, and the front boot hangs in the air about 10 squares above the ground. Her belt is about 6 squares closer to the ground than on the first figure. Her upper body leans FORWARD to the right, about 35 degrees from upright. On the first figure only one hand holds the lance; here BOTH hands hold it, and no hand is empty: two fists in BROWN leather gloves, each clearly seen as one brown patch about 5 squares wide on the red shaft. She has lowered the lance: it is almost LEVEL, one straight line about 40 squares above the ground line, in FRONT of her body: the small golden cap is behind her back on the left, the rear fist closes around the shaft beside her rear hip with the elbow pointing back, the front fist closes around the shaft in front of her breastplate about 24 squares in front of the rear fist, the arm still bent, then come the golden guard and the whole silver blade, whose tip is the part of the figure that is farthest to the RIGHT. Her head is held up and she looks to the right along the lance; nothing covers her face",
+ "masterAt": [
+  -1,
+  -4
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2726,
+  "cells": 2726,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 14713,
+  "flatUnshifted": 14713,
+  "cells": 14720
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 79
+  },
+  "measured": {
+   "lift": 2.0,
+   "top": 79.0
+  },
+  "x": 0.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 28.5,
+   "pose": 28.0
+  },
+  "front": 76.5,
+  "back": 27.5,
+  "topCell": 79,
+  "lowestCell": 2
+ },
+ "head": {
+  "box": "12,0,40,21",
+  "without": [
+   "12,11,20,21"
+  ],
+  "likeness": 0.553,
+  "turnForward": 0.0,
+  "at": [
+   22,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 10
+ },
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 11,
+  "bareCells": 36,
+  "lineCellsAdded": 41,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dragoon-dash-take1-onkey.png",
+  "sha256": "8f3c77e48d8edf83cc1f068d8dad8ee5942af93f64360428fcd3898e9fe52604"
+ },
+ "files": {
+  "sprite": "dragoon-dash.png",
+  "review": "dragoon-dash-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

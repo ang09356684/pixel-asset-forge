@@ -1,0 +1,169 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "martial_artist-gather",
+ "size": [
+  61,
+  75
+ ],
+ "cells": 2252,
+ "colours": 43,
+ "palette": [
+  "#174044",
+  "#1e130f",
+  "#1f6c6c",
+  "#227d76",
+  "#235a5f",
+  "#244a51",
+  "#245057",
+  "#24857b",
+  "#3f231d",
+  "#512e20",
+  "#5d3721",
+  "#673d23",
+  "#78452b",
+  "#80492c",
+  "#805c3c",
+  "#8b653d",
+  "#8f7356",
+  "#90693f",
+  "#967b5e",
+  "#985a36",
+  "#9a6f40",
+  "#9d8266",
+  "#a95c3f",
+  "#b88f56",
+  "#b97c2a",
+  "#bb945c",
+  "#bba484",
+  "#bc7548",
+  "#c6882c",
+  "#cab694",
+  "#cf7a16",
+  "#d4972f",
+  "#d68560",
+  "#da8e68",
+  "#ddba86",
+  "#dea434",
+  "#dfe6ef",
+  "#e7a074",
+  "#eebc43",
+  "#f4c751",
+  "#f8efd3",
+  "#fed09b",
+  "#fffdf8"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 74
+ },
+ "anchor": [
+  24.5,
+  75
+ ],
+ "change": "He sinks down into a low, wide stance and gathers all his strength for one great push. Both feet are flat on the ground: the front foot (on the viewer's right) is about 40 squares in front of the rear foot (on the viewer's left). BOTH knees are bent so deeply that his thighs are almost level, his hips have sunk about 13 squares lower than on the first figure and have moved to the left, and most of his weight is on the rear leg. His upper body leans BACK to the left a little, about 10 degrees from upright, and the shoulder of the rear arm is pulled back to the left. BOTH arms are bent and close to his body, both hands are OPEN and as low as his sash: the rear hand is beside his rear hip on the left, its palm turned to the right and its elbow pointing to the left behind his back; the front hand is in front of his belly, its palm turned DOWN to the ground. The two hands are about 12 squares apart, they do not touch, and there is nothing between them. His chin is pulled in and he looks to the right; nothing covers his face",
+ "masterAt": [
+  0,
+  -8
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2351,
+  "cells": 2352,
+  "share": 0.9996
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 17536,
+  "flatUnshifted": 17536,
+  "cells": 17536
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 75
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 75.0
+  },
+  "x": 6.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 24.5,
+   "pose": 30.5
+  },
+  "front": 36.5,
+  "back": 24.5,
+  "topCell": 75,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "13,0,36,24",
+  "without": [
+   "13,13,16,24",
+   "13,22,20,24",
+   "28,24,36,24"
+  ],
+  "likeness": 0.965,
+  "turnForward": 0.0,
+  "at": [
+   7,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 2
+ },
+ "newColours": 1,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 4,
+  "bareCells": 7,
+  "lineCellsAdded": 7,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/martial_artist-gather-take1-onkey.png",
+  "sha256": "96baebfe25f39b92143474d98d8705c3878043c609e527aac090be085ac1d952"
+ },
+ "files": {
+  "sprite": "martial_artist-gather.png",
+  "review": "martial_artist-gather-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

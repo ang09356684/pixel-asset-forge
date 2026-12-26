@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/chimera-fix_poses.py",
+ "kind": "pose",
+ "name": "chimera-follow",
+ "masterAt": [
+  9,
+  0
+ ],
+ "anchor": [
+  60.5,
+  84
+ ],
+ "size": [
+  91,
+  84
+ ],
+ "cells": 4275,
+ "madeFrom": "art/pixel/chimera-follow-g1, 6 rows of the handle and the knob taken out"
+}

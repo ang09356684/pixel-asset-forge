@@ -1,0 +1,258 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "hellhound",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "blue",
+ "promptLog": "requests/hellhound-index-pending.json",
+ "subject": "big heavy hound of dark charcoal-grey volcanic rock on four legs, with a net of thin glowing orange cracks, one long wolf-like head with one small yellow-orange eye and two upright horns, a mane of solid glowing lava spikes along the neck, orange claws and a short thick dark tail",
+ "design": {
+  "spec": "requests/hellhound-design.json",
+  "ref": "requests/hellhound-rest-ref.png",
+  "take": 2
+ },
+ "master": {
+  "height": 72,
+  "beside": "sprites/chimera/chimera.png",
+  "rulerColors": 32,
+  "take": 2
+ },
+ "prompt": {
+  "pronoun": "it",
+  "identity": "the same long wolf-like head of dark grey rock with the same heavy brow, the same small yellow-orange eye and the same two upright horns, and the same mane of solid glowing lava spikes",
+  "weapon": null,
+  "unarmed": "地獄犬沒有武器也沒有手，用嘴咬；燒紅的裂紋由遊戲用程式畫",
+  "keep": [
+   "all four legs and all four paws are there and stand on the ground; no leg is lifted, none is used as an arm, and the beast never rears up",
+   "the net of orange cracks, the plates of rock and the spikes of the mane keep their number, their shape and their places on the body",
+   "all four legs stay lighter grey than the flank, each keeps its one long orange crack, and the two legs on the far side stay only a little darker than the two near ones, with a clear edge"
+  ],
+  "noAdded": "no second head, no fifth leg, no second tail, no wings and no collar are added anywhere",
+  "noEffects": "there is no fire, no flame, no ball of light in the mouth, no smoke, no sparks, no trail, no dust and no particles anywhere; inside the open mouth there is only a flat orange-red colour",
+  "feet": "stay"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：壓低（母圖改，不送圖片）",
+   "room": "6,6,6,3",
+   "tip": [
+    5,
+    34
+   ],
+   "motion": "it gathers itself for a bite: all four paws stay flat on the ground in exactly the same places as now; the front legs bend a little, so that the shoulders sink by about one paw's height, and the neck is drawn back between the shoulders; the head is a little LOWER and a little farther to the RIGHT than now, so that the nose is right above the toes of the far front paw; the brow is lowered and the mouth stays closed in the same snarl; the hips, both hind legs and the tail stay exactly as they are now, and the tail does not swing out to the right",
+   "given": true
+  },
+  "windup": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：仰頭張口",
+   "room": "8,8,6,3",
+   "tip": [
+    2,
+    16
+   ],
+   "motion": "it throws its head up and back, ready to bite someone in front of it: all four paws stay flat on the ground in exactly the same places as now; the front legs are straight, the neck is stretched UP, so that the whole head is lifted and the eye is as high as the root of the front horn is now; the muzzle points to the LEFT, level or a very little upward, and the mouth is WIDE OPEN: the gap between the upper and the lower teeth is as high as the whole head behind the eye, with short teeth along both jaws and a flat orange-red inside; the nose is right above the far front paw, not farther to the left than now; the horns point back to the upper right over the mane, their tips a little higher than now; the hips, both hind legs and the tail stay exactly as they are now, and the tail does not swing out to the right",
+   "take": 1
+  },
+  "strike": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "room": "22,6,6,3",
+   "tip": [
+    3,
+    30
+   ],
+   "motion": "it lunges forward and BITES someone who stands in front of it at the left: all four paws stay flat on the ground in exactly the same places as now; the whole body leans far FORWARD over the planted paws, so that all four legs slope from the paws up toward the LEFT and the chest is in front of the far front paw; the neck is stretched out to the left and a little down, and the whole head has moved to the LEFT by as much as the distance from its nose to its front horn is now, not more, so that the whole muzzle is in front of the far front paw; the mouth is WIDE OPEN, the upper jaw level and the lower jaw pointing to the lower left; the middle of the open mouth is as high as the TOP OF THE SHOULDER is now, clearly higher than the belly; the teeth are the part of the picture that is farthest to the LEFT; the horns are swept back to the upper right; the tail points down to the right and its tip is not farther to the right than it is now",
+   "take": 1
+  },
+  "follow": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：咬住收回（母圖改，不送圖片）",
+   "room": "12,6,6,3",
+   "tip": [
+    6,
+    34
+   ],
+   "motion": "it has just bitten and draws back: all four paws stay flat on the ground in exactly the same places as now; the body still leans a little FORWARD over the paws, by about half a paw's length; the head is level and low as it is now, but the nose is farther to the LEFT than now by about one paw's length; the jaws are SHUT, the teeth pressed together with a thin orange line between them, the brow lowered; the hips, both hind legs and the tail stay exactly as they are now, and the tail does not swing out to the right",
+   "given": true
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/hellhound-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": false,
+   "points": 10,
+   "request": {
+    "legs": 4,
+    "label": "走路（四腳慢步，8 秒）",
+    "extra": "The heavy beast walks in place toward the LEFT at a slow, heavy, calm WALK, like a big guard dog that prowls, keeping exactly the same side view facing left as in the first frame for the whole clip; it never turns toward the camera or away, never trots, never runs, never jumps and never rears on its hind legs. One full stride, in which each of the four legs steps once, takes about 1.2 seconds, and front legs and hind legs step equally often. The steps are SHORT: when a front paw is set down in front, its heel lands right beside the toes of the other front paw; in the same way a hind paw is set down with its heel right beside the toes of the other hind paw; the legs never reach far forward or far back: a front paw is never set down farther to the left than the nose, and when a hind paw is farthest back it is at most half a paw length farther to the right than the tip of the tail; the lifted paw is raised only a little. The four paws are never all on the ground at the same moment while it walks: one paw is always lifted. The two front legs, the near hind leg and the far hind leg are four separate legs and stay four for the whole clip; they never merge, vanish or swap. The two near legs stay as grey as in the first frame with the same orange cracks, the two far legs stay exactly as dark as in the first frame, and all claws stay orange. The head stays low and level in the same place and only bobs up and down by about one big pixel; the mouth stays closed in the same snarl. The body is hard rock: every plate, every orange crack and every spike of the mane keeps its shape, its place and its brightness; nothing bends like rubber, nothing flickers. Every colour stays exactly the colour of the first frame for the whole clip: the grey plates, the dark red belly, the orange cracks, the yellow and orange spikes and the claws never get darker, brighter or redder. The glowing orange cracks and the burning mane keep exactly the colours, the brightness and the places of the first frame for the whole clip. The tail hangs still, close behind the hind leg, and never swings out to the right. Nothing is added: no fire, no flames, no smoke, no sparks, no lava drops, no ground line, no shadow, no dust, no motion lines and no effects."
+   }
+  },
+  "walk-body": {
+   "file": "clips/hellhound-walk-t01-veo31lite.mp4",
+   "job": "jobs/hellhound-px-walk",
+   "frames": "frames/hellhound-walk-body"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    720,
+    660,
+    460,
+    120,
+    140,
+    660
+   ],
+   "eyes": "12,22:13,22:11,23:12,23:13,23",
+   "lid": "#2c2220"
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk-body",
+   "loop": "cycle",
+   "pick": [
+    58,
+    61,
+    64,
+    67,
+    70,
+    74,
+    77,
+    80,
+    83,
+    86,
+    89,
+    92,
+    95,
+    98
+   ],
+   "ms": [
+    75,
+    75,
+    75,
+    88,
+    112,
+    100,
+    75,
+    88,
+    88,
+    88,
+    88,
+    75,
+    88,
+    85
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "28,8,10,4"
+   },
+   "jumpOk": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 110
+    },
+    {
+     "pose": "windup",
+     "ms": 240
+    },
+    {
+     "pose": "strike",
+     "ms": 100,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 150
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "28,8,10,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "hurt",
+     "ms": 160
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--walk-stride",
+   "48"
+  ]
+ }
+}

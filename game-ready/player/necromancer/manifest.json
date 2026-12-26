@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "necromancer",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 83,
+ "master": {
+  "path": "sprites/necromancer/necromancer.png",
+  "size": [
+   74,
+   83
+  ],
+  "anchor": [
+   36.0,
+   83.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    95,
+    85
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    160,
+    100,
+    90
+   ],
+   "anchor": [
+    39.0,
+    85.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/necromancer-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    77,
+    83
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    39.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/necromancer-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    74,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "anchor": [
+    36.0,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/necromancer-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    82,
+    13
+   ],
+   [
+    82,
+    13
+   ],
+   [
+    82,
+    13
+   ],
+   [
+    88,
+    20
+   ],
+   [
+    88,
+    20
+   ],
+   [
+    88,
+    20
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "nature",
+  "offsetsFromAnchor": [
+   [
+    43.5,
+    -71.5
+   ],
+   [
+    43.5,
+    -71.5
+   ],
+   [
+    43.5,
+    -71.5
+   ],
+   [
+    49.5,
+    -64.5
+   ],
+   [
+    49.5,
+    -64.5
+   ],
+   [
+    49.5,
+    -64.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/necromancer-px"
+}

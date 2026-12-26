@@ -1,0 +1,180 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "hellhound",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 72,
+ "master": {
+  "path": "sprites/hellhound/hellhound.png",
+  "size": [
+   77,
+   72
+  ],
+  "anchor": [
+   39.5,
+   72.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    93,
+    73
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    110,
+    240,
+    100,
+    150,
+    90
+   ],
+   "anchor": [
+    54.5,
+    73.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 410,
+     "frame": 3
+    }
+   ],
+   "source": "sets/hellhound-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    78,
+    72
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    80,
+    160,
+    80,
+    80
+   ],
+   "anchor": [
+    39.5,
+    72.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/hellhound-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    77,
+    72
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    720,
+    660,
+    460,
+    120,
+    140,
+    660
+   ],
+   "anchor": [
+    39.5,
+    72.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/hellhound-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    78,
+    72
+   ],
+   "columns": 8,
+   "frames": 14,
+   "durationsMs": [
+    75,
+    75,
+    75,
+    88,
+    112,
+    100,
+    75,
+    88,
+    88,
+    88,
+    88,
+    75,
+    88,
+    85
+   ],
+   "anchor": [
+    39.5,
+    72.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/hellhound-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   29
+  ],
+  "reach": 54.5,
+  "bladeTips": {
+   "1": [
+    22,
+    38
+   ],
+   "2": [
+    16,
+    16
+   ],
+   "3": [
+    3,
+    34
+   ],
+   "4": [
+    15,
+    35
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 48.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/hellhound-px"
+}

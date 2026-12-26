@@ -1,0 +1,157 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "necromancer-cast",
+ "size": [
+  86,
+  83
+ ],
+ "cells": 3157,
+ "colours": 48,
+ "palette": [
+  "#100d0e",
+  "#121011",
+  "#171515",
+  "#1e1b1c",
+  "#282426",
+  "#342138",
+  "#352c2d",
+  "#382859",
+  "#3b2840",
+  "#3d3737",
+  "#3f3849",
+  "#473b3a",
+  "#4b2b52",
+  "#4b423f",
+  "#56335e",
+  "#573783",
+  "#5f473b",
+  "#653c71",
+  "#693f75",
+  "#6a5e64",
+  "#6f4e36",
+  "#766d7a",
+  "#7a563c",
+  "#7b747f",
+  "#846144",
+  "#89736c",
+  "#938991",
+  "#987048",
+  "#a08870",
+  "#a2784c",
+  "#a2999d",
+  "#aa8051",
+  "#b09e80",
+  "#b1abab",
+  "#b58c5b",
+  "#b88c84",
+  "#b8ab8b",
+  "#c09762",
+  "#c4bfbd",
+  "#c89e92",
+  "#c8b59a",
+  "#d2cecb",
+  "#d7d3d0",
+  "#d8c8a9",
+  "#debbac",
+  "#e5d7ba",
+  "#f3decc",
+  "#faf5eb"
+ ],
+ "feet": {
+  "middle": 23.5,
+  "row": 82
+ },
+ "anchor": [
+  36.0,
+  83
+ ],
+ "change": "he casts a spell toward the right and pushes the staff far out in front of him: his forward arm (the arm on the viewer's right, the one that holds the staff) is stretched out COMPLETELY STRAIGHT toward the right edge at the height of his shoulder, so that his fist is about eight pixels further to the RIGHT and about eleven pixels higher than now; he holds the staff at the same point as now, and the staff leans strongly FORWARD, almost halfway between upright and level, so that its skull is about fourteen pixels further to the RIGHT than now and only about six pixels higher than now, clearly LOWER than the top of the crown; from his fist the lower half of the staff runs back down to the left and passes in front of his forward knee; the whole staff is visible from the skull to its lower end; his head, face, eyes, hair and crown stay exactly as they are now, in exactly the same place; his rear arm stays as it is; the staff keeps exactly its size, curve and design: one thin straight old-gold and dark-bronze staff with one bone-white skull with black eye sockets as its head, exactly as long as it is now (about sixty-five pixels from its lower end to the tip, NOT longer); nothing is left in the place where the staff was held before; the crown, the skull belt buckle, the trousers, the boots and the torn lower edge of the cloak keep their design, their size and their colours; no second staff, no third arm, no hat, no hood and no extra armour is added anywhere; he keeps facing right with the same pale face, the same long silver-grey hair and the same crown of bone spikes; there is no magic circle, no glow, no light, no flame, no smoke, no orb, no floating skull and no particles anywhere, and the eye sockets of the staff's skull stay plain black; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 18.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "equal": 2668,
+  "cells": 3098,
+  "share": 0.8612
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2669,
+  "cellsTaken": 750,
+  "newCells": 327,
+  "cellsEmptied": 273,
+  "extraGroups": [
+   {
+    "cells": 202,
+    "emptied": 102,
+    "box": [
+     58,
+     51,
+     76,
+     94
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2676,
+ "masterCells": 3098,
+ "masterKeptShare": 0.8638,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   16,
+   13,
+   14
+  ],
+  "specks": 2,
+  "bareCells": 5,
+  "lineCellsAdded": 7,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/necromancer-cast-take1-onkey.png",
+  "sha256": "de5d883497191b833ce8885baa853682357bb720efc4aad28629cbe07da2443e"
+ },
+ "files": {
+  "sprite": "necromancer-cast.png",
+  "review": "necromancer-cast-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "anchorNote": "midway between the feet, by hand (the reader takes the rear foot only)",
+ "handFix": {
+  "script": "requests/necromancer-fix_poses.py",
+  "what": "staff 59.9 -> 64.9 (4 cells and the end cap added)",
+  "cellsChanged": 14
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "sniper-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  26.0,
+  83
+ ],
+ "size": [
+  59,
+  83
+ ],
+ "cells": 2390,
+ "madeFrom": "sprites/sniper/sniper.png by requests/sniper-lean.json"
+}

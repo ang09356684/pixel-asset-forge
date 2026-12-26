@@ -1,0 +1,157 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "samurai-sheathe",
+ "size": [
+  78,
+  74
+ ],
+ "cells": 2783,
+ "colours": 54,
+ "palette": [
+  "#1b1e2a",
+  "#1e130f",
+  "#282e40",
+  "#333c53",
+  "#3c4459",
+  "#3d2327",
+  "#4b5872",
+  "#4c2f2e",
+  "#532328",
+  "#5a687f",
+  "#5f6c83",
+  "#623a2e",
+  "#6c1f23",
+  "#6e4c2e",
+  "#773e4a",
+  "#802a28",
+  "#82515d",
+  "#825c40",
+  "#849bb5",
+  "#863f32",
+  "#90a6bc",
+  "#91636e",
+  "#986e41",
+  "#99302f",
+  "#a34f5e",
+  "#a4909b",
+  "#a55161",
+  "#a65a44",
+  "#ad7d89",
+  "#b27837",
+  "#b4a9b6",
+  "#b67739",
+  "#ba3c33",
+  "#bb7d3b",
+  "#c0686e",
+  "#cbb9be",
+  "#cd3f35",
+  "#d3896c",
+  "#d49d42",
+  "#d4dfe4",
+  "#d67e81",
+  "#d68e91",
+  "#d7cbcc",
+  "#d9a547",
+  "#dc9372",
+  "#dc9d9d",
+  "#e09c7c",
+  "#eee6c6",
+  "#f2aba9",
+  "#f2cc6a",
+  "#f5c5c0",
+  "#f5ccc8",
+  "#f5f1e7",
+  "#fdd7ad"
+ ],
+ "feet": {
+  "middle": 50.5,
+  "row": 73
+ },
+ "anchor": [
+  51.0,
+  74
+ ],
+ "change": "he has drawn the sword and holds it out BEHIND him: his rear arm no longer crosses in front of his belly, it is stretched BACK and a little down to the left behind his body, and its hand is closed around the white handle about 14 squares behind the middle of his body, a little higher than his sash; the very wide white sleeve goes with this arm and hangs down behind his back, and where it was in front of his belly the sash and the trousers are seen; from this hand the golden guard and the whole bare steel blade, pale silver-white with one blue-grey line along it and about 43 squares long, point DOWN and BACK to the left in one straight slanting line, about 45 degrees, and the tip of the blade is at the far LEFT, about 10 squares above the ground line, behind the golden cap of the sheath and not touching it; the sheath is now EMPTY: in front of his front hand, where the handle and the guard were, only the small dark open mouth of the sheath is seen, and in front of it nothing; the sword keeps exactly its size, curve and design: a straight handle wrapped in white cloth with a few small golden squares and a golden end, one round golden guard, and one long, slender, only very slightly curved steel blade that fits exactly into its own sheath; the sheath is glossy dark red with one light line along it and one golden cap at its rear end, and it is about 47 squares long, exactly as long as it is now (about fifty-seven pixels from the golden end of the handle to the tip, NOT longer); nothing is left in the place where the sword was held before; his head, his face, his hair, his upper body, both legs, both feet and all his clothes except the wide sleeve of his rear arm stay exactly as they are now, square for square; his front arm and its hand, which is closed around the mouth of the sheath, stay exactly as they are now; the dark red sheath with its golden cap stays exactly in its place; there is exactly ONE sword and exactly ONE sheath, and he has exactly two arms and two legs: no second blade, no short sword and no third hand is added anywhere; he keeps facing right with the same calm young man's face seen from the same side, with the same firm jaw, the same two large, open crimson-brown eyes under straight dark eyebrows, the same short straight mouth, and the same blue-grey hair with a full fringe, two side locks and one high ponytail tied with a pale pink cord; there is no trail of light behind the blade, no slash line, no glow, no spark, no dust, no loose flower petal in the air and no motion line anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  19,
+  -9
+ ],
+ "lattice": {
+  "cell": 22.0,
+  "offset": [
+   -0.35,
+   0.3
+  ],
+  "equal": 1851,
+  "cells": 2459,
+  "share": 0.7527
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1856,
+  "cellsTaken": 914,
+  "newCells": 334,
+  "cellsEmptied": 81,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1880,
+ "masterCells": 2459,
+ "masterKeptShare": 0.7645,
+ "newColours": 3,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 0,
+  "bareCells": 70,
+  "lineCellsAdded": 71,
+  "closed": true,
+  "offset": [
+   1,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/samurai-sheathe-take1-onkey.png",
+  "sha256": "2a3a4ea038d7c7a176e29853da667326ebe6ff44d204af3e337990a853d16dbb"
+ },
+ "files": {
+  "sprite": "samurai-sheathe.png",
+  "review": "samurai-sheathe-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "on": {
+  "pose": "grip",
+  "baseAt": [
+   18,
+   0
+  ],
+  "masterAtOfBase": [
+   1,
+   -9
+  ]
+ }
+}

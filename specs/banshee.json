@@ -1,0 +1,131 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "banshee",
+ "side": "enemy",
+ "facing": "left",
+ "type": "cast",
+ "walks": false,
+ "subject": "a floating banshee in a ragged dark blue gown",
+ "poses": {
+  "raise": {
+   "changed": "groups",
+   "take": 2,
+   "label": "施法：舉手（來回共用）",
+   "emitter": [
+    2,
+    19
+   ]
+  },
+  "cast": {
+   "changed": "groups",
+   "take": 1,
+   "label": "施法：伸手停住＝cast_start",
+   "emitter": [
+    3,
+    14
+   ]
+  },
+  "release": {
+   "changed": "groups",
+   "take": 1,
+   "label": "施法：推出＝hit",
+   "emitter": [
+    2,
+    13
+   ]
+  },
+  "hurt-light": {
+   "changed": "groups",
+   "take": 1,
+   "label": "受傷：輕"
+  },
+  "hurt": {
+   "changed": "groups",
+   "take": 1,
+   "label": "受傷：重"
+  }
+ },
+ "clips": {},
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,u1,u2,u1",
+   "room": "2,3,2,2",
+   "ms": [
+    400,
+    260,
+    400,
+    260
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "24,16,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 90
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "24,16,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "frost"
+ }
+}

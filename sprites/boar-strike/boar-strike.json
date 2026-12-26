@@ -1,0 +1,149 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "boar-strike",
+ "size": [
+  80,
+  78
+ ],
+ "cells": 3131,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#020201",
+  "#140c09",
+  "#1c110d",
+  "#271611",
+  "#311d16",
+  "#322b28",
+  "#3d1310",
+  "#402519",
+  "#463732",
+  "#4d2d1d",
+  "#501712",
+  "#514843",
+  "#5b3622",
+  "#5e6272",
+  "#611e15",
+  "#654f42",
+  "#663f29",
+  "#665958",
+  "#702218",
+  "#726050",
+  "#74462c",
+  "#786f6c",
+  "#804f33",
+  "#862b1e",
+  "#867872",
+  "#8c5939",
+  "#948a82",
+  "#9e6542",
+  "#9f3a2b",
+  "#a08264",
+  "#a49a94",
+  "#ad734c",
+  "#b04332",
+  "#b08f74",
+  "#b67c54",
+  "#b9a48c",
+  "#bfb4ac",
+  "#c4885e",
+  "#c85848",
+  "#cd9469",
+  "#d1c2ac",
+  "#dbd1c4",
+  "#dc2e12",
+  "#dca57a",
+  "#e4836b",
+  "#e6dcca",
+  "#eabe96",
+  "#f4a241"
+ ],
+ "feet": {
+  "middle": 60.5,
+  "row": 76
+ },
+ "anchor": [
+  55.0,
+  77
+ ],
+ "change": "his long LEVEL cut lands in the side of someone who stands in front of him at the left, at the height of the belt: his upper body leans FORWARD a little, so that his whole head moves from where it is now about 3 squares to the LEFT and about 2 squares DOWN; his forward arm (the arm that holds the cleaver, on the viewer's left) is BENT and not stretched out: the upper arm hangs down close to his ribs, the elbow is bent at a RIGHT ANGLE in front of his belly, and the forearm with its dark-iron bracer is LEVEL and points straight to the left, so that the fist moves from where it is now about 5 squares to the LEFT and about 7 squares UP: the fist is then in the empty space straight below the nose disc, at the height of the upper edge of his belt, with at least 5 empty squares between the fist and his chin; the cleaver lies LEVEL, seen from the side with its whole blade, its saw teeth pointing down, and it continues the line of the forearm to the left, so that forearm, fist and cleaver make one straight LEVEL line at the height of his waist; the upper corner of its front end is about 8 squares farther to the LEFT and about 15 squares HIGHER than it is now, and it is the part of the picture that is farthest to the left; it is a flat cut from the side, NOT a chop from above and NOT a blow on the ground; his other arm (on the viewer's right) hangs at his side exactly where it is now; his mouth is open in a roar; the place in front of his front knee where the cleaver was before is now empty background; the cleaver does not grow: from the crossguard to its front end it is exactly as long as it is now, about 21 squares, never longer; the cleaver keeps exactly its size, curve and design: a broad, nearly straight, dull grey-brown iron blade whose front end is cut off at a slant with one pale-steel edge, the upper corner farthest forward, a smooth upper edge, irregular saw teeth only along the lower edge, one orange-red rust spot, a small dark crossguard and a short brown grip, exactly as long as it is now (about twenty-two pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the cleaver was held before; the spiked pauldron stays only on his rear shoulder (on the viewer's right), the same size; the belt with its white skull buckle, the torn dark red cloth, the ragged hide, both legs and both bare feet stay exactly as they are now, in exactly the same place; the cleaver is NEVER lifted above his chest: in the whole attack it stays between his chest and his knees; no second weapon, no shield, no cape and no extra armour is added anywhere, and nothing is added on his front shoulder; he keeps facing left with the same boar head with the same red-pink nose disc, the same two white tusks, the same red eye and the same dark mane of bristles; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  8,
+  0
+ ],
+ "lattice": {
+  "cell": 10.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2410,
+  "cells": 3025,
+  "share": 0.7967
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2423,
+  "cellsTaken": 948,
+  "newCells": 364,
+  "cellsEmptied": 262,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2442,
+ "masterCells": 3025,
+ "masterKeptShare": 0.8073,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 5,
+  "bareCells": 9,
+  "lineCellsAdded": 9,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/boar-strike-take1-onkey.png",
+  "sha256": "5a25daf55897704671596934209df64e88d034424ac6bbf833e5497d3a854929"
+ },
+ "files": {
+  "sprite": "boar-strike.png",
+  "review": "boar-strike-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "fixed": {
+  "tool": "requests/boar-fix_poses.py",
+  "from": "art/pixel/boar-strike-g1/boar-strike.png",
+  "bladeColumnsTakenOut": [
+   14,
+   19
+  ]
+ }
+}

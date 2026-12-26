@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>角色與攻擊特效預覽</title>
+    <style>
+      body { margin: 0; padding: 24px; background: #12151f; color: #dde2f0; font: 15px/1.6 system-ui, sans-serif; }
+      main { max-width: 720px; margin: auto; }
+      h1 { font-size: 20px; }
+      .row { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+      label { display: grid; gap: 4px; font-size: 13px; color: #9aa3bd; }
+      select { padding: 6px 8px; font: inherit; color: #dde2f0; background: #1e2333; border: 1px solid #39415a; border-radius: 6px; }
+      canvas { width: 100%; image-rendering: pixelated; border-radius: 8px; background: #0b0e1a; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>角色與攻擊特效預覽</h1>
+      <div class="row">
+        <label>看什麼<select id="kind"><option value="attack">玩家攻擊</option><option value="defeat">玩家打倒敵人</option><option value="enemy">敵人攻擊</option></select></label>
+        <label>玩家<select id="player"></select></label>
+        <label>敵人<select id="enemy"></select></label>
+        <label>背景<select id="scene"></select></label>
+        <label>速度<select id="speed"><option value="1">正常</option><option value="0.5">一半</option><option value="0.2">五分之一</option></select></label>
+      </div>
+      <canvas id="stage"></canvas>
+      <p id="times"></p>
+    </main>
+    <script type="module" src="/preview/viewer.ts"></script>
+  </body>
+</html>

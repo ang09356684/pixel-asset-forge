@@ -1,0 +1,181 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "ballista_engineer",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 83,
+ "master": {
+  "path": "sprites/ballista_engineer/ballista_engineer.png",
+  "size": [
+   60,
+   83
+  ],
+  "anchor": [
+   22.0,
+   82.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    60,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    240,
+    100,
+    60
+   ],
+   "anchor": [
+    22.0,
+    82.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/ballista_engineer-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    60,
+    83
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    22.0,
+    82.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/ballista_engineer-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    60,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    22.0,
+    82.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/ballista_engineer-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    41,
+    38
+   ],
+   [
+    41,
+    38
+   ],
+   [
+    40,
+    32
+   ],
+   [
+    39,
+    32
+   ],
+   [
+    41,
+    38
+   ],
+   [
+    41,
+    38
+   ]
+  ],
+  "emittersGiven": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "ramp": "steel",
+  "offsetsFromAnchor": [
+   [
+    19.5,
+    -43.5
+   ],
+   [
+    19.5,
+    -43.5
+   ],
+   [
+    18.5,
+    -49.5
+   ],
+   [
+    17.5,
+    -49.5
+   ],
+   [
+    19.5,
+    -43.5
+   ],
+   [
+    19.5,
+    -43.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/ballista_engineer-px"
+}

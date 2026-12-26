@@ -1,0 +1,141 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "banshee-hurt",
+ "size": [
+  46,
+  69
+ ],
+ "cells": 1624,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#010002",
+  "#010101",
+  "#020103",
+  "#020204",
+  "#0f111d",
+  "#101320",
+  "#121625",
+  "#161c2d",
+  "#181e30",
+  "#1a2134",
+  "#1e2438",
+  "#20263c",
+  "#232b42",
+  "#262e47",
+  "#28314d",
+  "#2c3450",
+  "#2d3854",
+  "#303b58",
+  "#323f5d",
+  "#354360",
+  "#374665",
+  "#3a4a68",
+  "#3e5070",
+  "#405373",
+  "#435877",
+  "#485c7c",
+  "#4b6384",
+  "#4e6685",
+  "#526b8a",
+  "#5a7492",
+  "#5e7997",
+  "#6a83a4",
+  "#6c85a3",
+  "#718ba9",
+  "#7293ad",
+  "#7a94b4",
+  "#8097b6",
+  "#809cb4",
+  "#86a6bc",
+  "#8ba9bf",
+  "#92afc4",
+  "#98b6ca",
+  "#a1bbcc",
+  "#bad2df",
+  "#bfd6e2",
+  "#d2e5ec",
+  "#d6e7ee",
+  "#daeaf0"
+ ],
+ "feet": {
+  "middle": 36.0,
+  "row": 64
+ },
+ "anchor": [
+  36.5,
+  65
+ ],
+ "change": "she is knocked back by a hard hit coming from the left (the side she faces): her whole upper body and head tilt back toward the right edge of the picture (the shoulders move about three pixels to the right), her head tips back so her face points up, her eyes are squeezed shut and her mouth is wide open in a wail, her arms fly out a little to the sides; the gown and the ragged skirt strips at the bottom stay exactly as they are; nothing else changes",
+ "masterAt": [
+  6,
+  0
+ ],
+ "lattice": {
+  "cell": 23.975,
+  "offset": [
+   1.47,
+   1.14
+  ],
+  "equal": 1090,
+  "cells": 1554,
+  "share": 0.7014
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1108,
+  "cellsTaken": 649,
+  "newCells": 239,
+  "cellsEmptied": 164,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1144,
+ "masterCells": 1554,
+ "masterKeptShare": 0.7362,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 12,
+  "bareCells": 5,
+  "lineCellsAdded": 7,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/banshee-hurt-take1.jpg",
+  "sha256": "105cb97e55b33827d56c127b140a6cb0f4b1c0a1f09fa6d38185efc7bd74a8e1"
+ },
+ "files": {
+  "sprite": "banshee-hurt.png",
+  "review": "banshee-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

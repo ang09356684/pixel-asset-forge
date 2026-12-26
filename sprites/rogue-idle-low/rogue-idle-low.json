@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "rogue-idle-low",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "anchor": [
+  27.0,
+  85
+ ],
+ "size": [
+  49,
+  85
+ ],
+ "cells": 2126,
+ "madeFrom": "sprites/rogue/rogue.png by requests/rogue-lean.json"
+}

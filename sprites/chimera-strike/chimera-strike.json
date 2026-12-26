@@ -1,0 +1,140 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "chimera-strike",
+ "size": [
+  99,
+  84
+ ],
+ "cells": 4171,
+ "colours": 48,
+ "palette": [
+  "#110904",
+  "#140e08",
+  "#1b120b",
+  "#23170f",
+  "#292018",
+  "#2a3613",
+  "#303e16",
+  "#33180d",
+  "#331a26",
+  "#33291f",
+  "#3c1f31",
+  "#3e3328",
+  "#463b31",
+  "#49581e",
+  "#4c1b0b",
+  "#51601f",
+  "#544433",
+  "#58200c",
+  "#5d2f46",
+  "#64310b",
+  "#68533f",
+  "#6f2712",
+  "#753f0f",
+  "#768231",
+  "#78634c",
+  "#7f445b",
+  "#7f8c37",
+  "#843817",
+  "#876f54",
+  "#8d4c15",
+  "#977c5b",
+  "#9a5b18",
+  "#9aa84d",
+  "#a62f1a",
+  "#aa8c66",
+  "#ae986e",
+  "#b16c1e",
+  "#b76043",
+  "#bf7b27",
+  "#c2a47c",
+  "#cc7450",
+  "#ce8a30",
+  "#ceb38e",
+  "#dbc09a",
+  "#e09f42",
+  "#ebb054",
+  "#f3c23f",
+  "#face77"
+ ],
+ "feet": {
+  "middle": 65.0,
+  "row": 83
+ },
+ "anchor": [
+  65.5,
+  84
+ ],
+ "change": "it is in the middle of a sweep that comes from below and goes diagonally UP and forward to the left: its forequarters lunge a very little toward the left: the lion head with its mane and horns, the goat head and the snake all move to the LEFT together, only as far as the lion's dark nose is wide, each keeping its shape, while the hips, the wing and all four legs stay where they are; its one mace arm (the arm at the front of the chest, on the viewer's left) reaches out of the chest straight forward to the left just below the lion's chin, the elbow still a little bent, so that its fist is straight below the tip of the lion's nose and right under the height of its chin, and the mace points straight forward to the LEFT from the fist, LEVEL, seen from the side with its whole handle; the whole spiked ball is in the empty space farther to the LEFT than the lion's nose, its middle half way between the height of the lion's chin and the lowest point of the mane, and it is the part of the picture that is farthest to the LEFT, farther left than now by about two thirds of its own width; this is NOT a downward smash: the empty space under the ball is higher than the ball itself, nothing hits the ground and the ground is unbroken; the ball does not cover the lion's face; the lion's mouth is as wide open as it can be; the place in front of the paws where the mace was before is now empty background; the mace keeps exactly its size, curve and design: a short one-handed iron mace, a short reddish-brown wooden handle and one big round dark-iron ball with short thick spikes at its end, exactly as long as it is now (about twenty-four pixels from the middle of its fist to the tip, NOT longer); nothing is left in the place where the mace was held before; all four legs, all four paws, the belly, the hips, the purple wing and the tail stay exactly as they are now, in exactly the same place; the beast stands on all four paws and never rears up; only the one arm at the front of the chest holds and swings the mace; none of the four legs is lifted or used as an arm; the goat head keeps its size, its closed mouth and its grey wool, and the snake keeps its S curve, its thickness and its head turned to the right; no second arm, no fifth leg, no fourth head, no second wing, no chain, no dust and no second weapon is added anywhere; it keeps facing left with the same broad golden lion face with the same amber eye, the same dark red-brown mane and the same two long dark-grey horns, the same grey goat head on the shoulder and the same green snake on the back; all four paws stay exactly where they are; nothing else changes",
+ "masterAt": [
+  17,
+  0
+ ],
+ "lattice": {
+  "cell": 18.0,
+  "offset": [
+   -0.4,
+   0.2
+  ],
+  "equal": 3702,
+  "cells": 4062,
+  "share": 0.9114
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 3702,
+  "cellsTaken": 771,
+  "newCells": 411,
+  "cellsEmptied": 305,
+  "extraGroups": []
+ },
+ "masterCellsKept": 3702,
+ "masterCells": 4062,
+ "masterKeptShare": 0.9114,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   17,
+   9,
+   4
+  ],
+  "specks": 1,
+  "bareCells": 4,
+  "lineCellsAdded": 4,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/chimera-strike-take1-onkey.png",
+  "sha256": "fded9dcbbc1f6f416f40d0adba041ed3910314b7d6904aff0bed34900a627ffe"
+ },
+ "files": {
+  "sprite": "chimera-strike.png",
+  "review": "chimera-strike-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

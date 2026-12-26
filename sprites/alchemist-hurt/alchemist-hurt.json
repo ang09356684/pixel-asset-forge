@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/alchemist-hurt_from_master.py",
+ "kind": "pose",
+ "name": "alchemist-hurt",
+ "masterAt": [
+  1,
+  0
+ ],
+ "anchor": [
+  27.0,
+  81
+ ],
+ "size": [
+  57,
+  82
+ ],
+ "cells": 2625,
+ "madeFrom": "the master: head 5, shoulders 3-4, sleeve, flask and belt 2, coat 1 to the left; eyes shut"
+}

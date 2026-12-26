@@ -1,0 +1,143 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "abyssal_dragon-raise",
+ "size": [
+  97,
+  87
+ ],
+ "cells": 4341,
+ "colours": 51,
+ "palette": [
+  "#000000",
+  "#020302",
+  "#101016",
+  "#14141c",
+  "#1c1d26",
+  "#201a2b",
+  "#242130",
+  "#282836",
+  "#2e2d3b",
+  "#342645",
+  "#343441",
+  "#3a274e",
+  "#3b314b",
+  "#3b3b64",
+  "#3c3b4a",
+  "#442a66",
+  "#44425f",
+  "#454555",
+  "#47417c",
+  "#492e78",
+  "#4e4c5c",
+  "#503760",
+  "#575669",
+  "#5e4074",
+  "#6262a2",
+  "#632276",
+  "#63637a",
+  "#656164",
+  "#6a3aa4",
+  "#6a4a83",
+  "#6f6f84",
+  "#7b44b9",
+  "#7b7c92",
+  "#806d96",
+  "#82807e",
+  "#888ea1",
+  "#8a4dc8",
+  "#908d8a",
+  "#955fbf",
+  "#989796",
+  "#a4adba",
+  "#a868de",
+  "#b726c2",
+  "#bf7de8",
+  "#c6ba96",
+  "#d28af0",
+  "#d8ceb1",
+  "#dc9af3",
+  "#f1baff",
+  "#f6c2ff",
+  "#fe85fe"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 85
+ },
+ "anchor": [
+  30.5,
+  86
+ ],
+ "change": "it breathes in deeply before a breath attack: the neck bends back into a tighter S curve and draws the whole head back and slightly up, so that the nose is about four pixels further to the RIGHT and the whole head about three pixels HIGHER than now, the nose pointing a little upward; the mouth stays CLOSED; the chest swells forward by about one pixel, and the violet belly plates on the neck and the chest are painted one clear step BRIGHTER than now, in light violet and lavender, with the same dark lines between them; the horns do not touch the wing; the wings stay exactly as they are now, in exactly the same place; the place where the head was before is now empty background; all four legs, all four feet, the belly, the hip, the hind thigh and the whole tail with its forked end stay exactly as they are now, in exactly the same place; the head keeps exactly its size, and both horns keep exactly their length and their curve and move together with the head; no third horn, no extra spike, no second pair of wings and no rider is added anywhere; it keeps facing left with the same long wedge-shaped head, the same two dark horns, the same bright violet-pink eye and the same two small cream-white fangs; there is no fire, no flame, no smoke, no spark, no orb, no light ray, no glow around the body and no particles anywhere, also not in the mouth; its feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "lattice": {
+  "cell": 18.0,
+  "offset": [
+   -0.35,
+   0.1
+  ],
+  "equal": 3687,
+  "cells": 4333,
+  "share": 0.8509
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 3702,
+  "cellsTaken": 780,
+  "newCells": 163,
+  "cellsEmptied": 156,
+  "extraGroups": []
+ },
+ "masterCellsKept": 3716,
+ "masterCells": 4333,
+ "masterKeptShare": 0.8576,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 0,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/abyssal_dragon-raise-take1-onkey.png",
+  "sha256": "4e0acf8263972459b2ec81fa9af4ea4bf4d134be1afbd725ad073b7d06001bd6"
+ },
+ "files": {
+  "sprite": "abyssal_dragon-raise.png",
+  "review": "abyssal_dragon-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

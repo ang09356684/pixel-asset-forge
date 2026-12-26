@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/martial_artist-fix_attack.py",
+ "kind": "pose",
+ "name": "martial_artist-fist-hook",
+ "masterAt": [
+  -18,
+  -2
+ ],
+ "anchor": [
+  6.5,
+  81
+ ],
+ "size": [
+  55,
+  81
+ ],
+ "cells": 2367,
+ "madeFrom": "hook, take 1, brown soles"
+}

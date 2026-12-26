@@ -1,0 +1,30 @@
+{
+  "name": "death_knight",
+  "subject": "a death knight riding a black armoured war horse, the rider and the whole horse, full body",
+  "identity": "the rider is a heavy knight whose head is completely enclosed in a black iron great helm: a flat visor with a few narrow vertical breathing slots below and ONE narrow horizontal eye slit in which two bright violet eyes can be seen, no face, no skin and no bone visible; on top of the helm a crown of a few TALL, thin, straight black iron spikes like short antlers, the two outer ones the tallest; black plate armour with thin pale steel edges, one big round pauldron with three short upright spikes on the shoulder nearer to the viewer, a small bone-white skull ornament on the elbow of the arm nearer to the viewer, plate gauntlets, polished pale steel leg armour with a round knee guard, his boot in the stirrup; a torn dark plum-purple cape hanging from his shoulders behind him; the horse is a stocky coal-black war horse in armour, with a short body, a thick arched neck held upright and a short black mane; it wears an ornate pale steel face plate (chamfron) with gold trim over its forehead and around its violet eyes, gold-coloured chain reins, a broad black steel chest plate band with a pale steel rim and rivets, and on the front of that band ONE BIG bone-white human skull; a black steel armour plate with a pale rim covers its hindquarters behind the saddle, and a long ragged dark plum-purple cloth hangs under the chest band and along its belly down to its knees; plain black legs with no leg armour, dark bronze-brown hooves, a black tail hanging straight down; the weapon is one BROAD heavy single-edged greatsword like a long cleaver: a wide, straight blade of dark steel with a dull violet tint, a pale steel cutting edge, and an end that is cut off at a SLANT instead of tapering to a needle point, a small straight bronze crossguard with round ends and a dark grip with a round bronze pommel",
+  "pose": "the horse stands still and square with all four hooves flat on the ground, its head up and looking left, its legs straight under its body; the rider sits upright in the saddle; his sword hand (the arm on the viewer's left, reaching forward over the horse's neck) is held in front of his chest at the height of the horse's ears and holds the greatsword upright, the broad blade rising almost straight up in the empty gap between the horse's ears and his helm, not covering his helm, with the end of the blade a little LOWER than the top of the crown spikes; the blade is about as long as the distance from his waist to his eye slit; his other hand (on the viewer's right) holds the reins low at the front of the saddle; the cape and the tail hang down close to the horse's back and hind legs and do not stream out; the whole group is compact and clearly TALLER than it is wide (about three quarters as wide as it is tall), and the highest point of the picture is the tip of a crown spike",
+  "recap": "death knight in black plate armour with a closed black iron great helm, two bright violet eyes in the eye slit, a crown of tall thin black spikes, a torn plum-purple cape and one broad single-edged greatsword with a violet-tinted blade, a slanted end and a bronze crossguard, sitting on a coal-black armoured war horse with a steel face plate, gold chain reins and one big white skull on its chest band",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/death_knight-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact rider and horse (enlarged, so it looks blocky; only its raised sword arm is in a different pose from the one described below)",
+    "copy": "closed helm, violet eyes, crown spikes, armour, cape, the design of the broad sword, horse, face plate, chest band with the big skull, chain reins, ragged cloth, colours and the proportions of rider and horse"
+  },
+  "opaque_parts": "the crown spikes, the sword, the torn cape edges, the ragged cloth, the mane and the tail",
+  "extra_bans": [
+    "bare skull face, open face or skin on the rider",
+    "glow, aura or light rays, also not on the blade or the eyes",
+    "flames, mist or sparks",
+    "motion trail or slash effect",
+    "second weapon, shield or lance",
+    "rearing, trotting or galloping horse, no lifted hoof",
+    "ground, grass or base under the hooves",
+    "blood",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/skeleton_knight-fix_poses.py",
+ "kind": "pose",
+ "name": "skeleton_knight-raise",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  35.5,
+  78
+ ],
+ "size": [
+  64,
+  78
+ ],
+ "cells": 2490,
+ "madeFrom": "the master and art/pixel/skeleton_knight-windup-g1"
+}

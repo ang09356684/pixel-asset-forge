@@ -1,0 +1,135 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "naga_idle",
+ "frames": {
+  "path": "frames/naga-idle-prog",
+  "sha256": "4a6538bc39a0371f9652d86f8f0c56626c5e3ea608dc64958caa692174b94bc3"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  1,
+  66,
+  89
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 13,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0007,
+  0.1365,
+  0.0007,
+  0.0014,
+  0.0007,
+  0.1365
+ ],
+ "clipDrift": [
+  0.0,
+  0.1362,
+  0.0,
+  0.0007,
+  0.0,
+  0.1362
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2881,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 1,
+   "cells": 2849,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2881,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2881,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2881,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 1,
+   "cells": 2849,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  700,
+  640,
+  480,
+  120,
+  140,
+  680
+ ],
+ "totalMs": 2760,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  65,
+  88
+ ],
+ "anchor": [
+  35.0,
+  87.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1436,
+  1436,
+  3,
+  3,
+  1436,
+  1436
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

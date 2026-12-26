@@ -1,0 +1,23 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/shaman-fix_poses.py",
+ "kind": "pose",
+ "name": "shaman-hurt",
+ "masterAt": [
+  -1,
+  0
+ ],
+ "anchor": [
+  34.0,
+  76
+ ],
+ "size": [
+  57,
+  76
+ ],
+ "cells": 2344,
+ "handFix": {
+  "script": "requests/shaman-fix_poses.py",
+  "what": "made from the master: sheared to the right (horns 7, head 5-6, chest 2-4), eye out"
+ }
+}

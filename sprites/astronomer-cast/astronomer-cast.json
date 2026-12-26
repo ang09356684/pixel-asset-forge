@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/assassin-astronomer-fix_attack.py",
+ "kind": "pose",
+ "name": "astronomer-cast",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  30,
+  84
+ ],
+ "size": [
+  62,
+  84
+ ],
+ "cells": 2700,
+ "madeFrom": "read picture"
+}

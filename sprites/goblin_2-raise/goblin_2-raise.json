@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/goblin_2-fix_poses.py",
+ "kind": "pose",
+ "name": "goblin_2-raise",
+ "masterAt": [
+  -4,
+  8
+ ],
+ "anchor": [
+  41.5,
+  84
+ ],
+ "size": [
+  67,
+  85
+ ],
+ "cells": 3034,
+ "madeFrom": "art/pixel/goblin_2-raise-g1, sword cut shorter: 5 cuts"
+}

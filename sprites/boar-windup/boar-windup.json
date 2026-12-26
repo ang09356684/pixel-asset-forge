@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "boar-windup",
+ "size": [
+  63,
+  78
+ ],
+ "cells": 2902,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#010100",
+  "#060403",
+  "#140c09",
+  "#1c110d",
+  "#271611",
+  "#311d16",
+  "#322b28",
+  "#3d1310",
+  "#402519",
+  "#463732",
+  "#4d2d1d",
+  "#501712",
+  "#514843",
+  "#5b3622",
+  "#611e15",
+  "#654f42",
+  "#663f29",
+  "#665958",
+  "#702218",
+  "#726050",
+  "#74462c",
+  "#786f6c",
+  "#804f33",
+  "#862b1e",
+  "#867872",
+  "#8c5939",
+  "#948a82",
+  "#9e6542",
+  "#9f3a2b",
+  "#a08264",
+  "#a49a94",
+  "#ad734c",
+  "#b04332",
+  "#b08f74",
+  "#b67c54",
+  "#b9a48c",
+  "#bfb4ac",
+  "#c4885e",
+  "#c85848",
+  "#cd9469",
+  "#d1c2ac",
+  "#dbd1c4",
+  "#dc2e12",
+  "#dca57a",
+  "#e4836b",
+  "#e6dcca",
+  "#eabe96",
+  "#f4a241"
+ ],
+ "feet": {
+  "middle": 32.5,
+  "row": 76
+ },
+ "anchor": [
+  33.0,
+  77
+ ],
+ "change": "he has pulled his cleaver back to his rear side, ready for one long LEVEL cut at the height of the belt: his upper body turns and leans BACK a little, so that his whole head moves from where it is now about 2 squares to the RIGHT; his forward arm (the arm on the viewer's left, the one that holds the cleaver) lies bent ACROSS THE FRONT OF HIS BELLY, on the side toward the viewer, painted ON TOP of the belly and the belt: the elbow is to the left of the skull buckle, the forearm with its dark-iron bracer goes from there to the RIGHT, nearly level, and covers the buckle, and the fist moves from where it is now about 24 squares to the RIGHT, at the same height as now, so that it is in front of the ragged hide on his rear hip; the cleaver points BACK from the fist, to the RIGHT, nearly level and a very little downward, in front of his rear thigh, seen from the side with its whole blade, its saw teeth pointing down; its front end is only about 3 squares farther to the right than the rightmost part of the figure is now, never farther; the whole cleaver is LOWER than both his elbows and lower than his belly: it is NOT raised, NOT over his head and NOT over his shoulder, and there is NOTHING above his mane; his other arm (on the viewer's right) moves out of the way: its elbow is pushed back and that fist is a little higher than now, behind the cleaver; he keeps looking left, with the teeth clenched; the place in front of his front knee where the cleaver was before is now empty background; the cleaver does not grow: from the crossguard to its front end it is exactly as long as it is now, about 21 squares, never longer; the cleaver keeps exactly its size, curve and design: a broad, nearly straight, dull grey-brown iron blade whose front end is cut off at a slant with one pale-steel edge, the upper corner farthest forward, a smooth upper edge, irregular saw teeth only along the lower edge, one orange-red rust spot, a small dark crossguard and a short brown grip, exactly as long as it is now (about twenty-two pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the cleaver was held before; the spiked pauldron stays only on his rear shoulder (on the viewer's right), the same size; the belt with its white skull buckle, the torn dark red cloth, the ragged hide, both legs and both bare feet stay exactly as they are now, in exactly the same place; the cleaver is NEVER lifted above his chest: in the whole attack it stays between his chest and his knees; no second weapon, no shield, no cape and no extra armour is added anywhere, and nothing is added on his front shoulder; he keeps facing left with the same boar head with the same red-pink nose disc, the same two white tusks, the same red eye and the same dark mane of bristles; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  -14,
+  0
+ ],
+ "lattice": {
+  "cell": 10.0,
+  "offset": [
+   0.5,
+   0.5
+  ],
+  "equal": 1696,
+  "cells": 3025,
+  "share": 0.5607
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1729,
+  "cellsTaken": 1544,
+  "newCells": 276,
+  "cellsEmptied": 406,
+  "extraGroups": [
+   {
+    "cells": 303,
+    "emptied": 2,
+    "box": [
+     47,
+     25,
+     77,
+     59
+    ]
+   },
+   {
+    "cells": 11,
+    "emptied": 0,
+    "box": [
+     55,
+     69,
+     58,
+     75
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1760,
+ "masterCells": 3025,
+ "masterKeptShare": 0.5818,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 1
+  },
+  "keyTinted": 1,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 3,
+  "bareCells": 9,
+  "lineCellsAdded": 10,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/boar-windup-take1-onkey.png",
+  "sha256": "55b4152e89f12139c36f0f96e0b758a5f8080d4db8d7e23741eddb141aea75d4"
+ },
+ "files": {
+  "sprite": "boar-windup.png",
+  "review": "boar-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "fixed": {
+  "tool": "requests/boar-fix_poses.py",
+  "from": "art/pixel/boar-windup-g1/boar-windup.png",
+  "bladeColumnsTakenOut": [
+   43,
+   52
+  ]
+ }
+}

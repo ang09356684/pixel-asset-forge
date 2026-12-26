@@ -1,0 +1,176 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "skeleton_knight",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 78,
+ "master": {
+  "path": "sprites/skeleton_knight/skeleton_knight.png",
+  "size": [
+   64,
+   78
+  ],
+  "anchor": [
+   35.5,
+   78.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    79,
+    78
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    120,
+    250,
+    100,
+    150,
+    90
+   ],
+   "anchor": [
+    50.5,
+    78.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 430,
+     "frame": 3
+    }
+   ],
+   "source": "sets/skeleton_knight-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    64,
+    78
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    35.5,
+    78.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/skeleton_knight-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    64,
+    78
+   ],
+   "columns": 2,
+   "frames": 2,
+   "durationsMs": [
+    720,
+    650
+   ],
+   "anchor": [
+    35.5,
+    78.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/skeleton_knight-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    65,
+    78
+   ],
+   "columns": 8,
+   "frames": 14,
+   "durationsMs": [
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    84,
+    80,
+    112
+   ],
+   "anchor": [
+    35.5,
+    78.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/skeleton_knight-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   52
+  ],
+  "reach": 50.5,
+  "bladeTips": {
+   "1": [
+    16,
+    54
+   ],
+   "2": [
+    17,
+    50
+   ],
+   "3": [
+    1,
+    51
+   ],
+   "4": [
+    12,
+    61
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 43.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/skeleton_knight-px"
+}

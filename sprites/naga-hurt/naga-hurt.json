@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/naga-bend.py",
+ "kind": "pose",
+ "name": "naga-hurt",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  34.0,
+  86
+ ],
+ "size": [
+  63,
+  86
+ ],
+ "cells": 2884,
+ "madeFrom": "head 6-4, chest 4-3, waist 2-1 to the right; eye shut"
+}

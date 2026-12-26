@@ -1,0 +1,20 @@
+{
+ "scene": "graveyard",
+ "raw": "backgrounds/scenes/graveyard/raw/graveyard-t01.jpg",
+ "cell": 11,
+ "classes": {"near": "#121a27", "mid": "#212f49", "hill": "#354869", "sky": "#384f78", "sky2": "#405c84", "sky3": "#48688f", "sky4": "#527298", "cloud": "#8aa5c0", "moon": "#d9ddcc"},
+ "regions": [
+  [[1408, 250, 1545, 335], "cloud,sky,sky2,sky3,sky4", "moon"],
+  [[1290, 255, 1408, 255, 1408, 330, 1300, 330, 1370, 294], "cloud", "sky2"],
+  [[150, 250, 700, 792], "near", "drop"],
+  [[3360, 270, 3820, 792], "near", "tree"],
+  [[1572, 588, 1597, 616, 1610, 760, 1624, 762, 1624, 792, 1520, 792, 1520, 756, 1536, 754, 1547, 616], "*", "near"]
+ ],
+ "layers": {
+  "background": {"classes": ["hill", "sky", "sky2", "sky3", "sky4", "cloud", "moon"], "solid": "hill", "move": {"moon": [4, -12, "sky"]}, "things": ["hill"], "round": {"moon": {"steps": [["#a89f8b", 0.2, 1.0], ["#918978", 0.38, 1.2]], "spots": [[0.12, -0.3, 0.36, 0.24], [-0.42, 0.12, 0.2, 0.3], [0.2, 0.42, 0.16, 0.12]]}}, "skyClasses": ["sky", "sky2", "sky3", "sky4"], "sky": [[0, "#30315c"], [17, "#393a6b"], [29, "#43457a"], [37, "#4e5189"]]},
+  "middleground": {"classes": ["mid", "tree"], "solid": "mid", "things": ["mid", "tree"], "lowest": 735, "narrow": 420, "behind": ["hill", "sky", "sky2", "sky3", "sky4", "cloud", "moon"], "boost": {"tree": 1.5, "mid": 1.4}, "rim": [1, "#4c4870", 20, 66]},
+  "foreground": {"classes": ["near"], "boost": {"near": 1.7}, "rim": [1, "#85819f", 48, 71], "ground": "#363049", "ground2": "#433c58", "edge": [71, "#5a5474"], "seed": 5}
+ },
+ "colours": {"near": "#5c5876", "mid": "#2e2a48", "tree": "#2e2a48", "hill": "#433e63", "cloud": "#676b9c", "moon": "#c4bb9f"},
+ "mist": [[20, 77, 110, 5, "#40394f"], [176, 80, 90, 4, "#40394f"], [110, 74, 70, 3, "#40394f"], [262, 75, 60, 3, "#40394f"]]
+}

@@ -1,0 +1,87 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "dark_lord_idle",
+ "frames": {
+  "path": "frames/dark_lord-idle-prog",
+  "sha256": "602a24b60ed43d47d1b2fe47ccc8d6198495900813f5ca0d7c8daa1d617a725a"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  1,
+  73,
+  78
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0008,
+  0.0477
+ ],
+ "clipDrift": [
+  0.0,
+  0.0465
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2540,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 3,
+   "cells": 2524,
+   "videoFrame": 1
+  }
+ ],
+ "durationsMs": [
+  700,
+  650
+ ],
+ "totalMs": 1350,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  72,
+  77
+ ],
+ "anchor": [
+  40.0,
+  76.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1915,
+  1915
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

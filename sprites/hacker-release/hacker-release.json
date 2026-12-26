@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/hacker-fix_attack.py",
+ "kind": "pose",
+ "name": "hacker-release",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  26.0,
+  86
+ ],
+ "size": [
+  66,
+  86
+ ],
+ "cells": 2719,
+ "madeFrom": "from cast: laptop and forearms two forward, body one"
+}

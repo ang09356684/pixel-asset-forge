@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "ballista_engineer",
+ "size": [
+  60,
+  83
+ ],
+ "cells": 2523,
+ "colours": 48,
+ "palette": [
+  "#1e130f",
+  "#1f1c24",
+  "#324558",
+  "#342521",
+  "#3b3534",
+  "#3e2b23",
+  "#4a667e",
+  "#4d3228",
+  "#4d6981",
+  "#544b44",
+  "#5a3a2c",
+  "#664130",
+  "#6c665e",
+  "#746b62",
+  "#766051",
+  "#7a5038",
+  "#7a7c83",
+  "#83573b",
+  "#878c94",
+  "#8e503e",
+  "#917965",
+  "#9a6a3c",
+  "#9ea4ac",
+  "#9f856e",
+  "#a67842",
+  "#ae724d",
+  "#b18246",
+  "#b6bac0",
+  "#bba589",
+  "#c0924e",
+  "#c17a59",
+  "#c5cdd1",
+  "#c88462",
+  "#c8ae8e",
+  "#cfd3d7",
+  "#d0a45a",
+  "#d6bca2",
+  "#d7966f",
+  "#daae62",
+  "#e1e8e9",
+  "#e3a479",
+  "#ead7a7",
+  "#edc774",
+  "#eff4f5",
+  "#f1e5ca",
+  "#f8cc9c",
+  "#fae6a6",
+  "#fefcf8"
+ ],
+ "feet": {
+  "middle": 10.0,
+  "row": 81
+ },
+ "anchor": [
+  22.0,
+  82
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2339,
+   "cells": 2339,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 16870,
+   "flatUnshifted": 16870,
+   "cells": 16896
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 3,
+   "bareCells": 206,
+   "lineCellsAdded": 227,
+   "closed": true,
+   "offset": [
+    1,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 82,
+ "masterHeightRows": 80,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/ballista_engineer-redraw-take2-onkey.png",
+  "sha256": "121f507fec611a85c430bbb2c576c0186de0d32cac9ef69d7c06767cf0bc32e7"
+ },
+ "files": {
+  "sprite": "ballista_engineer.png",
+  "how": "ballista_engineer-how.png",
+  "review": "ballista_engineer-review.png",
+  "grounds": "ballista_engineer-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   56,
+   82
+  ],
+  "colours": 26,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 82,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  10.5,
+  82
+ ],
+ "anchorNote": "pose-local: forge read only the rear foot; set by hand midway between the two boots (2026-12-24). Rebuilding the master overwrites this: set it again."
+}

@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "skeleton_soldier_1",
+ "size": [
+  70,
+  72
+ ],
+ "cells": 2026,
+ "colours": 48,
+ "palette": [
+  "#0e0b09",
+  "#120d07",
+  "#1c1410",
+  "#221813",
+  "#2e2625",
+  "#343a41",
+  "#371b1c",
+  "#372c29",
+  "#3d302c",
+  "#3f4c55",
+  "#473832",
+  "#4a1e1c",
+  "#4c5760",
+  "#522727",
+  "#533924",
+  "#56463d",
+  "#576068",
+  "#5e4e44",
+  "#60241e",
+  "#62452a",
+  "#67574e",
+  "#6d5032",
+  "#706860",
+  "#727c84",
+  "#782a24",
+  "#785836",
+  "#83623e",
+  "#847164",
+  "#862f27",
+  "#8e7048",
+  "#927f6e",
+  "#96362a",
+  "#997a50",
+  "#9c8875",
+  "#a69581",
+  "#a88a5c",
+  "#b69768",
+  "#ba4e3a",
+  "#bb9f71",
+  "#bfac91",
+  "#c65640",
+  "#c7a878",
+  "#d0c0a0",
+  "#d4b886",
+  "#d5d0c0",
+  "#e4cc9a",
+  "#ead3a2",
+  "#fcecbe"
+ ],
+ "feet": {
+  "middle": 39.5,
+  "row": 71
+ },
+ "anchor": [
+  39.5,
+  72
+ ],
+ "key": "green",
+ "howZoom": 13,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.025,
+   13.025
+  ],
+  "lattice": {
+   "cell": 13.025,
+   "offset": [
+    -1.06,
+    -2.0
+   ],
+   "equal": 2121,
+   "cells": 2121,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    -2.5,
+    0.0
+   ],
+   "flat": 15225,
+   "flatUnshifted": 14962,
+   "cells": 15232
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    18,
+    13,
+    7
+   ],
+   "specks": 11,
+   "bareCells": 17,
+   "lineCellsAdded": 19,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 72,
+ "masterHeightRows": 72,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/skeleton_soldier_1-redraw-take1-onkey.png",
+  "sha256": "29c6a745d1519fa746c5d1d725844a2a13b0a284ec714d9b19b16838639acc8d"
+ },
+ "files": {
+  "sprite": "skeleton_soldier_1.png",
+  "how": "skeleton_soldier_1-how.png",
+  "review": "skeleton_soldier_1-review.png",
+  "grounds": "skeleton_soldier_1-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   69,
+   72
+  ],
+  "colours": 24,
+  "targetHeight": 72,
+  "heightAsked": 72,
+  "heightMade": 72,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  40.0,
+  72
+ ],
+ "anchorNote": "set by requests/skeleton_soldier_1-anchor.py: midway between the two feet (the reader takes the rear one)"
+}

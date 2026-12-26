@@ -1,0 +1,125 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "abyssal_dragon_hurt",
+ "frames": {
+  "path": "frames/abyssal_dragon-hurt-final",
+  "sha256": "273034320c25043ad70bbb45e6f16f007683f100701ee8d1d3af0c7bc887e5d4"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  9,
+  11,
+  108,
+  101
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 17,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0012,
+  0.3623,
+  0.4937,
+  0.3623,
+  0.0012
+ ],
+ "clipDrift": [
+  0.0,
+  0.3619,
+  0.4934,
+  0.3619,
+  0.0
+ ],
+ "warnings": [
+  "the drawings differ from the sprite on 24 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 49): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 4338,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 1,
+   "cells": 4339,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 3,
+   "cells": 4339,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 1,
+   "cells": 4339,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 4338,
+   "videoFrame": 4
+  }
+ ],
+ "durationsMs": [
+  40,
+  70,
+  150,
+  80,
+  80
+ ],
+ "totalMs": 420,
+ "loopPolicy": "oneshot",
+ "events": [],
+ "frameSize": [
+  99,
+  90
+ ],
+ "anchor": [
+  31.5,
+  88.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  2443,
+  2382,
+  2382,
+  2443,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

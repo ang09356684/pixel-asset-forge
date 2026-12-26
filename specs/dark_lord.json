@@ -1,0 +1,220 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "dark_lord",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": false,
+ "subject": "a dark lord in blackened spiked plate armour with a horned closed helmet, a torn dark-red cape and one short curved sabre",
+ "design": {
+  "spec": "art/specs/dark_lord.json",
+  "ref": "art/refs/dark_lord-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 76,
+  "beside": "sprites/skeleton_soldier_2/skeleton_soldier_2.png",
+  "take": 1
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d",
+   "ms": [
+    700,
+    650
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "26,18,14,5"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "windup",
+     "ms": 260
+    },
+    {
+     "pose": "strike",
+     "ms": 120,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 170
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ],
+   "jumpOk": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "26,18,14,5"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ],
+   "jumpOk": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  }
+ },
+ "game": {
+  "style": "wave",
+  "ramp": "blood",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same closed horned helmet, the same visor and the same small red eye",
+  "weapon": {
+   "noun": "sabre",
+   "design": "one short broad curved single-edged sabre with a dark steel blade, a pale steel edge, a thin dark-red line along the middle of the blade and a small spiked dark-iron crossguard",
+   "lengthCells": 26,
+   "lengthFrom": "the crossguard",
+   "heldIn": "his forward hand (the hand on the viewer's left)",
+   "stillClause": "the sabre stays in his forward hand (on the viewer's left) in front of his belt, pointing forward and up toward the upper left exactly as it is held now, exactly as long and exactly the same design"
+  },
+  "keep": [
+   "his helmet keeps exactly its shape and size, with the same two horns, the same closed visor and the same small red eye, and no part of it opens",
+   "his legs, knee guards, boots, armour skirt, the cloth panel in front and the torn cape stay exactly as they are now, in exactly the same place",
+   "his rear arm (on the viewer's right) with its empty gauntlet and the spiked pauldron keep their design and stay beside his body"
+  ],
+  "noAdded": "no second sabre and no extra armour is added anywhere",
+  "noEffects": "there is no slash trail, no crescent, no glow, no light, no sparks and no smoke anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：舉刀",
+   "room": "14,10,12,4",
+   "motion": "he begins a big sabre slash: his forward arm (the arm on the viewer's left) bends and lifts the sabre, so that his sword hand is in front of his chin, about five pixels to the left of his visor, and the sabre points straight up from his fist, with a clear empty gap between the blade and the helmet and its front horn, the tip of the blade at most six pixels higher than the tip of the front horn; the place in front of his chest where the sabre was held before is now empty background",
+   "take": 1,
+   "trim": {
+    "guard": [
+     5,
+     31
+    ],
+    "tip": [
+     6,
+     0
+    ],
+    "shift": [
+     0,
+     4
+    ],
+    "keepTip": 9,
+    "width": 7,
+    "review": "review/dark_lord-trim/raise.png"
+   }
+  },
+  "windup": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：往後蓄力",
+   "room": "12,17,14,3",
+   "motion": "he pulls his sabre back for a big slash: his forward arm (the arm on the viewer's left) is raised with the elbow bent, so that his sword hand is in front of and just above the brow of his helmet, and the sabre points BACKWARD over his head toward the right edge of the picture, rising only a little (about 25 degrees above level), so that the whole blade passes ABOVE both horns with a clear empty gap between the blade and the tips of the horns, and the tip of the blade is above his rear shoulder, at most twelve pixels higher than the tip of the front horn; his helmet and upper body duck and lean back a little toward the right; the place in front of his chest where the sabre was held before is now empty background",
+   "given": true,
+   "take": 1
+  },
+  "strike": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：揮出＝hit（放刀氣）",
+   "room": "24,8,3,4",
+   "motion": "he is in the middle of a fast slash toward the left with his forward arm (the arm on the viewer's left) kept CLOSE to his body: the elbow is strongly bent and stays beside his chest, and his fist is right under the chin of his helmet, directly below the front edge of the visor and NOT in front of it, so that almost no forearm is seen; from that fist the sabre points straight forward to the left, LEVEL, at the height of his scarf, so that the crossguard is about three pixels in front of the visor and the tip of the blade is the point of the whole figure that is farthest to the left; the place in front of his chest where the sabre was held before is now empty background",
+   "take": 1,
+   "tip": [
+    0,
+    25
+   ],
+   "round": 2,
+   "given": true
+  },
+  "follow": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：收勢（刀往下揮完）",
+   "room": "18,9,8,6",
+   "motion": "he has just finished a fast downward slash toward the left: his forward arm (the arm on the viewer's left) is stretched forward and down toward the lower left, so that his fist is at the height of his belt, about eight pixels in front of it, and the sabre points DOWN and forward toward the lower left in the empty space in front of his knee, not covering his leg, its tip a little higher than the soles of his boots; his upper body leans forward a little toward the left; the place in front of his chest where the sabre was held before is now empty background",
+   "take": 1
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕",
+   "room": "10,11,16,4",
+   "motion": "he is pushed back a little by a hit coming from the left (the side he faces): his upper body straightens a little and leans back, so that his helmet is about six pixels further to the RIGHT and two pixels higher than it is now, tipped back a little so that the visor points straight to the left instead of down to the left, and his scarf, chest, shoulders and spiked pauldron are about four pixels further to the right than now; it is the same helmet in the same side view, with the pointed brow toward the left edge and both horns sweeping backward as now, and neither his helmet nor his chest turns toward the viewer; his hips and knees stay where they are",
+   "round": 3,
+   "take": 1
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重",
+   "room": "9,13,18,3",
+   "motion": "he is knocked back by a hard hit coming from the left (the side he faces): his whole upper body and his helmet tilt back toward the right edge of the picture (his shoulders move about four pixels to the right), the helmet tips back so that its visor faces up toward the upper left, and his sword arm is pulled a little straighter; his knees stay bent",
+   "take": 1,
+   "given": true
+  }
+ }
+}

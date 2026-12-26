@@ -1,0 +1,87 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "undead_knight_idle",
+ "frames": {
+  "path": "frames/undead_knight-idle-prog",
+  "sha256": "75b419cf9625b176add867dd2fdbd1e1aba90e952f9e5075a066680d77c656ea"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  1,
+  64,
+  87
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 7,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0011,
+  0.0378
+ ],
+ "clipDrift": [
+  0.0,
+  0.0368
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2857,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 0,
+   "cells": 2841,
+   "videoFrame": 1
+  }
+ ],
+ "durationsMs": [
+  700,
+  650
+ ],
+ "totalMs": 1350,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  63,
+  86
+ ],
+ "anchor": [
+  34.5,
+  84.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1893,
+  1893
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

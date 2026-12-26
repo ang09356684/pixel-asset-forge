@@ -1,0 +1,24 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/lich-fix_poses.py",
+ "kind": "pose",
+ "name": "lich-raise",
+ "masterAt": [
+  5,
+  0
+ ],
+ "anchor": [
+  28.0,
+  76
+ ],
+ "size": [
+  52,
+  76
+ ],
+ "cells": 2175,
+ "colours": 29,
+ "handFix": {
+  "script": "requests/lich-fix_poses.py",
+  "what": "the master's hand turned a quarter, sleeve set by hand; body from the master"
+ }
+}

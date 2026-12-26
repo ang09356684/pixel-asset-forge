@@ -1,0 +1,141 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "zombie-raise",
+ "size": [
+  60,
+  71
+ ],
+ "cells": 1855,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#020100",
+  "#171511",
+  "#1a1814",
+  "#1e1b16",
+  "#282520",
+  "#2b1914",
+  "#2f2b23",
+  "#352e27",
+  "#373227",
+  "#3c362a",
+  "#401e16",
+  "#423c2e",
+  "#472419",
+  "#484132",
+  "#4e4636",
+  "#51291f",
+  "#564e3a",
+  "#5f3426",
+  "#5f5640",
+  "#671d0e",
+  "#693a29",
+  "#695549",
+  "#695f47",
+  "#6e4030",
+  "#72664c",
+  "#796d53",
+  "#7a5645",
+  "#7d4b3b",
+  "#807458",
+  "#84614f",
+  "#875743",
+  "#884a33",
+  "#897c60",
+  "#908265",
+  "#91745b",
+  "#97896a",
+  "#9d8f72",
+  "#a69979",
+  "#a7240c",
+  "#b1a584",
+  "#b8ad8b",
+  "#bdb392",
+  "#c2a476",
+  "#cac0a3",
+  "#dcd2b0",
+  "#ddc094",
+  "#e3daba",
+  "#fd661e"
+ ],
+ "feet": {
+  "middle": 53.5,
+  "row": 70
+ },
+ "anchor": [
+  54.0,
+  71
+ ],
+ "change": "he notices someone in front of him and gropes for them with ONE hand: his forward arm (the arm on the viewer's left) is RAISED in front of him with the elbow bent, the elbow in front of his chest below his chin and the forearm pointing up and forward to the left, so that the open hand is in the empty space to the left of his nose, at the height of his nose and his mouth, no higher than his eyes; there is an empty gap between the hand and his face, as wide as his hand; the wrist is bent and the long fingers hang forward, spread apart with empty gaps between them; the arms do not grow: the forward arm (on the viewer's left) is, from the shoulder to the fingertips, only a little longer than his head is high from the chin to the top of the bald head; his other arm (on the viewer's right) with its hand stays exactly where it is now; his head, his body, his hips and both legs do not move; the place in front of his front knee where the forward hand was before is now empty; both hands stay empty, with four long separate fingers and a thumb on each; the rope belt, the ragged kilt, both legs and both bare feet stay exactly as they are now, in exactly the same place; the head keeps exactly its size and its hair does not stream out; no weapon, no knife, no third arm, no extra hand, no cloth and no chain is added anywhere; he keeps facing left with the same bald forehead, the same long stringy dark grey hair, the same orange-red eyes in black sockets and the same open mouth with crooked teeth; there is no trail, no smear, no slime, no blood splash, no dust, no glow and no particles anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  15,
+  0
+ ],
+ "lattice": {
+  "cell": 24.0,
+  "offset": [
+   0.2,
+   -0.2
+  ],
+  "equal": 1625,
+  "cells": 1788,
+  "share": 0.9088
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1629,
+  "cellsTaken": 355,
+  "newCells": 196,
+  "cellsEmptied": 130,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1629,
+ "masterCells": 1788,
+ "masterKeptShare": 0.9111,
+ "newColours": 5,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   2,
+   1,
+   0
+  ],
+  "specks": 1,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/zombie-raise-take1-onkey.png",
+  "sha256": "5bf346840803ecd33e70823c115f1895c9f89722a19f242ecba5ec08a5622996"
+ },
+ "files": {
+  "sprite": "zombie-raise.png",
+  "review": "zombie-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

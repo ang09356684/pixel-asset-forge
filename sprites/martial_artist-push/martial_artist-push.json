@@ -1,0 +1,171 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "martial_artist-push",
+ "size": [
+  77,
+  75
+ ],
+ "cells": 2413,
+ "colours": 45,
+ "palette": [
+  "#174044",
+  "#1e130f",
+  "#1f6c6c",
+  "#227d76",
+  "#235a5f",
+  "#244a51",
+  "#245057",
+  "#24857b",
+  "#3f231d",
+  "#512e20",
+  "#5d3721",
+  "#5d7969",
+  "#673d23",
+  "#78452b",
+  "#80492c",
+  "#805c3c",
+  "#8b653d",
+  "#8f7356",
+  "#90693f",
+  "#967b5e",
+  "#985a36",
+  "#9a6f40",
+  "#9d8266",
+  "#a95c3f",
+  "#b88f56",
+  "#b97c2a",
+  "#bb945c",
+  "#bba484",
+  "#bc7548",
+  "#c6882c",
+  "#cab694",
+  "#cf7a16",
+  "#d4972f",
+  "#d68560",
+  "#da8e68",
+  "#ddba86",
+  "#dea434",
+  "#deccaa",
+  "#dfe6ef",
+  "#e7a074",
+  "#eebc43",
+  "#f4c751",
+  "#f8efd3",
+  "#fed09b",
+  "#fffdf8"
+ ],
+ "feet": {
+  "middle": 31.0,
+  "row": 74
+ },
+ "anchor": [
+  26.5,
+  75
+ ],
+ "change": "He throws his WHOLE body forward into one great PALM PUSH with his REAR arm (the arm whose fist is at the waist on the first figure). It is a very long, low lunge: the front foot (on the viewer's right) is flat on the ground and the front knee is bent deeply right above it; the rear leg (on the viewer's left) is stretched out completely STRAIGHT behind him, and the rear foot is about 48 squares behind the front foot, with its toes on the ground. His hips are about 10 squares lower than on the first figure and nearer to the front foot. His upper body leans FORWARD to the right, about 26 degrees from upright, so that the rear leg, the back and the head form one long slanting line. His hips and shoulders have turned round: the shoulder of the rear arm has come to the FRONT and points to the right, and a part of his back in the teal-green jacket is seen. The rear arm is stretched out STRAIGHT and level to the right at the height of his shoulder, lower than his chin. Its hand is OPEN and bent back at the wrist: the fingers point straight UP and close together, and the palm faces to the RIGHT. This palm is the part of the figure that is farthest to the RIGHT, about 14 squares in front of the toes of his front foot. The other arm is pulled back to the left: its elbow is bent behind his back and its fist is at his waist. His head is held up and he looks to the right along the arm; nothing covers his face",
+ "masterAt": [
+  2,
+  -8
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2352,
+  "cells": 2352,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 17528,
+  "flatUnshifted": 17528,
+  "cells": 17536
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 75
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 75.0
+  },
+  "x": 5.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 24.5,
+   "pose": 31.5
+  },
+  "front": 50.5,
+  "back": 26.5,
+  "topCell": 75,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "13,0,36,24",
+  "without": [
+   "13,13,16,24",
+   "13,22,20,24",
+   "28,24,36,24"
+  ],
+  "likeness": 0.649,
+  "turnForward": 5.0,
+  "at": [
+   21,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 15
+ },
+ "newColours": 3,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 6,
+  "bareCells": 10,
+  "lineCellsAdded": 11,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/martial_artist-push-take1-onkey.png",
+  "sha256": "6c034a0aaf063c9a41354a53bf34c152b412b7b891e60fe35c01fe65398fb8ab"
+ },
+ "files": {
+  "sprite": "martial_artist-push.png",
+  "review": "martial_artist-push-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

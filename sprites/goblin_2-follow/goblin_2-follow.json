@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/goblin_2-fix_poses.py",
+ "kind": "pose",
+ "name": "goblin_2-follow",
+ "masterAt": [
+  10,
+  0
+ ],
+ "anchor": [
+  55.5,
+  76
+ ],
+ "size": [
+  81,
+  77
+ ],
+ "cells": 2911,
+ "madeFrom": "art/pixel/goblin_2-follow-g1, sword cut shorter: 3 cuts"
+}

@@ -1,0 +1,173 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "lich",
+ "side": "enemy",
+ "facing": "left",
+ "type": "cast",
+ "walks": false,
+ "subject": "an ancient skeleton king in a faded ivory and old-gold burial robe with a tall narrow gold crown, holding an open book against his chest",
+ "design": {
+  "spec": "art/specs/lich.json",
+  "take": 1,
+  "still": "art/inbox/lich-take1-fix.png"
+ },
+ "master": {
+  "height": 76,
+  "beside": "sprites/shaman/shaman.png",
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same clean ivory skull with the same two dark-red dots in its black eye sockets, the same tall narrow gold crown with the red gemstone, the same dark-red collar, the same gold band over the shoulder and the same old dark-red cloak behind his back",
+  "weapon": null,
+  "unarmed": "he casts with his empty bone hand; the open book stays in his other hand",
+  "keep": [
+   "the open book stays exactly as it is now, in the same hand, against his chest",
+   "the robe, its hem, the dark-red cloak behind his back and both shoes stay exactly as they are now, in exactly the same place, flat on the ground"
+  ],
+  "noAdded": "no staff, no wand, no second book, no third arm and no extra armour is added anywhere",
+  "noEffects": "nothing is in or around the bone hand: no magic circle, no glow, no orb, no light, no flame, no smoke and no particles anywhere, also not in the eye sockets or on the gemstone"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：抬手（來回共用；母圖和 cast 改，不送圖片）",
+   "given": true
+  },
+  "cast": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：手掌前伸停住＝cast_start",
+   "motion": "he casts a spell toward the left: his forward arm (the arm on the viewer's left) is stretched forward toward the left edge at the height of his chest with the elbow still a little bent, the open palm of the thin bone hand facing left and all five bone fingers spread, the bare wrist bones visible between the palm and the cuff; the wide linen sleeve with its gold trim hangs down in a long soft fold below the stretched forearm; his skull, the crown, the collar, the book and the hand that holds it, the robe and the cloak stay exactly as they are now, in exactly the same place",
+   "room": "18,16,12,3",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    7,
+    27
+   ]
+  },
+  "release": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：推出＝hit（母圖和 cast 改，不送圖片）",
+   "given": true,
+   "emitter": [
+    7,
+    29
+   ]
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "eyes": "19,15:23,15:24,15:23,16",
+   "lid": "#24100d"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "34,18,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ],
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "34,18,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "blood",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "death_knight",
+ "size": [
+  58,
+  84
+ ],
+ "cells": 2874,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#0e0e0e",
+  "#141213",
+  "#1d1c1c",
+  "#232121",
+  "#251622",
+  "#2a1a27",
+  "#2e2b2c",
+  "#3a3637",
+  "#412f29",
+  "#42273b",
+  "#433650",
+  "#482940",
+  "#484344",
+  "#51362a",
+  "#524270",
+  "#531d7c",
+  "#565252",
+  "#5a4032",
+  "#635d58",
+  "#654a8c",
+  "#6b4535",
+  "#6c6666",
+  "#715a91",
+  "#766d6c",
+  "#7d5534",
+  "#807976",
+  "#8c30be",
+  "#908986",
+  "#96663c",
+  "#9a86a8",
+  "#a29c94",
+  "#a690ba",
+  "#a72fde",
+  "#a77242",
+  "#b6834f",
+  "#b69ec6",
+  "#b6b1a8",
+  "#c48c51",
+  "#c7c0b6",
+  "#cfc2e3",
+  "#d19a5e",
+  "#d2c8b5",
+  "#deaa6e",
+  "#e6b57c",
+  "#e759fe",
+  "#e7dfd3",
+  "#f568ff"
+ ],
+ "feet": {
+  "middle": 28.0,
+  "row": 83
+ },
+ "anchor": [
+  28.5,
+  84
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 3015,
+   "cells": 3015,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.5
+   ],
+   "flat": 16636,
+   "flatUnshifted": 16636,
+   "cells": 16640
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 30,
+   "bareCells": 18,
+   "lineCellsAdded": 25,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 80,
+ "masterHeightRows": 80,
+ "solesBelowMasters": 0.04,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/death_knight-redraw-take1-onkey.png",
+  "sha256": "a8744beb754914636ae80351a0162febf66ae4fb18050903340abdb5d136f82a"
+ },
+ "files": {
+  "sprite": "death_knight.png",
+  "how": "death_knight-how.png",
+  "review": "death_knight-review.png",
+  "grounds": "death_knight-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   58,
+   84
+  ],
+  "colours": 13,
+  "targetHeight": 84,
+  "heightAsked": 84,
+  "heightMade": 84,
+  "lowered": []
+ }
+}

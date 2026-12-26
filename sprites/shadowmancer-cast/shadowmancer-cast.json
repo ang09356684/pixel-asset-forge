@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/shadowmancer-fix_attack.py",
+ "kind": "pose",
+ "name": "shadowmancer-cast",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  28.0,
+  82
+ ],
+ "size": [
+  60,
+  83
+ ],
+ "cells": 2792,
+ "madeFrom": "read picture, three rows of feathers out, three rows of robe and boots doubled"
+}

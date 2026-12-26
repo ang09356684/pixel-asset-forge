@@ -1,0 +1,166 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dark_lord-hurt",
+ "size": [
+  70,
+  76
+ ],
+ "cells": 2662,
+ "colours": 46,
+ "palette": [
+  "#000000",
+  "#010101",
+  "#0a0a0a",
+  "#0e0e0d",
+  "#1a100f",
+  "#1c1616",
+  "#221a1a",
+  "#261010",
+  "#291f1f",
+  "#2b2727",
+  "#352e2d",
+  "#382721",
+  "#3a1515",
+  "#3d393c",
+  "#42312c",
+  "#451716",
+  "#4c3732",
+  "#4e423e",
+  "#504b4b",
+  "#595453",
+  "#5c2623",
+  "#5f3e34",
+  "#63605e",
+  "#641a18",
+  "#664d46",
+  "#6e6965",
+  "#725b56",
+  "#741f1d",
+  "#7a746f",
+  "#7d201e",
+  "#805242",
+  "#807b76",
+  "#8c6556",
+  "#8f8a85",
+  "#966c5a",
+  "#a09691",
+  "#a9a29c",
+  "#ae2c26",
+  "#b8aea8",
+  "#c0a28c",
+  "#c23027",
+  "#c8c0b9",
+  "#d1362e",
+  "#d4d0cb",
+  "#e0dcd6",
+  "#e43c2c"
+ ],
+ "feet": {
+  "middle": 38.5,
+  "row": 75
+ },
+ "anchor": [
+  39.0,
+  76
+ ],
+ "change": "he is knocked back by a hard hit coming from the left (the side he faces): his whole upper body and his helmet tilt back toward the right edge of the picture (his shoulders move about four pixels to the right), the helmet tips back so that its visor faces up toward the upper left, and his sword arm is pulled a little straighter; his knees stay bent; the sabre stays in his forward hand (on the viewer's left) in front of his belt, pointing forward and up toward the upper left exactly as it is held now, exactly as long and exactly the same design; his helmet keeps exactly its shape and size, with the same two horns, the same closed visor and the same small red eye, and no part of it opens; his legs, knee guards, boots, armour skirt, the cloth panel in front and the torn cape stay exactly as they are now, in exactly the same place; his rear arm (on the viewer's right) with its empty gauntlet and the spiked pauldron keep their design and stay beside his body; no second sabre and no extra armour is added anywhere; he keeps exactly the same view facing left; there is no slash trail, no crescent, no glow, no light, no sparks and no smoke anywhere; his feet stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  1
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -1.0,
+   -0.5
+  ],
+  "equal": 1454,
+  "cells": 2538,
+  "share": 0.5729
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1485,
+  "cellsTaken": 1522,
+  "newCells": 514,
+  "cellsEmptied": 388,
+  "extraGroups": [
+   {
+    "cells": 212,
+    "emptied": 10,
+    "box": [
+     31,
+     51,
+     67,
+     75
+    ]
+   },
+   {
+    "cells": 16,
+    "emptied": 0,
+    "box": [
+     59,
+     51,
+     63,
+     58
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1530,
+ "masterCells": 2538,
+ "masterKeptShare": 0.6028,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 2,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 2,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dark_lord-hurt-take1-onkey.png",
+  "sha256": "9ad2bc3636c3bc0b927c69fcb91572d665362dceda823f18c2e9483747720a4f"
+ },
+ "files": {
+  "sprite": "dark_lord-hurt.png",
+  "review": "dark_lord-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "clipRight": {
+  "tool": "tools/clip_right.py",
+  "from": "art/pixel/dark_lord-hurt-g1/dark_lord-hurt.png",
+  "keep": 69,
+  "cellsCut": 11,
+  "cellsOutlined": 3
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "skeleton_soldier_2-hurt-light",
+ "size": [
+  52,
+  58
+ ],
+ "cells": 1341,
+ "colours": 48,
+ "palette": [
+  "#070605",
+  "#1c1512",
+  "#211815",
+  "#30231e",
+  "#392722",
+  "#3d2b28",
+  "#443e3c",
+  "#462b22",
+  "#49191e",
+  "#4c3832",
+  "#4f4543",
+  "#543328",
+  "#543c2e",
+  "#582024",
+  "#5f524e",
+  "#624735",
+  "#663c2c",
+  "#664440",
+  "#6e4a42",
+  "#70645c",
+  "#765540",
+  "#786c64",
+  "#7e736d",
+  "#80362f",
+  "#837872",
+  "#853930",
+  "#88674c",
+  "#895339",
+  "#8b8078",
+  "#903a34",
+  "#957558",
+  "#995e3c",
+  "#a08262",
+  "#a88c6c",
+  "#a89e96",
+  "#ab7454",
+  "#b2a399",
+  "#b47f5b",
+  "#b69876",
+  "#c2a57f",
+  "#c4b9b0",
+  "#cbb28e",
+  "#cec2ba",
+  "#dec69f",
+  "#e5d0aa",
+  "#e8d6b4",
+  "#f7eacf",
+  "#fff5d8"
+ ],
+ "feet": {
+  "middle": 30.5,
+  "row": 57
+ },
+ "anchor": [
+  31.0,
+  58
+ ],
+ "change": "he flinches from a hit coming from the left (the side he faces): his skull is thrown back a little and his jaw drops open, his shoulders hunch up, his upper body leans back a little toward the right edge of the picture and his knees bend a little; the falchion stays lowered in his forward hand exactly as it is held now and exactly as long; the round wooden shield with the iron rim stays on his rear forearm (on the viewer's right) exactly as it is now, the same size and in the same place; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 30.025,
+  "offset": [
+   -0.8,
+   -1.38
+  ],
+  "equal": 1179,
+  "cells": 1345,
+  "share": 0.8766
+ },
+ "taken": {
+  "how": "the differing groups of 10 cells or more (nothing new lies outside the silhouette); and every other differing group of 10 cells or more",
+  "pictureEqual": 1180,
+  "cellsTaken": 163,
+  "newCells": 10,
+  "cellsEmptied": 14,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1192,
+ "masterCells": 1345,
+ "masterKeptShare": 0.8862,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   7,
+   6,
+   5
+  ],
+  "specks": 0,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/skeleton_soldier_2-hurt-light-take2.jpg",
+  "sha256": "229ec99435a583a4768d22ba2a2826f42aa227a7429c9d6f680514178a4f9406"
+ },
+ "files": {
+  "sprite": "skeleton_soldier_2-hurt-light.png",
+  "review": "skeleton_soldier_2-hurt-light-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

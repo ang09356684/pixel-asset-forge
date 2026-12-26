@@ -1,0 +1,26 @@
+{
+  "name": "sorceress",
+  "subject": "a young sorceress girl, full body",
+  "identity": "long wavy light ash-brown hair flowing down her back past the waist, loose bangs, a calm gentle face with large dark eyes; a wide-brimmed tall pointed witch hat in deep purple with gold trim along the brim and a gold band, decorated with a pink rose on the front side, its tip bent backward; a dark purple and black dress with a gold-trimmed bodice, a high frilled collar with a gold brooch and puffed sleeves; a deep purple cape-skirt that flares out behind her, with gold edging and a darker purple lining with faint pink star patterns; dark charcoal bloomer trousers gathered at the knee; brown leather lace-up boots with gold buckles; she holds an ornate golden staff in her forward hand, upright at her side, its head a gold frame holding a single violet crystal",
+  "pose": "relaxed ready stance: standing upright, feet a little apart and flat on the ground, the golden staff held upright in the forward hand with its foot near the ground and its violet crystal head above her shoulder, the rear arm relaxed at her side",
+  "recap": "young sorceress girl with long wavy light ash-brown hair, a wide-brimmed deep-purple witch hat with gold trim and a pink rose, a dark purple and black gold-trimmed dress with a flaring purple cape-skirt and a golden staff topped with a violet crystal",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "identity_ref": {
+    "path": "../refs/sorceress-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky)",
+    "copy": "face, hairstyle, hat, body proportions, costume, colours and the staff design"
+  },
+  "opaque_parts": "hair, hat, cape-skirt, staff and crystal",
+  "extra_bans": [
+    "no magic circle",
+    "no magic glow, sparkles or particles",
+    "no glowing crystal",
+    "no pixelation, no blocky pixels, no blur",
+    "no white specks around the figure"
+  ]
+}

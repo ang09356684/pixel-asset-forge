@@ -1,0 +1,164 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "huntress",
+ "size": [
+  59,
+  82
+ ],
+ "cells": 2670,
+ "colours": 48,
+ "palette": [
+  "#1b6628",
+  "#1e130f",
+  "#201710",
+  "#205521",
+  "#261c12",
+  "#292c17",
+  "#2c8e37",
+  "#2e3419",
+  "#337a22",
+  "#3f4925",
+  "#462a16",
+  "#46612e",
+  "#4f6930",
+  "#523119",
+  "#5e7834",
+  "#5ea141",
+  "#613c22",
+  "#708438",
+  "#754826",
+  "#7c2c1a",
+  "#837337",
+  "#85522c",
+  "#869e4a",
+  "#905e33",
+  "#96a94d",
+  "#a25e21",
+  "#a66833",
+  "#a7b236",
+  "#aac840",
+  "#ad7846",
+  "#b78750",
+  "#bab8b9",
+  "#bb7538",
+  "#be9972",
+  "#c48d4c",
+  "#c4c272",
+  "#caa882",
+  "#cc9452",
+  "#daa73c",
+  "#e0b165",
+  "#e9c279",
+  "#eca36e",
+  "#edba42",
+  "#f1ba86",
+  "#f4cd8e",
+  "#f6ecc7",
+  "#fbdeb6",
+  "#fdf6d9"
+ ],
+ "feet": {
+  "middle": 29.0,
+  "row": 81
+ },
+ "anchor": [
+  29.5,
+  82
+ ],
+ "key": "magenta",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2710,
+   "cells": 2710,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 16506,
+   "flatUnshifted": 16506,
+   "cells": 16512
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 7,
+   "bareCells": 66,
+   "lineCellsAdded": 93,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 80,
+ "masterHeightRows": 80,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/huntress-redraw-take2-onkey.png",
+  "sha256": "decbfdc37954d277bf24daec4acfeece920524e03feaff24a13744a3fa3ac5e9"
+ },
+ "files": {
+  "sprite": "huntress.png",
+  "how": "huntress-how.png",
+  "review": "huntress-review.png",
+  "grounds": "huntress-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   59,
+   82
+  ],
+  "colours": 26,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 82,
+  "lowered": []
+ },
+ "fixed": "requests/huntress-fix_master.py: bowstring"
+}

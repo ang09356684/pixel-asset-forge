@@ -1,0 +1,176 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "scholar",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "key": "green",
+ "promptLog": "requests/scholar-index-pending.json",
+ "subject": "a slim young scholar with short tousled dark grey hair and thin spectacles with two slightly flattened oval lenses, a long cream-white coat with a gold border, a small teal-blue instrument pack on his back and one teal-blue panel in front, holding one big broad ivory and brass slide rule with both hands",
+ "design": {
+  "spec": "art/specs/scholar.json",
+  "ref": "art/refs/scholar-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 83,
+  "rulerColors": 32,
+  "beside": "sprites/alchemist/alchemist.png",
+  "take": 3,
+  "request": "art/pixel/scholar-ask-h83-c8",
+  "read": "art/pixel/scholar-redraw-t3-c64",
+  "readColors": 64
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same fair face with the same brown eyes fully visible behind the same thin spectacles with two slightly flattened oval lenses, the same short tousled dark grey hair in the same three greys with its loose tufts",
+  "weapon": {
+   "noun": "slide rule",
+   "design": "ONE BIG straight SLIDE RULE: a flat, perfectly straight, broad bar with a plain pale ivory face, a brass frame all around it, one row of short dark evenly spaced tick marks along its upper edge, every fourth one a little longer, and a solid square brass block at its far end, with no digits and no letters, and its flat face always toward the viewer",
+   "lengthCells": 34,
+   "lengthFrom": "its near end behind his rear hand",
+   "heldIn": "both hands: his rear hand (the hand on the viewer's left) at its near end and his forward hand (the hand on the viewer's right) in its middle"
+  },
+  "keep": [
+   "the coat below the belt, the teal-blue front panel, the belt, the trousers and both boots stay exactly as they are now, in exactly the same place",
+   "the dark leather collar piece and the small instrument pack with its brass gauge and brass-headed rod keep their design, their size and their place"
+  ],
+  "noAdded": "no second rule, no staff, no book, no paper, no third arm and no extra jewellery is added anywhere",
+  "noEffects": "there is no magic circle, no geometric drawing in the air, no glow, no light, no orb, no sparkles and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：尺抬到水平（來回共用，送 Flow）",
+   "room": "8,8,14,3",
+   "motion": "he begins to raise the slide rule: both hands keep their grip on it exactly as now, his rear hand (the hand on the viewer's left) stays where it is, close in front of his belly, and his forward hand (the hand on the viewer's right) still holds the middle of the bar from above, but he has lifted it, so that the whole rule is now held LEVEL: the bar runs straight and horizontally to the RIGHT at the height of his belt, not slanting down and not slanting up, and its square brass end block is in the empty space in front of him at the height of his belt, about thirty pixels to the right of the middle of his feet; his forward elbow is bent and close to his ribs, his forward forearm is almost level just above the bar, and sleeve, brown cuff, wrist and hand are joined without a gap; his face and his eyes stay as they are now; his body stays upright; the place in front of his thigh where the rule was before now shows the coat, the panel and the trousers, or empty background",
+   "take": 1
+  },
+  "cast": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：尺斜舉、前端朝前上方＝cast_start（唯一送的姿勢）",
+   "room": "8,8,18,3",
+   "emitter": [
+    50,
+    24
+   ],
+   "motion": "he raises the slide rule to cast a spell: both hands keep their grip on it, his rear hand (the hand on the viewer's left) is just above his belt close in front of his belly, his forward hand (the hand on the viewer's right) supports the middle of the bar from below, both elbows are bent, and the whole rule now slants UP to the RIGHT at an angle of about thirty-six degrees, so that its square brass end block is in the empty space in front of him at the height of his chin, about twenty-eight pixels to the right of the middle of his feet; between the end block and his face there is a clear empty gap about as wide as his face, and nothing covers his face; his eyes look along the rule to the right, his mouth is a little open; his body stays upright; the place in front of his thigh where the rule was before now shows the coat, the panel and the trousers, or empty background",
+   "take": 1
+  },
+  "release": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：上身前傾 2 格、尺往前推 2 格＝hit",
+   "given": true,
+   "room": "8,8,20,3",
+   "emitter": [
+    52,
+    24
+   ]
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕，頭退 3 格、肩退 2 格、閉眼",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重，頭退 5 格、肩退 4 格、閉眼、嘴張開",
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "eyes": "20,15:21,15:22,15:20,16:21,16:24,15:25,15:26,15:26,16",
+   "lid": "#f9d4ae"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 220,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "frost",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ }
+}

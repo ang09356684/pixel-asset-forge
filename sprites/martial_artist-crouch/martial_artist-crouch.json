@@ -1,0 +1,169 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "martial_artist-crouch",
+ "size": [
+  55,
+  75
+ ],
+ "cells": 2219,
+ "colours": 43,
+ "palette": [
+  "#174044",
+  "#1e130f",
+  "#1f6c6c",
+  "#227d76",
+  "#235a5f",
+  "#244a51",
+  "#245057",
+  "#24857b",
+  "#3f231d",
+  "#512e20",
+  "#5d3721",
+  "#673d23",
+  "#78452b",
+  "#80492c",
+  "#805c3c",
+  "#8b653d",
+  "#8f7356",
+  "#90693f",
+  "#967b5e",
+  "#985a36",
+  "#9a6f40",
+  "#9d8266",
+  "#a95c3f",
+  "#b88f56",
+  "#b97c2a",
+  "#bb945c",
+  "#bba484",
+  "#bc7548",
+  "#c6882c",
+  "#cab694",
+  "#cf7a16",
+  "#d4972f",
+  "#d68560",
+  "#da8e68",
+  "#ddba86",
+  "#dea434",
+  "#dfe6ef",
+  "#e7a074",
+  "#eebc43",
+  "#f4c751",
+  "#f8efd3",
+  "#fed09b",
+  "#fffdf8"
+ ],
+ "feet": {
+  "middle": 28.5,
+  "row": 74
+ },
+ "anchor": [
+  25.5,
+  75
+ ],
+ "change": "He drops low and coils up before he rushes at the enemy. His feet are CLOSER together than on the first figure: the front foot (on the viewer's right) is flat on the ground, the rear foot (on the viewer's left) is about 24 squares behind it, with the toes on the ground and the heel a little lifted. BOTH knees are deeply bent and point to the right, his hips have sunk about 10 squares lower than on the first figure, and his weight is on the front foot. His upper body leans FORWARD to the right, about 24 degrees from upright, the back is rounded and the shoulders are drawn up. BOTH arms are bent tightly and lie close to his body: both hands are closed FISTS in front of his chest, side by side, lower than his chin, and both elbows are at his ribs. The open hand that is raised on the first figure is now one of these two fists. His head is held up and he looks to the right; nothing covers his face",
+ "masterAt": [
+  1,
+  -8
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2352,
+  "cells": 2352,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 17535,
+  "flatUnshifted": 17535,
+  "cells": 17536
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 73
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 75.0
+  },
+  "x": 3.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 24.5,
+   "pose": 29.0
+  },
+  "front": 29.5,
+  "back": 25.5,
+  "topCell": 75,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "13,0,36,24",
+  "without": [
+   "13,13,16,24",
+   "13,22,20,24",
+   "28,24,36,24"
+  ],
+  "likeness": 0.691,
+  "turnForward": 0.0,
+  "at": [
+   13,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 7
+ },
+ "newColours": 1,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 2,
+  "bareCells": 18,
+  "lineCellsAdded": 21,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/martial_artist-crouch-take1-onkey.png",
+  "sha256": "495815945f9da33e35c2753b87e00943a3bea284ce1795120328e70613675070"
+ },
+ "files": {
+  "sprite": "martial_artist-crouch.png",
+  "review": "martial_artist-crouch-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

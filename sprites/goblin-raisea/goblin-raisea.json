@@ -1,0 +1,139 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "goblin-raisea",
+ "size": [
+  54,
+  56
+ ],
+ "cells": 1674,
+ "colours": 48,
+ "palette": [
+  "#0e0a05",
+  "#221a12",
+  "#271d15",
+  "#312419",
+  "#3c2c22",
+  "#433b1b",
+  "#44372e",
+  "#4a2f1e",
+  "#4d451d",
+  "#4e4035",
+  "#523420",
+  "#574c1d",
+  "#5a5047",
+  "#60561e",
+  "#6a4122",
+  "#6c6020",
+  "#714f3a",
+  "#71594a",
+  "#765f4d",
+  "#7a4926",
+  "#807023",
+  "#816a5b",
+  "#84572b",
+  "#854f2a",
+  "#866848",
+  "#8d7563",
+  "#917e26",
+  "#968372",
+  "#9a8527",
+  "#9f7b5c",
+  "#a0682e",
+  "#a78d2c",
+  "#ac7931",
+  "#ac937a",
+  "#ae8044",
+  "#b2a08e",
+  "#b79e35",
+  "#bbad9d",
+  "#c3a271",
+  "#c9baaa",
+  "#ce4310",
+  "#d6bf6e",
+  "#d8b246",
+  "#e0cebe",
+  "#ecdaaa",
+  "#ed5d09",
+  "#f98c17",
+  "#fbd370"
+ ],
+ "feet": {
+  "middle": 34.0,
+  "row": 55
+ },
+ "anchor": [
+  34.5,
+  56
+ ],
+ "change": "he starts to lift his curved blade for a big downward slash: his forward arm (the arm on the viewer's left, the one that holds the blade) bends and lifts the blade hand up to the height of his chest in front of his body, and the curved blade points forward and up toward the upper left corner at about forty-five degrees; his rear arm (on the viewer's right, with the steel bracer) stays beside his hip with the hand in a fist; his upper body straightens a little; the blade keeps exactly its size, curve and design: a SHORT curved scimitar, exactly as long as it is now (about twelve pixels from the crossguard to the tip, NOT longer), of dull grey steel with a rust-brown edge, a small iron crossguard and a brown grip; nothing is left in the place where the blade was held before; he keeps facing left with the same face and the same orange eyes; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  4,
+  0
+ ],
+ "lattice": {
+  "cell": 27.975,
+  "offset": [
+   1.0,
+   1.42
+  ],
+  "equal": 1436,
+  "cells": 1609,
+  "share": 0.8925
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 1441,
+  "cellsTaken": 344,
+  "newCells": 176,
+  "cellsEmptied": 111
+ },
+ "masterCellsKept": 1441,
+ "masterCells": 1609,
+ "masterKeptShare": 0.8956,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   14,
+   10,
+   5
+  ],
+  "specks": 3,
+  "bareCells": 3,
+  "lineCellsAdded": 3,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/goblin-raisea-take1.jpg",
+  "sha256": "c9cfcabeb14811083e52820f14716d418a50a6debbff19cfc79ece492205ca96"
+ },
+ "files": {
+  "sprite": "goblin-raisea.png",
+  "review": "goblin-raisea-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

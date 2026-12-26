@@ -1,0 +1,12 @@
+{
+  "rows": 83,
+  "ref": {"frame": 1},
+  "poses": {
+    "stand": {"frame": 1, "top": 4},
+    "raise": {"frame": 3, "top": 5},
+    "aim": {"frame": 19, "top": 5, "point": [162, 55]},
+    "fire": {"frame": 3, "top": 5, "point": [160, 46]}
+  },
+  "plan": {"coat": "#37333d", "coat light": "#5d5860", "gold": "#c08a3c", "gold light": "#e8c070", "skin": "#f3cfa8", "hair": "#2a2430"},
+  "attack": [["stand", 60], ["raise", 160], ["aim", 380, "cast_start"], ["fire", 240, "hit"], ["raise", 100], ["stand", 60]]
+}

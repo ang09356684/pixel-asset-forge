@@ -1,0 +1,257 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "rogue",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 86,
+ "master": {
+  "path": "sprites/rogue/rogue.png",
+  "size": [
+   49,
+   86
+  ],
+  "anchor": [
+   27.0,
+   86.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    84,
+    86
+   ],
+   "columns": 8,
+   "frames": 13,
+   "durationsMs": [
+    100,
+    120,
+    160,
+    70,
+    90,
+    60,
+    50,
+    90,
+    260,
+    110,
+    170,
+    60,
+    80
+   ],
+   "anchor": [
+    27.0,
+    86.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 6
+    },
+    {
+     "name": "yank",
+     "atMs": 1000,
+     "frame": 9
+    }
+   ],
+   "source": "sets/rogue-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    49,
+    86
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    27.0,
+    86.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/rogue-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    49,
+    86
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    27.0,
+    86.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/rogue-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    11,
+    46
+   ],
+   [
+    11,
+    47
+   ],
+   [
+    11,
+    48
+   ],
+   [
+    11,
+    47
+   ],
+   [
+    11,
+    48
+   ],
+   [
+    50,
+    36
+   ],
+   [
+    81,
+    31
+   ],
+   [
+    81,
+    31
+   ],
+   [
+    81,
+    31
+   ],
+   [
+    42,
+    38
+   ],
+   [
+    42,
+    38
+   ],
+   [
+    42,
+    38
+   ],
+   [
+    42,
+    38
+   ]
+  ],
+  "emittersGiven": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "ramp": "arcane",
+  "offsetsFromAnchor": [
+   [
+    -15.5,
+    -39.5
+   ],
+   [
+    -15.5,
+    -38.5
+   ],
+   [
+    -15.5,
+    -37.5
+   ],
+   [
+    -15.5,
+    -38.5
+   ],
+   [
+    -15.5,
+    -37.5
+   ],
+   [
+    23.5,
+    -49.5
+   ],
+   [
+    54.5,
+    -54.5
+   ],
+   [
+    54.5,
+    -54.5
+   ],
+   [
+    54.5,
+    -54.5
+   ],
+   [
+    15.5,
+    -47.5
+   ],
+   [
+    15.5,
+    -47.5
+   ],
+   [
+    15.5,
+    -47.5
+   ],
+   [
+    15.5,
+    -47.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/rogue-px"
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/hacker-fix_attack.py",
+ "kind": "pose",
+ "name": "hacker-raise",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  26.0,
+  86
+ ],
+ "size": [
+  70,
+  86
+ ],
+ "cells": 2785,
+ "madeFrom": "read picture"
+}

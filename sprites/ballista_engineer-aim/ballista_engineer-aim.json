@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/ballista_engineer-fix_attack.py",
+ "kind": "pose",
+ "name": "ballista_engineer-aim",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  22.0,
+  82
+ ],
+ "size": [
+  60,
+  83
+ ],
+ "cells": 2358,
+ "madeFrom": "read picture, crossbow 12 cells back"
+}

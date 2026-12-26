@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/assassin-astronomer-fix_attack.py",
+ "kind": "pose",
+ "name": "assassin-windup",
+ "masterAt": [
+  12,
+  0
+ ],
+ "anchor": [
+  42,
+  81
+ ],
+ "size": [
+  68,
+  82
+ ],
+ "cells": 2312,
+ "madeFrom": "read picture"
+}

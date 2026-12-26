@@ -1,0 +1,179 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "samurai-cut",
+ "size": [
+  117,
+  78
+ ],
+ "cells": 3470,
+ "colours": 54,
+ "palette": [
+  "#1b1e2a",
+  "#1e130f",
+  "#282e40",
+  "#333c53",
+  "#3c4459",
+  "#3d2327",
+  "#4a5870",
+  "#4c2f2e",
+  "#532328",
+  "#5a687f",
+  "#5f6c83",
+  "#623a2e",
+  "#6c1f23",
+  "#6d5664",
+  "#6e4c2e",
+  "#727e96",
+  "#773e4a",
+  "#802a28",
+  "#825c40",
+  "#849bb5",
+  "#863f32",
+  "#8f4d59",
+  "#90a6bc",
+  "#91636e",
+  "#957375",
+  "#986e41",
+  "#99302f",
+  "#a39272",
+  "#a4909b",
+  "#a65a44",
+  "#ad7d89",
+  "#b4a9b6",
+  "#b7a885",
+  "#ba3c33",
+  "#bf6a45",
+  "#cbb9be",
+  "#cd3f35",
+  "#d3896c",
+  "#d49d42",
+  "#d67e81",
+  "#d68e91",
+  "#d7cbcc",
+  "#d8e0e5",
+  "#d9a547",
+  "#dc9372",
+  "#dc9d9d",
+  "#e09c7c",
+  "#eee6c6",
+  "#f2b495",
+  "#f2cc6a",
+  "#f5c5c0",
+  "#f5ccc8",
+  "#f5f1e7",
+  "#fdd7ad"
+ ],
+ "feet": {
+  "middle": 34.0,
+  "row": 77
+ },
+ "anchor": [
+  29.0,
+  78
+ ],
+ "change": "In ONE great step he has drawn his sword and cut. It is a long, low lunge to the right: the front foot (on the viewer's right) is flat on the ground and the front knee is bent deeply right above it; the rear leg (on the viewer's left) is stretched out almost STRAIGHT behind him, and the rear foot is about 48 squares behind the front foot, with its toes on the ground. His sash is about 14 squares closer to the ground than on the first figure and nearer to the front foot. The wide trousers still reach down to his ankles. His upper body leans FORWARD to the right, about 28 degrees from upright. His REAR arm (the arm that hangs down on the first figure) has swung round in FRONT of his chest and is stretched out forward to the right, a little bent, at the height of his chest and lower than his chin; its hand is closed around the white handle, about 24 squares in front of the middle between his feet. The very wide white sleeve of this arm trails back and down from his forearm and covers neither his face nor the fist nor the guard. From this hand the sword points FORWARD and UP to the right in one straight slanting line, about 25 degrees above level: the golden guard is right in front of the fist, and the whole bare STEEL BLADE, about 43 squares long, two or three squares wide, pale silver-white with one blue-grey line along it, is seen in front of the guard. The tip of the blade is the part of the figure that is farthest to the RIGHT, and it is lower than the top of his hair. The sheath is EMPTY and is still pushed through his sash: his front hand is closed around its open mouth at his waist and has pulled it back a little, and the sheath slants down to the left behind him, its golden cap about 7 squares above the ground. His head is held up and he looks to the right along the blade; nothing covers his face",
+ "masterAt": [
+  0,
+  -5
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -1.0,
+   0.5
+  ],
+  "equal": 2396,
+  "cells": 2396,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.5,
+   0.0
+  ],
+  "flat": 17020,
+  "flatUnshifted": 17020,
+  "cells": 17024
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 78
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 78.0
+  },
+  "x": 5.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 29.0,
+   "pose": 34.5
+  },
+  "front": 88.0,
+  "back": 29.0,
+  "topCell": 78,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "21,0,39,20",
+  "without": [
+   "21,0,22,12",
+   "21,17,23,20"
+  ],
+  "likeness": 0.671,
+  "turnForward": 0.0,
+  "at": [
+   24,
+   2
+  ],
+  "byHand": false,
+  "clearedAround": 11
+ },
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 10,
+  "bareCells": 121,
+  "lineCellsAdded": 125,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/samurai-cut-take1-onkey.png",
+  "sha256": "21cee96a596247319c48179ae4495fbc8aa18a6246871a04a3b05109c097c1ff"
+ },
+ "files": {
+  "sprite": "samurai-cut.png",
+  "review": "samurai-cut-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

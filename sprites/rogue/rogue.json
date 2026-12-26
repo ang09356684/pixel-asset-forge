@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "rogue",
+ "size": [
+  49,
+  86
+ ],
+ "cells": 2144,
+ "colours": 48,
+ "palette": [
+  "#1e1318",
+  "#2e1c21",
+  "#341f25",
+  "#3e1e25",
+  "#422e39",
+  "#433a45",
+  "#462e2a",
+  "#4c212b",
+  "#4c332d",
+  "#522c5f",
+  "#553849",
+  "#555158",
+  "#5c2831",
+  "#5c3269",
+  "#5c414d",
+  "#644336",
+  "#676163",
+  "#682c35",
+  "#6b5966",
+  "#6e4837",
+  "#77787a",
+  "#7a5f6a",
+  "#7c363f",
+  "#808386",
+  "#82563c",
+  "#844e8e",
+  "#895292",
+  "#8a3f45",
+  "#946343",
+  "#97858d",
+  "#9d6843",
+  "#a67a52",
+  "#a75457",
+  "#a9a09c",
+  "#ae8458",
+  "#be9764",
+  "#bebfbe",
+  "#bf77cc",
+  "#c8948c",
+  "#cc826d",
+  "#cdaa6a",
+  "#d1c9c7",
+  "#dc997e",
+  "#e1a38a",
+  "#edb490",
+  "#eed07a",
+  "#ffe5c3",
+  "#ffffff"
+ ],
+ "feet": {
+  "middle": 8.0,
+  "row": 85
+ },
+ "anchor": [
+  27.0,
+  86
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.55,
+    0.75
+   ],
+   "equal": 2082,
+   "cells": 2082,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    -0.5
+   ],
+   "flat": 18024,
+   "flatUnshifted": 18026,
+   "cells": 18048
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    24
+   ],
+   "specks": 7,
+   "bareCells": 16,
+   "lineCellsAdded": 21,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 80,
+ "masterHeightRows": 83,
+ "solesBelowMasters": -0.04,
+ "warnings": [
+  "the redrawn body is 80 rows tall, its ruler's 83: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/rogue-redraw-take1-onkey.png",
+  "sha256": "27d2a1ef43774b31dbc067cfc460f6a542804ff1ad1b3bdb46b65c218b242c25"
+ },
+ "files": {
+  "sprite": "rogue.png",
+  "how": "rogue-how.png",
+  "review": "rogue-review.png",
+  "grounds": "rogue-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   47,
+   83
+  ],
+  "colours": 23,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 83,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  8.5,
+  86
+ ],
+ "anchorNote": "pose-local: forge read only the rear foot; set by hand midway between the two boots (2026-12-24). Rebuilding the master overwrites this: set it again."
+}

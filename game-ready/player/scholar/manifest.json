@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "scholar",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 84,
+ "master": {
+  "path": "sprites/scholar/scholar.png",
+  "size": [
+   52,
+   84
+  ],
+  "anchor": [
+   22.0,
+   83.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    57,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    220,
+    100,
+    90
+   ],
+   "anchor": [
+    22.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/scholar-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    53,
+    84
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    23.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/scholar-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    52,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "anchor": [
+    22.0,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/scholar-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    50,
+    24
+   ],
+   [
+    50,
+    24
+   ],
+   [
+    50,
+    24
+   ],
+   [
+    52,
+    24
+   ],
+   [
+    52,
+    24
+   ],
+   [
+    52,
+    24
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "frost",
+  "offsetsFromAnchor": [
+   [
+    28.5,
+    -58.5
+   ],
+   [
+    28.5,
+    -58.5
+   ],
+   [
+    28.5,
+    -58.5
+   ],
+   [
+    30.5,
+    -58.5
+   ],
+   [
+    30.5,
+    -58.5
+   ],
+   [
+    30.5,
+    -58.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/scholar-px"
+}

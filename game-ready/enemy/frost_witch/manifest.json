@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "frost_witch",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 76,
+ "master": {
+  "path": "sprites/frost_witch/frost_witch.png",
+  "size": [
+   55,
+   76
+  ],
+  "anchor": [
+   31.0,
+   76.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    66,
+    76
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    160,
+    100,
+    90
+   ],
+   "anchor": [
+    42.0,
+    76.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/frost_witch-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    55,
+    76
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    31.0,
+    76.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/frost_witch-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    55,
+    76
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "anchor": [
+    31.0,
+    76.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/frost_witch-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    12,
+    27
+   ],
+   [
+    12,
+    27
+   ],
+   [
+    12,
+    27
+   ],
+   [
+    7,
+    26
+   ],
+   [
+    7,
+    26
+   ],
+   [
+    7,
+    26
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "frost",
+  "offsetsFromAnchor": [
+   [
+    -29.5,
+    -48.5
+   ],
+   [
+    -29.5,
+    -48.5
+   ],
+   [
+    -29.5,
+    -48.5
+   ],
+   [
+    -34.5,
+    -49.5
+   ],
+   [
+    -34.5,
+    -49.5
+   ],
+   [
+    -34.5,
+    -49.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/frost_witch-px"
+}

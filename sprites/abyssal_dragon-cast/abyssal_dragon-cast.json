@@ -1,0 +1,200 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "abyssal_dragon-cast",
+ "size": [
+  97,
+  88
+ ],
+ "cells": 4592,
+ "colours": 52,
+ "palette": [
+  "#000000",
+  "#020202",
+  "#101016",
+  "#14141c",
+  "#1c1d26",
+  "#201a2b",
+  "#242130",
+  "#282836",
+  "#2e2d3b",
+  "#342645",
+  "#343441",
+  "#3a274e",
+  "#3b314b",
+  "#3b3b64",
+  "#3c3b4a",
+  "#442a66",
+  "#44425f",
+  "#454555",
+  "#47417c",
+  "#492e78",
+  "#4e4c5c",
+  "#503760",
+  "#57348e",
+  "#575669",
+  "#5e4074",
+  "#6262a2",
+  "#63637a",
+  "#656164",
+  "#6a3aa4",
+  "#6a4a83",
+  "#6f6f84",
+  "#7b44b9",
+  "#7b7c92",
+  "#7f308e",
+  "#806d96",
+  "#82807e",
+  "#888ea1",
+  "#8a4dc8",
+  "#908d8a",
+  "#989796",
+  "#9d58dd",
+  "#a4adba",
+  "#a868de",
+  "#bf7de8",
+  "#c6ba96",
+  "#d28af0",
+  "#dc9af3",
+  "#eaadfc",
+  "#eadeb8",
+  "#f0e6c3",
+  "#f35cf4",
+  "#fe85fe"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 86
+ },
+ "anchor": [
+  30.5,
+  87
+ ],
+ "change": "it is about to breathe fire toward the left and holds still with its MOUTH WIDE OPEN: the upper half of the head, the eye and the horns stay where they are now, and the lower jaw swings far DOWN about its hinge below the eye, so that the front ends of the two jaws are about nine pixels apart, with an open wedge between them that is plain dark purple inside; one small cream-white fang hangs from the upper jaw and one stands on the lower jaw; the open lower jaw does not touch the chest; the violet belly plates on the neck and the chest are painted one clear step BRIGHTER than now, in light violet and lavender, with the same dark lines between them; the near wing is lifted for the force of the attack: it turns up about its shoulder as one piece, so that its hooked top claw is about four pixels HIGHER than now and its lower pointed tips are higher by about the same distance, with exactly the same size, bones and deep purple skin, and it does NOT reach further to the right than now; all four legs, all four feet, the belly, the hip, the hind thigh and the whole tail with its forked end stay exactly as they are now, in exactly the same place; the head keeps exactly its size, and both horns keep exactly their length and their curve and move together with the head; no third horn, no extra spike, no second pair of wings and no rider is added anywhere; it keeps facing left with the same long wedge-shaped head, the same two dark horns, the same bright violet-pink eye and the same two small cream-white fangs; there is no fire, no flame, no smoke, no spark, no orb, no light ray, no glow around the body and no particles anywhere, also not in the mouth; its feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 18.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "equal": 3278,
+  "cells": 4333,
+  "share": 0.7565
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 3311,
+  "cellsTaken": 1405,
+  "newCells": 427,
+  "cellsEmptied": 165,
+  "extraGroups": [
+   {
+    "cells": 128,
+    "emptied": 0,
+    "box": [
+     51,
+     27,
+     79,
+     52
+    ]
+   },
+   {
+    "cells": 256,
+    "emptied": 0,
+    "box": [
+     25,
+     43,
+     43,
+     85
+    ]
+   },
+   {
+    "cells": 10,
+    "emptied": 0,
+    "box": [
+     81,
+     51,
+     86,
+     57
+    ]
+   },
+   {
+    "cells": 22,
+    "emptied": 0,
+    "box": [
+     53,
+     79,
+     61,
+     85
+    ]
+   },
+   {
+    "cells": 33,
+    "emptied": 0,
+    "box": [
+     78,
+     88,
+     95,
+     95
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 3357,
+ "masterCells": 4333,
+ "masterKeptShare": 0.7748,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 3,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/abyssal_dragon-cast-take1-onkey.png",
+  "sha256": "150c13eae1d734353e4de75eaa04588fc60c5a4c79a0b20cd62677d6de75a62a"
+ },
+ "files": {
+  "sprite": "abyssal_dragon-cast.png",
+  "review": "abyssal_dragon-cast-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "fixedColours": {
+  "script": "requests/abyssal_dragon-fix_colours.py",
+  "cells": 57,
+  "rule": "columns >= 32, rows >= 60: the master's colour"
+ }
+}

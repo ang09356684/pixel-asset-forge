@@ -1,0 +1,38 @@
+{
+  "name": "shaman",
+  "subject": "a tribal shaman, a muscular adult man standing on the ground, full body",
+  "identity": "a broad muscular adult man with a slightly large head, the figure from the top of the skull mask to the soles NOT more than four and a half heads tall; warm brown skin; his whole face is covered by an ivory-coloured BEAST SKULL MASK (the long narrow skull of a horned animal, with a clear snout, a row of short teeth and deep black eye sockets), and in each visible eye socket sits one small plain teal eye that can be seen clearly; two big thick curved brown horns grow from the sides of the skull, sweep outwards and then up, dark at the tips, and rise only a LITTLE above the top of the head (about one quarter of the height of the head); a short thick mane of dark teal-blue hair and feathers behind the skull that falls to the shoulder blades; a mantle of shaggy light-grey fur over both shoulders, a necklace of small ivory bones and teeth on the bare chest, simple painted TEAL totem stripes on the bare upper arms and chest, leather bracers with a teal band on both forearms, a wide leather belt with one small ivory animal skull at the front, a slate-blue loincloth with one hanging orange-brown cloth strip in the middle and a short ragged fur skirt that ends above the knees, bare brown knees, fur cuffs below the knees and simple leather boots; the browns of skin, leather and fur are painted in clearly different lightness, so that the arms, the chest, the belt and the legs can be told apart; the weapon is one straight wooden staff, about as long as TWO THIRDS of his height: a plain brown wooden shaft with two short leather wraps, and at its top a small fork of two short curved wooden prongs that holds ONE round smooth solid TEAL gemstone, with three short teal-and-cream feathers tied on just below the gemstone; the gemstone is a plain opaque polished stone that does not shine or glow",
+  "pose": "standing upright and calm on both feet, the legs a little apart, the body turned three-quarters toward the left; his forward arm (the arm on the viewer's left) is bent a little and held out in front of him at the height of his belt, and that hand grips the staff exactly at its MIDDLE; the staff stands perfectly UPRIGHT in the empty space in front of him, with the gemstone at the height of the snout of his mask, clearly LOWER than the horns, and with the lower end of the staff at the height of his shin, clearly ABOVE the ground; there is a clear empty gap between the staff and his body and between the gemstone and the mask; the WHOLE staff is visible from its top to its lower end, with nothing covering it but his fingers; his other arm (on the viewer's right) hangs relaxed at his side with an empty hand; the mane, the fur mantle and the skirt stay close to his back and do not spread to the right; the figure is clearly TALLER than it is wide, and the highest points of the picture are the tips of the two horns",
+  "recap": "muscular brown-skinned tribal shaman with an ivory beast skull mask, two curved brown horns and small teal eyes in the sockets, a dark teal mane, a light-grey fur mantle, bone necklace, teal body paint, a slate-blue loincloth, and one straight wooden staff with a round teal gemstone and three short feathers at its top held upright in his forward hand",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/shaman-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky; only his staff is different: here it is longer, tilted and has hanging cords, which are NOT wanted)",
+    "copy": "beast skull mask, two horns, dark teal mane, fur mantle, body proportions, brown skin, bone ornaments, teal details, slate-blue cloth and colours"
+  },
+  "opaque_parts": "the horns, the teeth of the mask, the fur, the feathers and the staff",
+  "extra_bans": [
+    "magic circle",
+    "glow, aura, light rays or shine, also not on the gemstone, the eyes, the body paint or the hands",
+    "flames, smoke, mist, sparkles or particles",
+    "flying object, orb or projectile",
+    "cords, chains, beads or charms hanging from the staff",
+    "second staff or other weapon",
+    "shield",
+    "cape or long cloak",
+    "third arm or extra hand",
+    "wings",
+    "tail",
+    "open human face or human mouth",
+    "ground, grass or base under the feet",
+    "blood",
+    "purple, pink or magenta anywhere on the figure",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

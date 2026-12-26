@@ -1,0 +1,39 @@
+{
+ "name": "abyssal_dragon",
+ "subject": "an ancient black dragon of the deep, an original creature with four legs and one pair of wings, standing on ALL FOUR legs on the ground, full body",
+ "identity": "a big, heavy old dragon with the body of a strong four-legged animal: FOUR legs and, separate from the legs, one pair of wings; the head is a long strong wedge shape, about a quarter of the whole height long from the nose to the back of the jaw, with a blunt nose, a short dark barb under the chin and two small cream-white fangs showing at the front of the closed mouth; one small bright VIOLET-PINK eye with a nearly white centre and a dark purple rim; exactly TWO long horns, dark slate grey like the scales with a light grey upper edge, that grow out of the brow above the eye and sweep back and up; behind the cheek a few long dark spikes that point back; a strong muscular neck in an S curve, growing thicker toward the chest; a broad deep chest and strong shoulders; strong front legs and strong hind legs with a big round thigh; the scales are black to dark charcoal slate with a cool blue-violet tint, painted in at least four clearly different steps from light slate grey on the brow, neck, shoulder and thigh down to near-black in the folds, so that head, neck, chest, front legs and hind legs can be told apart at a very small size, NEVER one flat black shape; from the throat down the front of the neck and the chest to the belly runs one band of big smooth slanting belly plates with near-black lines between them, bright VIOLET with light lavender highlights on the neck and the chest, the most colourful part of the figure, and turning dark purple under the belly; ONE ROW of small dark pointed spikes runs down the back of the neck, along the back and down the top of the tail, each spike short and clearly separate; the wings have dark slate arm bones with a light grey edge, a dark hooked claw with a light grey edge at the top joint, and long thin dark finger bones with a thin light lilac-grey edge; the wing skin is near-black at the front and deep muted purple toward the inside, its lower edge cut in deep curves between the long dark pointed finger tips; four thick feet with short dark grey claws that have thin light grey edges; a thick tail, dark blue-violet with a purple underside, that ends in a CURVED FORKED BARB like a crescent: two dark curved points that hook back toward the body, with a bluish-violet tint where they meet",
+ "pose": "standing calm and still on ALL FOUR legs, seen from the side and turned a little toward the viewer, facing LEFT; the torso is horizontal, the belly well clear of the ground with an open gap under it between the front legs and the hind legs; all four feet flat on the ground on one level line and all four clearly visible; the neck rises from the shoulders toward the upper left in an S curve and carries the head level, looking to the left with the MOUTH CLOSED; the violet belly plates are clearly visible on the front of the neck and on the chest; the wings are half folded and lean back over the body to the right, their top claw about as high as the horns, the wing skin hanging down in deep curves to pointed tips above the hips and the tail; the thick tail reaches out to the right close to the ground and ends in the raised forked barb; the figure is a little wider than it is tall (about 94 to 88)",
+ "recap": "big heavy old black dragon standing on all four legs, facing left: a long strong wedge-shaped head with a blunt nose, a closed mouth and two small cream-white fangs, on a thick S-curved neck; exactly two long dark slate horns with light grey upper edges that sweep back and up; one small bright violet-pink eye; smooth black to dark charcoal slate hide with a cool blue-violet tint, painted in a few broad, clearly different steps of light and dark and WITHOUT any scale texture, so that head, neck, shoulder, chest and each leg can be told apart; one band of big slanting belly plates in bright violet with dark lines between them, from the throat down the front of the neck and the chest; one row of a few short, clearly separate dark spikes down the neck, the back and the tail; one pair of half-folded wings that lean back over the body to the right, their arm bone, hooked top claw and long finger bones dark slate with light grey edges and clearly lighter than the deep purple wing skin between them; four thick separate legs with clawed feet flat on the ground, with an open gap under the belly; a thick tail that reaches out to the right along the ground and ends in a curved forked bluish-violet barb",
+ "facing": "left",
+ "class": "mob",
+ "finish": "hd",
+ "key": "#00FF00",
+ "genre": "a 2D fantasy battle game",
+ "pronoun": "it",
+ "identity_ref": {
+  "path": "../refs/abyssal_dragon-rest-ref.png",
+  "what": "a small low-resolution game sprite of this exact dragon (enlarged, so it looks blocky and rough); it stands on all four legs exactly as wanted, with its wings and its tail exactly as wanted",
+  "copy": "pose, four-legged stance, body proportions, head, horns, fangs, spikes, S-curved neck, belly plates, legs, feet, claws, wings, tail with its forked end and all colours"
+ },
+ "opaque_parts": "the wing skin, the horns, the claws, the fangs, the spikes and the forked end of the tail",
+ "extra_bans": [
+  "likeness to a dragon of any existing film, comic, book or game",
+  "rider, saddle, armour, chains or jewellery",
+  "second head, third horn, second pair of wings or fifth leg",
+  "wings that grow out of the front legs",
+  "spread wings, wings stretched to the side",
+  "slim, snake-like or lean body, thin neck",
+  "open mouth, tongue",
+  "fire, flames, smoke, breath, sparks or particles",
+  "magic circle, orb or projectile",
+  "glow, aura, halo or light rays, also not in the eye, in the mouth or between the belly plates",
+  "flying, jumping or walking, no lifted foot",
+  "green, teal, cyan, yellow, orange or red anywhere on the figure",
+  "gold or metal",
+  "dense tiny scale texture or hair-thin spikes",
+  "ground, rock, treasure or base under the feet",
+  "blood",
+  "white specks or white outline around the figure",
+  "no pixelation, no blocky pixels, no blur"
+ ]
+}

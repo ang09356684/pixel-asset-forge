@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dancer-fix_dance.py",
+ "kind": "pose",
+ "name": "dancer-dance-turn-left",
+ "masterAt": [
+  -1,
+  4
+ ],
+ "anchor": [
+  24.0,
+  86
+ ],
+ "size": [
+  67,
+  85
+ ],
+ "cells": 2930,
+ "madeFrom": "turn, take 1, mirrored, without the flower; 7 columns forward, 2 rows off the ground"
+}

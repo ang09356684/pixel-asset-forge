@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/assassin-astronomer-fix_attack.py",
+ "kind": "pose",
+ "name": "assassin-follow",
+ "masterAt": [
+  0,
+  -2
+ ],
+ "anchor": [
+  30,
+  79
+ ],
+ "size": [
+  76,
+  80
+ ],
+ "cells": 2199,
+ "madeFrom": "from strike: two cells down above the knees"
+}

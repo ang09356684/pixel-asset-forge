@@ -1,0 +1,158 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "banshee-cast",
+ "size": [
+  56,
+  69
+ ],
+ "cells": 1614,
+ "colours": 45,
+ "palette": [
+  "#000000",
+  "#0f111d",
+  "#101320",
+  "#121625",
+  "#161c2d",
+  "#181e30",
+  "#1a2134",
+  "#1e2438",
+  "#20263c",
+  "#232b42",
+  "#262e47",
+  "#28314d",
+  "#2c3450",
+  "#2d3854",
+  "#303b58",
+  "#323f5d",
+  "#354360",
+  "#374665",
+  "#3a4a68",
+  "#3e5070",
+  "#405373",
+  "#435877",
+  "#485c7c",
+  "#4b6384",
+  "#4e6685",
+  "#526b8a",
+  "#5a7492",
+  "#5e7997",
+  "#6a83a4",
+  "#6c85a3",
+  "#718ba9",
+  "#7a94b4",
+  "#8097b6",
+  "#86a6bc",
+  "#8ba9bf",
+  "#92afc4",
+  "#98b6ca",
+  "#a1bbcc",
+  "#aac5d4",
+  "#bad2df",
+  "#bfd6e2",
+  "#d2e5ec",
+  "#d6e7ee",
+  "#d8e4e4",
+  "#daeaf0"
+ ],
+ "feet": {
+  "middle": 46.0,
+  "row": 64
+ },
+ "anchor": [
+  46.5,
+  65
+ ],
+ "change": "she casts a spell toward the left: her forward arm (the arm on the viewer's left) is stretched straight out toward the left edge at shoulder height with the palm open and facing left and the long clawed fingers spread wide; her rear arm (on the viewer's right) is pulled back behind her with the hand clawed; her mouth is wide open in a scream; her long hair streams back toward the right; the gown and the ragged skirt strips at the bottom stay exactly as they are; she keeps facing left with the same face; nothing is in or around her hands: no glow, no orb, no light, no smoke, no particles; nothing else changes",
+ "masterAt": [
+  16,
+  0
+ ],
+ "lattice": {
+  "cell": 26.0,
+  "offset": [
+   0.5,
+   0.0
+  ],
+  "equal": 1258,
+  "cells": 1554,
+  "share": 0.8095
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1267,
+  "cellsTaken": 465,
+  "newCells": 201,
+  "cellsEmptied": 138,
+  "extraGroups": [
+   {
+    "cells": 24,
+    "emptied": 0,
+    "box": [
+     32,
+     13,
+     40,
+     22
+    ]
+   },
+   {
+    "cells": 58,
+    "emptied": 56,
+    "box": [
+     23,
+     28,
+     33,
+     44
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1295,
+ "masterCells": 1554,
+ "masterKeptShare": 0.8333,
+ "newColours": 7,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 11,
+  "bareCells": 6,
+  "lineCellsAdded": 8,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/banshee-cast-take1.jpg",
+  "sha256": "f66fd69265bf3617b9fc60508534342a85bd3804ad0b6d0cc9b106b0387397a7"
+ },
+ "files": {
+  "sprite": "banshee-cast.png",
+  "review": "banshee-cast-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

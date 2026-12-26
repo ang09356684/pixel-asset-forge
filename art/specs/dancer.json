@@ -1,0 +1,43 @@
+{
+  "name": "dancer",
+  "subject": "a young woman, a stage dancer in a complete, closed dance costume, an original character, standing on the ground, full body",
+  "identity": "a slim adult young woman with a rather LARGE head and a short body, like a small game hero: the figure from the top of the hair to the soles is NOT more than four heads tall; a fair face with a friendly, confident look, a small closed mouth with warm red lips and two large, OPEN, clearly visible warm AMBER-BROWN eyes with a dark pupil, a clear white and a small light glint, both eyes fully visible below the fringe; long, wavy, warm CHESTNUT-BROWN hair, clearly lighter than black, tied into ONE HIGH PONYTAIL at the back of the top of her head: the ponytail falls down close behind her head and shoulder in one broad wavy shape and ends in a few curls at the height of her chest; a parted fringe with a longer lock in front of her ear; the hair is painted in at least three clearly different steps, a very dark brown only in the gaps, a chestnut brown on most of the locks and a light golden brown as a broad band of sheen; one ordinary ROUND human ear with one small gold earring; a GOLD hair comb with one short curved horn stands at the foot of the ponytail, one VIOLET flower sits beside it above her ear, and one small pink gem on a thin gold band lies on her forehead; a complete and modest DANCE COSTUME that covers her whole body from the neck to the ankles and to the wrists: a fitted, closed ORCHID-VIOLET bodice with a high closed collar with a gold edge, without any neckline, that covers shoulders, chest, belly and back and runs on without a gap into the skirt; long, loose, pale LILAC sleeves, gathered at each wrist by one broad GOLD bracelet, with bare slender hands; a wide golden sash belt with one big round gold clasp that is clearly brighter than the belt; a swinging, long orchid-violet SKIRT down to her shins with a gold hem, open at the front in two broad panels with one narrow bright panel between them; under it wide, opaque, pale LILAC dance TROUSERS, clearly lighter than the skirt, gathered at the ankles; soft dark brown shoes with a gold strap; one long silk RIBBON in a bright, clear PINK, clearly pinker and lighter than the skirt, as wide as her hand, lies behind her back and over both elbows like a light shawl, its two short ends hang straight down close to her hips and end in a gold tip, and around her forward wrist, above the bracelet, ONE bow of the same pink ribbon is tied; the hair, the violet bodice and skirt, the pale lilac, the bright pink and the gold have clearly different lightness, so that they can be told apart at a very small size; every edge of the figure has a thin outline in a very dark brown, not pure black, and no shadow is filled with black",
+  "pose": "almost exactly the pose of the attached image: a graceful, relaxed dance stance, standing upright, feet a little apart and flat on the ground, her body turned three-quarters toward the right, her head upright and turned to the right with BOTH eyes visible; her forward arm (the arm on the viewer's right) is stretched out in front of her to the right and a little upward, its open hand with slender separate fingers is at the height of her chin, clearly away from her face, with empty background between the hand and the face; her rear arm (the arm on the viewer's left) hangs down in a soft curve, a little away from her body, its bare hand at the height of her hip; both hands are EMPTY; the ponytail, the ribbon and the skirt hang close to the body and do NOT fly out to the left: none of them reaches further to the left than her rear hand; the figure is clearly TALLER than it is wide (about two thirds as wide as it is tall), and the highest point of the picture is the top of the ponytail",
+  "recap": "slim adult young woman dancer with long wavy chestnut-brown hair (lighter than black) in one high ponytail, a gold hair comb, a violet flower and a small pink forehead gem, two large open amber-brown eyes, a closed high-necked orchid-violet bodice that covers chest and belly and runs into the skirt, long loose pale lilac sleeves with gold bracelets, a golden sash belt with a big round clasp, a long orchid-violet skirt with a gold hem over wide opaque pale lilac trousers, dark brown shoes with a gold strap, one bright pink silk ribbon over both elbows and one pink bow at her forward wrist, both hands empty, the forward arm stretched out to the right",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "opaque_parts": "the ponytail, the sleeves, the skirt, the trousers, the ribbon",
+  "extra_bans": [
+    "likeness to a character of any existing film, comic, book or game",
+    "bare belly, bare shoulders, bare legs, neckline, bikini top or see-through cloth",
+    "glow, aura, halo, light rays or shine, also not on the ribbon, the gem or the hands",
+    "music notes, hearts, petals, sparkles, smoke or particles",
+    "magic circle, orb or projectile",
+    "fan, wand, staff, sword or any object in her hands",
+    "witch hat, hood, crown or veil",
+    "pointed elf ears",
+    "hair covering a whole eye",
+    "two ponytails or loose open hair",
+    "long ribbon flying through the air",
+    "several shawls, chains or dangling tassels",
+    "skirt flying in the wind",
+    "scar or paint on the face",
+    "green or turquoise anywhere on the figure",
+    "letters, runes or symbols on the clothes",
+    "third arm or extra hand",
+    "mittens or thick cartoon hands",
+    "bare feet or high heels",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ],
+  "identity_ref": {
+    "path": "../refs/dancer-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character in almost exactly this pose (enlarged, so it looks blocky)",
+    "copy": "face, long wavy brown hair in its high ponytail, the gold hair comb, the violet flower and the forehead gem, body proportions, the closed violet costume with its gold edges, the belt, the long open violet skirt with its gold hem, the lilac trousers, the pink ribbon over her elbows, the gold bracelets, the shoes, the way she stands and all colours"
+  }
+}

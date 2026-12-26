@@ -1,0 +1,206 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "ninja",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a slim young kunoichi with a very high black ponytail tied with a red cord, a bright red scarf over her mouth with one long end behind her, a round steel shoulder guard, black bodice, wide puffed dark trousers and two short daggers in red sheaths, both hands empty",
+ "key": "green",
+ "promptLog": "requests/ninja-index-pending.json",
+ "design": {
+  "spec": "art/specs/ninja.json",
+  "ref": "art/refs/ninja-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 83,
+  "rulerColors": 32,
+  "beside": "sprites/spellblade/spellblade.png",
+  "take": 1,
+  "request": "art/pixel/ninja-ask-h83-r4",
+  "line": "#1e1318",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the top of the ponytail to the soles and about {columns} squares wide, and its head from the top of the hair to the chin is about 20 squares tall; every square is filled with ONE flat colour, and inside a square there is no finer line, no smaller dot and no gradient",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible between the fringe and the red scarf, and each eye is at least TWO squares tall: a dark grey pupil two squares tall with one square of eye white beside it, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; there is at least one row of skin between the eyes and the scarf, and no lock of hair crosses a pupil.",
+   "more": "The hair has the dark violet-grey of the SECOND image and is never pure black: exactly three clearly different violet-greys, a very dark one in the gaps between the locks, a medium one on the locks and a light one as a band of sheen across the fringe and along the ponytail, so that the single pointed locks can be told apart, and nothing in the hair is nearly black. The trousers are clearly lighter than the bodice, and the red of the scarf has three steps. The belt buckle is ONE round ring in a very PALE gold, at least FOUR squares wide and clearly lighter than the gold of the belt around it, so that it can be seen at once. Her rear hand lies in front of her forward shoulder as in the SECOND image: one dark line, one square wide, separates its fingers from the gold shoulder plates."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "steel",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same fair face with the same two open dark-grey eyes above the red scarf, the same dark violet-grey hair with its pointed fringe and the same high ponytail with its red cord",
+  "weapon": null,
+  "unarmed": "兩手一直是空的；手裡劍由特效畫。腰上兩把短刀收在紅刀鞘裡，不拔出來",
+  "keep": [
+   "her rear forearm (the arm on the viewer's left) stays bent across the front of her body, exactly as it is now",
+   "the scarf with its long end, the ponytail, the steel shoulder guard, the belt, the two daggers in their red sheaths, the wine-red cloth, the trousers and the shoes keep their design, their size, their colours and their place"
+  ],
+  "noAdded": "no weapon, no throwing star, no scroll, no third arm and no headband is added anywhere, and the daggers stay in their sheaths",
+  "noEffects": "there is no glow, no light, no smoke, no magic circle, no orb, no motion lines and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "施法：手舉到一半（來回共用）"
+  },
+  "cast": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    55,
+    22
+   ],
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：一指朝上舉在臉前停住＝cast_start（手裡劍套在指尖上轉，特效畫）",
+   "room": "10,8,14,3",
+   "motion": "her forward arm (the arm on the viewer's right) lifts the hand sign up in front of her: the elbow is bent and stays in front of her chest, the dark forearm points steeply UP and to the right, so that her hand is about FIFTEEN pixels HIGHER and about EIGHT pixels further to the RIGHT than now; it keeps the same hand sign as now, the index finger points straight UP with its tip at the height of her eyes, the other slender fingers are folded; the hand is EMPTY, nothing lies on the finger or above it, and there is a wide clear empty gap of about fifteen pixels between the finger and her face; nothing is left in the place where the hand was before; her head, face, eyes, hair and scarf stay exactly as they are now, in exactly the same place"
+  },
+  "release": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    59,
+    31
+   ],
+   "weapon": "none",
+   "changed": "groups",
+   "label": "施法：手臂往前甩直、手掌張開＝hit（手裡劍離手，由特效畫）",
+   "room": "10,8,16,3",
+   "motion": "she has just thrown something away toward the right and it is already out of the picture: her forward arm (the arm on the viewer's right) is stretched out COMPLETELY STRAIGHT toward the right edge, level at the height of her shoulders, and its bare hand is OPEN and EMPTY: the palm turned down, the slender separate fingers spread a little and pointing to the right, the fingertips about EIGHT pixels further to the RIGHT and about four pixels HIGHER than her raised index finger is now; nothing is left in the place where the hand was before; her head, face, eyes, hair and scarf stay exactly as they are now, in exactly the same place"
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "none",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,10,18,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 220,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

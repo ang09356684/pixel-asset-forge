@@ -1,0 +1,284 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "ogre",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "green",
+ "promptLog": "requests/ogre-index-pending.json",
+ "subject": "a huge tan-skinned ogre brute with short dark horns, one spiked iron pauldron on his rear shoulder and a ragged dark red loincloth, holding one heavy iron mace with a round spiked ball",
+ "design": {
+  "spec": "art/specs/ogre.json",
+  "ref": "art/refs/ogre-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 84,
+  "beside": "sprites/death_knight/death_knight.png",
+  "rulerColors": 32,
+  "take": 2
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same broad ogre face with the same red-orange eye, the same short ivory tusks and the same two short dark-grey horns",
+  "weapon": {
+   "noun": "mace",
+   "design": "a heavy one-handed iron mace: a thick reddish-brown wooden handle and one big round dark-iron ball with short thick spikes at its end",
+   "lengthCells": 42,
+   "lengthFrom": "his fist, seen from the side; now it points partly toward the viewer and so looks shorter,",
+   "heldIn": "his forward hand (the hand on the viewer's left)"
+  },
+  "keep": [
+   "the spiked iron pauldron stays only on his rear shoulder (on the viewer's right), the same size and in the same place on that shoulder",
+   "the belt with its round skull buckle and small bones, the dark red loincloth, both legs with their shin guards and both bare feet stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second weapon, no shield, no chain, no dust and no extra armour is added anywhere, and nothing is added on his front shoulder"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：抬起",
+   "room": "10,8,8,3",
+   "tip": [
+    6,
+    12
+   ],
+   "motion": "he starts to lift his mace for a heavy smash: his forward arm (the arm on the viewer's left, the one that holds the mace) bends at the elbow, so that his fist is in front of his belly, about four pixels farther to the LEFT and about seven pixels higher than now, just above the height of the belt buckle, clearly LOWER than his chin; the mace points steeply UP from his fist and leans only a little forward to the left, now seen from the side with its whole handle, so that the spiked ball is in the empty space in front of his nose and his mouth, with a clear empty gap between the spikes and his face; the ball is NOT farther to the left than it is now, and the farthest spike stays lower than the tips of his horns; the mace and the arm do not cover his face; his other arm (on the viewer's right) with its iron bracer stays at his side with the hand in a fist; his head, his chest and his face stay as they are now; the place in front of his front knee where the spiked ball was before is now empty background",
+   "take": 1
+  },
+  "windup": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：舉錘蓄力",
+   "room": "12,16,8,3",
+   "tip": [
+    39,
+    2
+   ],
+   "motion": "he holds his mace raised for a heavy smash: his forward arm (the arm on the viewer's left, the one that holds the mace) is lifted in front of him with the elbow bent, so that his fist is to the LEFT of his face at the height of his nose and his mouth, clearly LOWER than his eye, about seventeen pixels farther to the left and about twenty-nine pixels higher than now, with a clear empty gap between the fist and his face, and the mace leans BACK from his fist over his head: it points up and toward the RIGHT at about forty-five degrees, seen from the side with its whole handle, so that the spiked ball is just above his forehead, in front of his front horn, and the farthest spike is no more than nine pixels higher than the tips of his horns; the handle passes in front of his forehead through the empty space and does not cover his eye, his nose or his mouth; nothing reaches farther to the right than his pauldron; his other arm (on the viewer's right) with its iron bracer stays at his side with the hand in a fist; his upper body leans back a very little toward the right and his mouth opens wider in a snarl; the place in front of his front knee where the spiked ball was before is now empty background",
+   "take": 1
+  },
+  "swing": {
+   "take": 1,
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：錘子打在身上＝hit",
+   "request": "art/pixel/ogre-ask-strike",
+   "image": "art/inbox/ogre-strike-take1.jpg",
+   "read": "art/pixel/ogre-strike-g1",
+   "readName": "ogre-strike",
+   "tip": [
+    0,
+    34
+   ]
+  },
+  "strike": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：錘子往下帶到腳邊（打中後 45 ms）",
+   "room": "36,6,6,3",
+   "tip": [
+    0,
+    69
+   ],
+   "motion": "he is in the middle of a heavy downward smash toward the left: his whole upper body and head lean FORWARD toward the left by about five pixels, his forward arm (the arm that holds the mace, on the viewer's left) reaches out from the shoulder toward the left, almost straight, and slopes only a little downward, so that his fist is far in front of his chest just below the height of his chin, about sixteen pixels farther to the left and about seventeen pixels HIGHER than now, clearly above the belt; the mace slopes DOWNWARD from that fist: the handle runs from the fist down to the lower left, about thirty degrees below level, seen from the side with its whole handle, and the spiked ball at its end is LOWER than the fist, about sixteen pixels lower, with the middle of the ball at the same height as the skull buckle of his belt; the ball is the part of the picture that is farthest to the LEFT, about thirty pixels farther left and about eleven pixels higher than the ball is now; the mace does not point upward and the ball is not beside his chest or his face; his other arm (on the viewer's right) is ONE complete arm hanging at his side: the upper arm comes down from under the pauldron, the elbow is bent a little, the forearm goes on down beside his hip, the iron bracer is wrapped around that forearm just above the wrist, and his closed tan fist follows directly below the bracer; the bracer is never a loose piece of iron at his hip, and the forearm does not lie across his belly or cover the belt; this arm stays close to his body and does not go farther right than his back foot; his mouth is wide open in a roar; the place in front of his front knee where the spiked ball was before is now empty background",
+   "round": 2,
+   "take": 1
+  },
+  "follow": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：砸完，錘頭停在地上",
+   "room": "28,6,6,3",
+   "tip": [
+    0,
+    78
+   ],
+   "motion": "he has just finished a heavy downward smash toward the left: his upper body leans FORWARD toward the left by about five pixels, his forward arm (the arm that holds the mace, on the viewer's left) is stretched forward and down toward the lower left, so that his fist is about fifteen pixels farther to the left than now and at the same height as now, just below the height of the skull buckle of his belt, with an empty gap between the fist and his belly, and the mace points down and forward from his fist toward the lower left at about forty-five degrees, seen from the side with its whole handle, so that the spiked ball RESTS ON THE GROUND well to the left of his front foot, about twenty-two pixels farther left and about ten pixels lower than the ball is now: its lowest spikes touch the ground at exactly the same level as the sole of his front foot, neither above it nor sunk into it, the ball is whole and round, and about twenty-four pixels of empty ground lie between the ball and the toes of his front foot; his other arm (on the viewer's right) with its iron bracer stays at his side with the hand in a fist; his teeth are clenched in an angry grimace; the place right in front of his front knee where the ball was before is now empty background or only the handle of the mace",
+   "take": 1
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/ogre-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": false,
+   "points": 10,
+   "request": {
+    "extra": "He walks in place toward the LEFT with slow, heavy, SHORT steps: when a foot is set down in front, the two feet are clearly closer together than they are in the first frame, about two thirds of that distance, never farther apart; he walks keeping exactly the same three-quarter view facing left as in the first frame for the whole clip; he never turns toward the camera or away. His two thick legs step in turn: the front leg and the back leg swing forward and back one after the other, the knees bend, and one bare foot is always flat on the ground line. His forward hand (on the viewer's left) grips the same mace for the whole clip: the mace keeps pointing forward and down in front of his front knee exactly as in the first frame, swings only a very little with the step, never reaches farther forward than it does in the first frame, never touches the ground and never changes its length. His other arm swings a little at his side with an empty fist. His head, his horns, the pauldron on his rear shoulder, the belt and the buckle keep their shape; the red loincloth sways a little. No dust, no stones, no shadow, no ground line and no effects appear."
+   }
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    720,
+    680,
+    380,
+    120,
+    200,
+    680
+   ],
+   "eyes": "27,17:26,18:34,17:35,17:36,17:34,18",
+   "lid": "#825e3d"
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk",
+   "loop": "cycle",
+   "ms": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ],
+   "pick": [
+    108,
+    110,
+    111,
+    113,
+    114,
+    115,
+    117,
+    119,
+    121,
+    123,
+    125,
+    127
+   ],
+   "lock": {
+    "parts": [
+     "torso:24,30,56,47:interior:0.15",
+     "head:22,0,50,31:interior:0:@torso",
+     "pauldron:50,8,71,28:interior:0:@torso"
+    ],
+    "review": "review/ogre-walk-lock/compare-before-after.png"
+   }
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "38,16,10,4"
+   },
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 110
+    },
+    {
+     "pose": "windup",
+     "ms": 260
+    },
+    {
+     "pose": "swing",
+     "ms": 45,
+     "event": "hit"
+    },
+    {
+     "pose": "strike",
+     "ms": 45
+    },
+    {
+     "pose": "follow",
+     "ms": 200
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "38,16,10,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "hurt",
+     "ms": 160
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--walk-stride",
+   "42"
+  ]
+ }
+}

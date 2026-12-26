@@ -1,0 +1,176 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "necromancer-hurt",
+ "size": [
+  77,
+  83
+ ],
+ "cells": 3216,
+ "colours": 47,
+ "palette": [
+  "#100d0e",
+  "#121011",
+  "#171515",
+  "#1e1b1c",
+  "#282426",
+  "#342138",
+  "#352c2d",
+  "#382859",
+  "#3b2840",
+  "#3d3737",
+  "#3f3849",
+  "#473b3a",
+  "#4b2b52",
+  "#4b423f",
+  "#56335e",
+  "#573783",
+  "#5f473b",
+  "#653c71",
+  "#693f75",
+  "#6a5e64",
+  "#6f4e36",
+  "#766d7a",
+  "#7a563c",
+  "#7b747f",
+  "#846144",
+  "#89736c",
+  "#938991",
+  "#987048",
+  "#a08870",
+  "#a2784c",
+  "#a2999d",
+  "#aa8051",
+  "#b09e80",
+  "#b1abab",
+  "#b58c5b",
+  "#b88c84",
+  "#b8ab8b",
+  "#c09762",
+  "#c4bfbd",
+  "#c89e92",
+  "#c8b59a",
+  "#d2cecb",
+  "#d7d3d0",
+  "#d8c8a9",
+  "#e5d7ba",
+  "#f3decc",
+  "#faf5eb"
+ ],
+ "feet": {
+  "middle": 26.5,
+  "row": 82
+ },
+ "anchor": [
+  39.0,
+  83
+ ],
+ "change": "he is knocked back by a hard hit coming from the right (the side he faces): his whole upper body, head and crown tilt back toward the left edge of the picture (the shoulders move about three pixels to the left), his eyes are squeezed shut and his mouth is open in a cry; his long hair swings out behind him; his free rear arm (on the viewer's left) flies out a little behind him; his staff leans back a little with him; the staff stays in his forward hand (the hand on the viewer's right), almost upright, exactly as long as it is now and exactly the same design, with the same skull of the same size; the crown, the skull belt buckle, the trousers, the boots and the torn lower edge of the cloak keep their design, their size and their colours; no second staff, no third arm, no hat, no hood and no extra armour is added anywhere; he keeps exactly the same view facing right; there is no magic circle, no glow, no light, no flame, no smoke, no orb, no floating skull and no particles anywhere, and the eye sockets of the staff's skull stay plain black; his feet stay exactly where they are; nothing else changes",
+ "masterAt": [
+  3,
+  0
+ ],
+ "lattice": {
+  "cell": 17.975,
+  "offset": [
+   1.85,
+   1.11
+  ],
+  "equal": 2260,
+  "cells": 3098,
+  "share": 0.7295
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2280,
+  "cellsTaken": 1049,
+  "newCells": 277,
+  "cellsEmptied": 158,
+  "extraGroups": [
+   {
+    "cells": 64,
+    "emptied": 0,
+    "box": [
+     34,
+     61,
+     53,
+     73
+    ]
+   },
+   {
+    "cells": 13,
+    "emptied": 0,
+    "box": [
+     75,
+     67,
+     80,
+     74
+    ]
+   },
+   {
+    "cells": 28,
+    "emptied": 12,
+    "box": [
+     83,
+     74,
+     89,
+     83
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2332,
+ "masterCells": 3098,
+ "masterKeptShare": 0.7527,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   16,
+   13,
+   14
+  ],
+  "specks": 5,
+  "bareCells": 4,
+  "lineCellsAdded": 4,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/necromancer-hurt-take1-onkey.png",
+  "sha256": "b5e300e4f3342160d31cc9519f34b7d134473003c8a9dc7c0f1a0b918d5a7852"
+ },
+ "files": {
+  "sprite": "necromancer-hurt.png",
+  "review": "necromancer-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "anchorNote": "midway between the feet, by hand (the reader takes the rear foot only)",
+ "handFix": {
+  "script": "requests/necromancer-fix_poses.py",
+  "what": "the master's face moved (-2,-1), eyes shut, mouth open",
+  "cellsChanged": 120
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "shadowmancer",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 83,
+ "master": {
+  "path": "sprites/shadowmancer/shadowmancer.png",
+  "size": [
+   58,
+   83
+  ],
+  "anchor": [
+   28.0,
+   82.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    60,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    220,
+    100,
+    90
+   ],
+   "anchor": [
+    28.0,
+    82.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/shadowmancer-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    59,
+    83
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    29.0,
+    82.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/shadowmancer-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    58,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    28.0,
+    82.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/shadowmancer-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    48,
+    81
+   ],
+   [
+    48,
+    81
+   ],
+   [
+    48,
+    81
+   ],
+   [
+    48,
+    81
+   ],
+   [
+    48,
+    81
+   ],
+   [
+    48,
+    81
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3,
+   4
+  ],
+  "ramp": "arcane",
+  "offsetsFromAnchor": [
+   [
+    20.5,
+    -0.5
+   ],
+   [
+    20.5,
+    -0.5
+   ],
+   [
+    20.5,
+    -0.5
+   ],
+   [
+    20.5,
+    -0.5
+   ],
+   [
+    20.5,
+    -0.5
+   ],
+   [
+    20.5,
+    -0.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/shadowmancer-px"
+}

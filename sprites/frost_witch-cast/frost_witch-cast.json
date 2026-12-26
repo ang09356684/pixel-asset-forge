@@ -1,0 +1,150 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "frost_witch-cast",
+ "size": [
+  61,
+  76
+ ],
+ "cells": 2659,
+ "colours": 54,
+ "palette": [
+  "#101528",
+  "#12182a",
+  "#14192d",
+  "#1e2438",
+  "#212a4d",
+  "#252f52",
+  "#2c3761",
+  "#30303a",
+  "#364376",
+  "#3b3a3f",
+  "#3d486c",
+  "#3d6a9c",
+  "#3e4c84",
+  "#40424e",
+  "#42508b",
+  "#4b4a46",
+  "#4c5e99",
+  "#505054",
+  "#51639c",
+  "#596486",
+  "#5a4636",
+  "#5a5a5e",
+  "#5d74ad",
+  "#5e74a0",
+  "#606166",
+  "#639cc8",
+  "#6680b2",
+  "#6a6b72",
+  "#6b5e57",
+  "#6c8db6",
+  "#6e819e",
+  "#6ecae8",
+  "#74747b",
+  "#7694b8",
+  "#7aa0be",
+  "#7c94cc",
+  "#808086",
+  "#86aac7",
+  "#8a6a50",
+  "#8c8d91",
+  "#92c6e2",
+  "#97b7cd",
+  "#97f0fa",
+  "#99989c",
+  "#a2c2d3",
+  "#afb0b0",
+  "#b09c7a",
+  "#b7b7b8",
+  "#c1e4f2",
+  "#c5ccd1",
+  "#dbdcdc",
+  "#e0e2e2",
+  "#e4d9bd",
+  "#f0fbfd"
+ ],
+ "feet": {
+  "middle": 39.0,
+  "row": 74
+ },
+ "anchor": [
+  37.0,
+  76
+ ],
+ "change": "she casts a spell toward the left: her forward arm (the arm on the viewer's left) is stretched forward toward the left edge at the height of her chest with the elbow still a little bent, the open palm of the ice gauntlet facing left and the claws spread; only the edge of the cloak right beside that arm may move a little with it; her hood with the white fur, her face with both eyes, both braids, the belt and the rest of the cloak stay exactly as they are now, in exactly the same place; the ice gauntlet keeps exactly its size, its colours and its four short claws and stays on her forward arm from the elbow to the fingertips; the cloak, its hem and both fur boots stay exactly as they are now, in exactly the same place, flat on the ground; no staff, no wand, no second gauntlet, no third arm and no extra armour is added anywhere, and her other arm stays hidden under the cloak; she keeps facing left with the same low hood with the same ring of white fur, the same shadowed face with two small ice-blue eyes, the same two dark-blue braids and the same indigo-blue fur cloak; nothing is in or around the claw hand: no magic circle, no flying ice, no snowflakes, no glow, no orb, no light, no mist and no particles anywhere; her feet stay where they are; nothing else changes",
+ "masterAt": [
+  6,
+  0
+ ],
+ "lattice": {
+  "cell": 10.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2270,
+  "cells": 2558,
+  "share": 0.8874
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2275,
+  "cellsTaken": 474,
+  "newCells": 205,
+  "cellsEmptied": 116,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2289,
+ "masterCells": 2558,
+ "masterKeptShare": 0.8948,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   18,
+   24,
+   42
+  ],
+  "specks": 4,
+  "bareCells": 4,
+  "lineCellsAdded": 4,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/frost_witch-cast-take1-onkey.png",
+  "sha256": "1776d2204d92adab303ad0ca266c81dfc810ed8398967f3f81aba2c4ff4bc318"
+ },
+ "files": {
+  "sprite": "frost_witch-cast.png",
+  "review": "frost_witch-cast-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "handFix": {
+  "script": "requests/frost_witch-fix_poses.py",
+  "what": "the master's gauntlet, 6 left and 9 up; body from the master"
+ }
+}

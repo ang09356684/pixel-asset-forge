@@ -1,0 +1,162 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "fire_mage-hurt-light",
+ "size": [
+  52,
+  72
+ ],
+ "cells": 1831,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#020202",
+  "#160f0e",
+  "#191210",
+  "#221e1f",
+  "#241412",
+  "#2c1f1b",
+  "#343032",
+  "#393335",
+  "#3c1714",
+  "#40241d",
+  "#441816",
+  "#501915",
+  "#522e21",
+  "#5e1714",
+  "#5e241e",
+  "#623422",
+  "#66281e",
+  "#741c16",
+  "#76362c",
+  "#7e3b22",
+  "#811d17",
+  "#8a3718",
+  "#8c2016",
+  "#8c4325",
+  "#952415",
+  "#9f2816",
+  "#9f3e14",
+  "#a2563e",
+  "#aa2c17",
+  "#ad6045",
+  "#af7558",
+  "#b54916",
+  "#be3213",
+  "#c07556",
+  "#c66118",
+  "#c88460",
+  "#ce3e14",
+  "#d7741a",
+  "#d84a0d",
+  "#da6317",
+  "#e18221",
+  "#e98e26",
+  "#eb962a",
+  "#efbe90",
+  "#f5ac39",
+  "#f8bb3f",
+  "#fccb5b",
+  "#fffefd"
+ ],
+ "feet": {
+  "middle": 22.5,
+  "row": 70
+ },
+ "anchor": [
+  23.0,
+  71
+ ],
+ "change": "he flinches from a hit coming from the left (the side he faces): his head is thrown back a little, his eyes are squeezed shut and his upper body leans back a little toward the right edge of the picture; the long dark robe and its ragged red and orange cloth hem stay exactly as they are; no staff, no book and no extra armour is added anywhere; he keeps facing left with the same pale stern face under the same red-orange hood; nothing is in or around his hands: no fire, no glow, no orb, no light, no smoke, no particles; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 15.975,
+  "offset": [
+   1.6,
+   1.62
+  ],
+  "equal": 1315,
+  "cells": 1836,
+  "share": 0.7162
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1329,
+  "cellsTaken": 601,
+  "newCells": 115,
+  "cellsEmptied": 121,
+  "extraGroups": [
+   {
+    "cells": 15,
+    "emptied": 4,
+    "box": [
+     69,
+     50,
+     73,
+     58
+    ]
+   },
+   {
+    "cells": 96,
+    "emptied": 26,
+    "box": [
+     65,
+     57,
+     84,
+     71
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1352,
+ "masterCells": 1836,
+ "masterKeptShare": 0.7364,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 5,
+  "bareCells": 5,
+  "lineCellsAdded": 6,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/fire_mage-hurt-light-take1-onkey.png",
+  "sha256": "613c37d34f5f6175bea104d926e204a2c2d356a7278a6e081e5ebf74b0b8c467"
+ },
+ "files": {
+  "sprite": "fire_mage-hurt-light.png",
+  "review": "fire_mage-hurt-light-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

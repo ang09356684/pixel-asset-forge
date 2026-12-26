@@ -1,0 +1,224 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "summoner",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a slim young summoner with very long pale ash-blond hair, violet flowers and one tall violet feather on her head, a violet dress of pointed panels with gold edges, holding one short golden staff with a round ring at its top",
+ "key": "green",
+ "promptLog": "requests/summoner-index-pending.json",
+ "design": {
+  "spec": "art/specs/summoner.json",
+  "ref": "art/refs/summoner-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "take": 1,
+  "request": "art/pixel/summoner-ask-h83",
+  "height": 83,
+  "rulerColors": 32,
+  "beside": "sprites/sorceress/sorceress.png",
+  "line": "#1e1318",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the tip of the feather to the soles and about {columns} squares wide, the tip of the feather of the second figure lies on the same horizontal line as the tip of the feather of the first figure, NOTHING of the second figure lies in the upper third of the picture, and her head from the top of the hair to the chin is about 20 squares tall; every square is filled with ONE flat colour, and inside a square there is no finer line, no smaller dot and no gradient",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible below the fringe, and each eye is at least TWO squares tall: under one dark upper lash a warm-brown iris two squares tall, its lower square clearly lighter than its upper square, with one square of eye white beside it, the far eye just as clear as the near eye, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; no lock of hair and no part of the outline crosses an iris.",
+   "more": "The hair is painted in exactly three clearly different beige blonds: a warm grey-brown in the gaps between the locks, a beige blond on the locks and a light cream as a band of sheen across the fringe and along the long locks. The skirt panels are at least TWO clear steps lighter than the underskirt and the bodice, and the gold edge of each panel is one unbroken line. The narrow rear sleeve is a light lilac patch at least FOUR squares wide. The clasp is ONE plain pale-gold diamond at least FOUR squares wide, clearly lighter than the belt. The feather is one solid pointed shape at least THREE squares wide, clearly lighter than the flowers. The ring of the staff is one closed circle about THIRTEEN squares across, its band TWO squares thick; the bar through it is TWO squares wide, the star on it is one solid shape FIVE squares across, and to the left and to the right of the bar the background is seen through the ring. The rod is one straight unbroken line TWO squares wide. In ONE place the second figure is narrower than the first figure: the rear edge of the skirt and of the long hair, the one toward the left edge of the picture, hangs straight down close to the leg, about ONE square nearer to the leg than on the first figure."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "arcane",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--set-root",
+   "$WS/sets/summoner-px",
+   "--master",
+   "$WS/sprites/summoner/summoner.png"
+  ]
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same fair face with the same two open warm-brown eyes, the same very long pale ash-blond hair with its fringe, its violet hairband, its two violet flowers and its one short feather that points back to the left",
+  "weapon": {
+   "noun": "staff",
+   "design": "one plain, straight golden rod with one round golden ring at its top; one upright bar with a small solid star in its middle runs through the ring, the rest of the ring is empty",
+   "lengthCells": 59,
+   "lengthFrom": "its lower end",
+   "heldIn": "her forward hand (the hand on the viewer's right)"
+  },
+  "keep": [
+   "the long hair behind her back, the flowers and the feather stay exactly as they are now, in exactly the same place",
+   "the dress below the belt, the belt with its clasp and both boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second staff, no book, no animal, no creature, no hat, no third arm and no extra ornament is added anywhere",
+  "noEffects": "there is no portal, no magic circle, no glow, no light, no mist, no orb, no flames, no sparkles and no particles anywhere; inside the ring of the staff there is only its bar with the small star"
+ },
+ "poses": {
+  "raise": {
+   "take": 1,
+   "given": true,
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：法杖收到身前立直（來回共用）",
+   "room": "10,8,14,3",
+   "motion": "she draws the staff in and sets it UPRIGHT in front of her: her forward arm (the arm on the viewer's right) is bent, its elbow close to her ribs, and its hand is closed around the rod at the height of her chest, about twenty-one pixels to the right of the middle between her feet, at the same spot of the rod as now, CLOSE UNDER the ring: only about seven pixels of the rod are seen between her hand and the lower edge of the ring; the rod stands exactly VERTICAL, about twenty-one pixels to the right of the middle between her feet, and its lower end hangs free in front of her dress, as high as the middle of the skirt; the ring at its top is seen from the FRONT as a full round circle of the same size as now, its centre at the height of her mouth and its top edge no higher than her fringe, so that the whole ring is clearly LOWER than the top of her head, and between the ring and her hair and face there is a clear empty gap; her rear hand (the hand on the viewer's left) has let go of the staff and lies flat on her chest, with slender separate fingers; the place in front of her body where the staff was before now shows the dress and the belt; nothing covers her face; her head, face, eyes, hair, flowers and feather stay exactly as they are now, in exactly the same place"
+  },
+  "cast": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    59,
+    20
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：手臂伸直、杖頭圓環舉在前方＝cast_start（門由特效畫）",
+   "room": "10,8,16,3",
+   "motion": "she holds the ring of the staff out in front of her like an open gate: her forward arm (the arm on the viewer's right) is stretched out FORWARD to the right at the height of her shoulder, its elbow is in front of her body, about fourteen pixels to the right of the middle between her feet, and its hand is about twenty-four pixels to the right of the middle between her feet, closed around the rod at the same spot as now, a little below the ring; the wide sleeve hangs down from this forearm; the rod now stands steeply UP and leans only a little to the right, its lower end hangs free in front of her dress, as high as the hem of the dress; the ring at its top is seen from the FRONT as a full round circle of the same size as now, its centre is in the empty space in front of her at the height of her eyes, about twenty-eight pixels to the right of the middle between her feet, and between the ring and her face there is a wide clear empty gap; the inside of the ring shows only the bar with the small star and empty background; her rear arm (the arm on the viewer's left) is bent, its hand has let go of the staff and is raised OPEN in front of her chest with the palm to the right and slender separate fingers; the place in front of her body where the staff was before now shows the dress and the belt; neither the staff nor a hand covers her face; her head, face, eyes, hair, flowers and feather stay exactly as they are now, in exactly the same place"
+  },
+  "release": {
+   "emitter": [
+    61,
+    20
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "施法：上身和法杖往前送 2 格＝hit（靈獸從門裡撲出，由特效畫）"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "jumpOk": [
+    [
+     3,
+     4
+    ]
+   ],
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,10,18,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 220,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

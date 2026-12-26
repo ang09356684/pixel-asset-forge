@@ -1,0 +1,169 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "undead_knight-windup",
+ "size": [
+  61,
+  86
+ ],
+ "cells": 2990,
+ "colours": 47,
+ "palette": [
+  "#000000",
+  "#000209",
+  "#0e0e0f",
+  "#121213",
+  "#1b1a1e",
+  "#231922",
+  "#231f24",
+  "#282328",
+  "#2b292c",
+  "#2c1d28",
+  "#312d30",
+  "#382433",
+  "#383236",
+  "#3f393a",
+  "#423431",
+  "#433948",
+  "#452e50",
+  "#473e3d",
+  "#492d42",
+  "#4e3931",
+  "#4f3146",
+  "#4f4440",
+  "#514a48",
+  "#563a64",
+  "#56504d",
+  "#5e3e6c",
+  "#5e5a5a",
+  "#605653",
+  "#665d58",
+  "#6a467a",
+  "#6c635e",
+  "#76685e",
+  "#786e68",
+  "#81776e",
+  "#8626b8",
+  "#8b8279",
+  "#929191",
+  "#94877a",
+  "#9e9184",
+  "#aa9c8e",
+  "#b5a997",
+  "#c1b49c",
+  "#ccbfae",
+  "#d4caac",
+  "#dcdddb",
+  "#ded4b4",
+  "#f8f0d8"
+ ],
+ "feet": {
+  "middle": 33.0,
+  "row": 86
+ },
+ "anchor": [
+  33.5,
+  87
+ ],
+ "change": "he pulls his sword back for a big slash: his sword arm (the arm on the viewer's left) is raised with the elbow bent, so that his sword hand is just above the front of his crown, and the sword points BACKWARD over his head toward the right edge of the picture, almost level, rising only slightly, so that its tip is above his rear shoulder and at most five pixels higher than the top of his crown; the sword does not cover his face; his upper body leans back a little toward the right; the place beside the horse's ears where the sword stood before is now empty background; the sword keeps exactly its size, curve and design: one straight double-edged sword with a plain dark steel blade with pale edges and a short spiked dark-iron crossguard, exactly as long as it is now (about twenty-one pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the sword was held before; the horse does not move at all: its head, ears, neck, mane, body, all four legs, tail, bridle, chest strap and saddle cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, head and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps facing left with the same bare skull face under the same spiked crown; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  2
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 2625,
+  "cells": 2854,
+  "share": 0.9198
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2630,
+  "cellsTaken": 457,
+  "newCells": 237,
+  "cellsEmptied": 100,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2634,
+ "masterCells": 2854,
+ "masterKeptShare": 0.9229,
+ "newColours": 3,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 20,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 1,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/undead_knight-windup-take1-onkey.png",
+  "sha256": "89e1197e23a6e5f979bb127aa32f668be5f0df4b2628b2704db8ea3669271166"
+ },
+ "files": {
+  "sprite": "undead_knight-windup.png",
+  "review": "undead_knight-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  0,
+  4
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/undead_knight-windup-g1/undead_knight-windup.png",
+  "guard": [
+   23,
+   9
+  ],
+  "tip": [
+   49,
+   1
+  ],
+  "shift": [
+   -6,
+   2
+  ],
+  "keepTip": 12.0,
+  "width": 2.5,
+  "lengthBefore": 27.2,
+  "lengthAfter": 20.9,
+  "cellsCleared": 69,
+  "cellsMoved": 44,
+  "cropMoved": [
+   0,
+   2
+  ]
+ }
+}

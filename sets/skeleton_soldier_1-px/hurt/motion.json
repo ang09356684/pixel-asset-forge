@@ -1,0 +1,125 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "skeleton_soldier_1_hurt",
+ "frames": {
+  "path": "frames/skeleton_soldier_1-hurt-final",
+  "sha256": "85a66fdadd7c1704ce575d9c024ee3a7c1f97f04cd0cef3a34492bd48ef59ee2"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  35,
+  23,
+  107,
+  97
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#120d07",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0005,
+  0.3228,
+  0.4457,
+  0.3228,
+  0.0005
+ ],
+ "clipDrift": [
+  0.0,
+  0.3218,
+  0.4447,
+  0.3218,
+  0.0
+ ],
+ "warnings": [
+  "the drawings differ from the sprite on 22 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 45): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 0,
+   "cells": 2027,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 1,
+   "cells": 2027,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 1,
+   "cells": 2032,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 1,
+   "cells": 2027,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 0,
+   "cells": 2027,
+   "videoFrame": 4
+  }
+ ],
+ "durationsMs": [
+  40,
+  70,
+  150,
+  80,
+  80
+ ],
+ "totalMs": 420,
+ "loopPolicy": "oneshot",
+ "events": [],
+ "frameSize": [
+  72,
+  74
+ ],
+ "anchor": [
+  40.5,
+  73.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  838,
+  858,
+  858,
+  838,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

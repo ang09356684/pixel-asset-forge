@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/tide_captain-hurt_from_master.py",
+ "kind": "pose",
+ "name": "tide_captain-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  27.0,
+  71
+ ],
+ "size": [
+  45,
+  72
+ ],
+ "cells": 1742,
+ "madeFrom": "the master: head 3, chest 2-1 columns back; eyes shut"
+}

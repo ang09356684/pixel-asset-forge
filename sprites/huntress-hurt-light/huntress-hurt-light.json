@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "huntress-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  29.5,
+  82
+ ],
+ "size": [
+  58,
+  82
+ ],
+ "cells": 2649,
+ "madeFrom": "sprites/huntress/huntress.png by requests/huntress-lean.json"
+}

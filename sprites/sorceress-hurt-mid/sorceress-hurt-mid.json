@@ -1,0 +1,144 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "sorceress-hurt",
+ "size": [
+  64,
+  82
+ ],
+ "cells": 3073,
+ "colours": 53,
+ "palette": [
+  "#0e0807",
+  "#1c1417",
+  "#241a1d",
+  "#302024",
+  "#382b39",
+  "#432c4f",
+  "#452e2a",
+  "#4d3a4a",
+  "#57342e",
+  "#5a3386",
+  "#5a4659",
+  "#6236a2",
+  "#654276",
+  "#684137",
+  "#6e41bd",
+  "#6f4b7b",
+  "#744d43",
+  "#746b3b",
+  "#805b4e",
+  "#845493",
+  "#8c6c7b",
+  "#936c9a",
+  "#94552e",
+  "#9c54d0",
+  "#a3879a",
+  "#a4745e",
+  "#a83252",
+  "#a9527c",
+  "#b17037",
+  "#b7886e",
+  "#b94846",
+  "#c1a4ae",
+  "#c66296",
+  "#c6967f",
+  "#cb8e49",
+  "#d14b6b",
+  "#d24e6b",
+  "#d54c67",
+  "#d678e3",
+  "#df667e",
+  "#df8479",
+  "#dfb499",
+  "#e0a554",
+  "#e1827a",
+  "#e28078",
+  "#e4d5d2",
+  "#e697db",
+  "#e8c2a4",
+  "#f1c364",
+  "#f8b6bd",
+  "#fddc84",
+  "#fee6fe",
+  "#fee8ce"
+ ],
+ "feet": {
+  "middle": 33.5,
+  "row": 80
+ },
+ "anchor": [
+  34.0,
+  81
+ ],
+ "change": "she flinches from a hit coming from the right (the side she faces): her head is thrown back, her eyes are shut tight, her mouth is open, her shoulders hunch up, her upper body, head and hat lean back toward the left edge of the picture, and her knees bend a little; the golden staff stays upright in her forward hand (the hand on the viewer's right), exactly as it is held now; her feet stay where they are; nothing else changes",
+ "masterAt": [
+  -1,
+  -4
+ ],
+ "lattice": {
+  "cell": 19.975,
+  "offset": [
+   1.29,
+   1.7
+  ],
+  "equal": 1597,
+  "cells": 3132,
+  "share": 0.5099
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 1632,
+  "cellsTaken": 1460,
+  "newCells": 200,
+  "cellsEmptied": 256
+ },
+ "masterCellsKept": 1874,
+ "masterCells": 3132,
+ "masterKeptShare": 0.5983,
+ "newColours": 7,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   14,
+   8,
+   7
+  ],
+  "specks": 4,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/sorceress-hurt-take2.jpg",
+  "sha256": "fbddc35717010037512c5670d007d1584ba3e63c62f384ef7eff980975e0a82a"
+ },
+ "files": {
+  "sprite": "sorceress-hurt.png",
+  "review": "sorceress-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

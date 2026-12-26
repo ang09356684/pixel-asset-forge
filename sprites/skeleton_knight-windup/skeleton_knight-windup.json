@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/skeleton_knight-fix_poses.py",
+ "kind": "pose",
+ "name": "skeleton_knight-windup",
+ "masterAt": [
+  -1,
+  -4
+ ],
+ "anchor": [
+  34.5,
+  74
+ ],
+ "size": [
+  63,
+  74
+ ],
+ "cells": 2409,
+ "madeFrom": "art/pixel/skeleton_knight-windup-g1"
+}

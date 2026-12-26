@@ -1,0 +1,135 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "frost_witch_idle",
+ "frames": {
+  "path": "frames/frost_witch-idle-prog",
+  "sha256": "f70e6a659398c7f231a114d8e18155b3f375f8b3852b611327b951bde39ab7d2"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  1,
+  58,
+  79
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#12182a",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0,
+  0.0747,
+  0.0,
+  0.0012,
+  0.0,
+  0.0747
+ ],
+ "clipDrift": [
+  0.0,
+  0.0739,
+  0.0,
+  0.0012,
+  0.0,
+  0.0739
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 55,
+   "cells": 2558,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 56,
+   "cells": 2521,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 55,
+   "cells": 2558,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 55,
+   "cells": 2558,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 55,
+   "cells": 2558,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 56,
+   "cells": 2521,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  700,
+  650,
+  380,
+  120,
+  200,
+  650
+ ],
+ "totalMs": 2700,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  57,
+  78
+ ],
+ "anchor": [
+  32.0,
+  77.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1260,
+  1260,
+  3,
+  3,
+  1260,
+  1260
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

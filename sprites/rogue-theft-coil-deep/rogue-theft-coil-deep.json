@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/rogue-fix_steal.py",
+ "kind": "pose",
+ "name": "rogue-theft-coil-deep",
+ "masterAt": [
+  -1,
+  -15
+ ],
+ "anchor": [
+  26.0,
+  71
+ ],
+ "size": [
+  63,
+  71
+ ],
+ "cells": 1933,
+ "madeFrom": "coil, take 1, the body two rows lower"
+}

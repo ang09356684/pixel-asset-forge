@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "naga",
+ "size": [
+  63,
+  86
+ ],
+ "cells": 2879,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#09080a",
+  "#100d14",
+  "#191519",
+  "#1e1027",
+  "#1f1349",
+  "#211c29",
+  "#2d1836",
+  "#2e2736",
+  "#351a14",
+  "#3a3147",
+  "#3d1e49",
+  "#49415f",
+  "#4a1468",
+  "#4d264f",
+  "#4e2517",
+  "#544445",
+  "#555480",
+  "#5d3068",
+  "#655b6d",
+  "#67351c",
+  "#6a6ea2",
+  "#6c374e",
+  "#713f80",
+  "#7c3a95",
+  "#7e441e",
+  "#802c56",
+  "#8d91be",
+  "#905424",
+  "#907f8a",
+  "#935351",
+  "#943c6b",
+  "#95589b",
+  "#a86c2d",
+  "#ad6cb0",
+  "#aea4b2",
+  "#bc8231",
+  "#c08670",
+  "#c481c1",
+  "#c7cbd7",
+  "#cb903b",
+  "#d49982",
+  "#e1ad4a",
+  "#edb594",
+  "#eec25a",
+  "#f3dbc1",
+  "#fbde83",
+  "#fdf1cf"
+ ],
+ "feet": {
+  "middle": 34.5,
+  "row": 85
+ },
+ "anchor": [
+  34.0,
+  86
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.1,
+    -0.4
+   ],
+   "equal": 2622,
+   "cells": 2622,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.5
+   ],
+   "flat": 16635,
+   "flatUnshifted": 16635,
+   "cells": 16640
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 1
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    0,
+    0,
+    0
+   ],
+   "specks": 23,
+   "bareCells": 34,
+   "lineCellsAdded": 43,
+   "closed": true,
+   "offset": [
+    0,
+    -1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 86,
+ "masterHeightRows": 80,
+ "solesBelowMasters": 0.04,
+ "warnings": [
+  "the redrawn body is 86 rows tall, its ruler's 80: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/naga-redraw-take1-onkey.png",
+  "sha256": "821f63ed11cb7a63bda0cf34b4d3676176951bb4c8314bbf0e521694f7e9524f"
+ },
+ "files": {
+  "sprite": "naga.png",
+  "how": "naga-how.png",
+  "review": "naga-review.png",
+  "grounds": "naga-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   58,
+   80
+  ],
+  "colours": 30,
+  "targetHeight": 80,
+  "heightAsked": 80,
+  "heightMade": 80,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  35.0,
+  86
+ ],
+ "anchorNote": "set by requests/naga-anchor.py: the middle of the coil on the ground (lowest 3 rows); she has no feet"
+}

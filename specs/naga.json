@@ -1,0 +1,282 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "naga",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "green",
+ "promptLog": "requests/naga-index-pending.json",
+ "subject": "stern pale snake-bodied warrior queen with long black hair, a dark crown with two tall curved golden horns, a violet flower over the ear, a complete cuirass of dark violet and gold scale armour from the collar to the belt, a gold belt, one golden claw gauntlet with long talons, and instead of legs one thick black-scaled snake's body with broad violet belly plates and a thin curled tail",
+ "design": {
+  "spec": "requests/naga-design.json",
+  "ref": "requests/naga-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 80,
+  "beside": "sprites/banshee/banshee.png",
+  "rulerColors": 32,
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same pale stern face with the same dark eyes and closed lips, the same dark crown with its two tall golden horns, the same violet flower and the same long black hair",
+  "weapon": null,
+  "unarmed": "娜迦沒有拿武器，用前手的金爪手套刺；蛇身的光和鱗片由遊戲用程式畫",
+  "keep": [
+   "the golden claw gauntlet stays on her forward hand, with three long talons and a thumb talon of the same length as now",
+   "her other arm (on the viewer's right) with its dark bracer hangs at her side exactly where it is now",
+   "the scale cuirass covers her whole torso and both shoulders exactly as it does now; it, the gold belt and the cloth strips keep their design and move with the body",
+   "the black loop on the ground and the curled tail stay exactly as they are now, in exactly the same place, and the violet column stays on the ground at exactly the same place"
+  ],
+  "noAdded": "no weapon, no second golden claw, no legs, no third arm, no extra hand and no second tail are added anywhere",
+  "noEffects": "there is no claw trail, no slash, no glow, no magic, no dust and no particles anywhere",
+  "feet": "free"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：抬爪",
+   "room": "8,6,6,3",
+   "tip": [
+    1,
+    25
+   ],
+   "motion": "she lifts her golden claw against someone in front of her: her forward arm (the arm on the viewer's left) is bent at the elbow, so that the forearm is LEVEL and the golden hand is in the empty space in front of her chest, the palm open and turned to the left, the talons spread, the highest talon as high as her chin and the lowest as high as her belt; there is empty space between the golden hand and her body; the hand and the arm do not cover her face; the arm does not grow: from the shoulder to the tips of the talons it is only as long as the distance from the tips of her golden horns down to the middle of her cuirass; her head and her body stay as they are now; the place in front of her belt where the golden hand was before is now empty background",
+   "take": 1
+  },
+  "windup": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：蓄力",
+   "room": "6,6,14,3",
+   "tip": [
+    1,
+    35
+   ],
+   "motion": "she draws herself back like a snake that is about to bite: her whole upper body leans BACK toward the right and sinks a little, so that the violet column bends into a clear S, and her head is pushed a little forward and down with the chin low; her forward arm (the arm on the viewer's left) is bent sharply: the elbow points forward to the left, as high as her shoulder, and the golden hand hangs from the raised wrist in front of her shoulder, just to the left of her chin and clearly BELOW her eyes, with the talons together and pointing to the lower left; there is a small empty gap between the golden hand and her face; nothing covers her eyes, her nose or her lips; the arm does not grow: from the shoulder to the tips of the talons it is only as long as the distance from the tips of her golden horns down to the middle of her cuirass; her long hair swings back to the right; the place in front of her belt where the golden hand was before is now empty background",
+   "take": 1
+  },
+  "strike": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "room": "22,8,6,3",
+   "tip": [
+    1,
+    33
+   ],
+   "motion": "she shoots forward like a snake that bites and drives her golden talons into someone who stands in front of her at the left: her whole upper body is thrown FORWARD toward the left, the violet column leans to the left with it, and her face is straight above the front edge of the violet column; her forward arm (the arm on the viewer's left) is STRAIGHT and slopes a little down toward the left, so that the golden hand is far in front of her in the empty space to the left of the violet column: the wrist is as high as her ribs, the talons are stretched out together and point to the left and a little down, and the tips of the talons are as high as her belt; the talons are the part of the picture that is farthest to the LEFT, in front of the front edge of the violet column by almost the height of her head from the tips of the horns to the chin; the arm does not cover her face; the arm does not grow: from the shoulder to the tips of the talons it is only as long as the distance from the tips of her golden horns down to the middle of her cuirass; her long hair streams back to the right; the place in front of her belt where the golden hand was before is now empty background",
+   "take": 1
+  },
+  "follow": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：收勢",
+   "room": "12,6,6,3",
+   "tip": [
+    1,
+    52
+   ],
+   "motion": "she has just torn downward with her golden talons: her upper body still leans FORWARD a little toward the left; her forward arm (the arm on the viewer's left) is nearly straight and slopes down toward the lower left, so that the golden hand is in the empty space to the left of the violet column, the talons half closed and pointing down, the wrist as high as her belt and the lowest talon as high as the ragged ends of the cloth strips, far above the ground; the arm does not grow: from the shoulder to the tips of the talons it is only as long as the distance from the tips of her golden horns down to the middle of her cuirass; her long hair still swings back to the right",
+   "take": 1
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  },
+  "crawl1": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "推進 1/6：前緣伸出 1 格，尾尖留在後面（母圖改，不送圖片）",
+   "given": true
+  },
+  "crawl2": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "推進 2/6：前緣伸出 3 格（母圖改，不送圖片）",
+   "given": true
+  },
+  "crawl3": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "推進 3/6：最寬，上半身下沉 1 格（母圖改，不送圖片）",
+   "given": true
+  },
+  "crawl4": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "推進 4/6：最寬，蛇圈開始收，髮尾跟著沉下（母圖改，不送圖片）",
+   "given": true
+  },
+  "crawl5": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "推進 5/6：蛇圈再收 2 格（母圖改，不送圖片）",
+   "given": true
+  },
+  "crawl6": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "推進 6/6：快回到站姿，上半身回到原位，髮尾還低 1 格（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    640,
+    480,
+    120,
+    140,
+    680
+   ],
+   "eyes": "28,16:29,16:30,16",
+   "lid": "#edb594"
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "crawl",
+   "loop": "cycle",
+   "pick": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "ms": [
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "30,12,20,4"
+   },
+   "jumpOk": [
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 80
+    },
+    {
+     "pose": "windup",
+     "ms": 280
+    },
+    {
+     "pose": "strike",
+     "ms": 90,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 150
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "30,12,20,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--walk-stride",
+   "24",
+   "--rare-max",
+   "0"
+  ]
+ },
+ "clips": {
+  "crawl": {
+   "file": "sprites/naga/naga.png",
+   "frames": "frames/naga-crawl",
+   "measure": false
+  }
+ }
+}

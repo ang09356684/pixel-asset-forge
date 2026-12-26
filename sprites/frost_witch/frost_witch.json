@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "frost_witch",
+ "size": [
+  55,
+  76
+ ],
+ "cells": 2558,
+ "colours": 54,
+ "palette": [
+  "#101528",
+  "#12182a",
+  "#14192d",
+  "#1e2438",
+  "#212a4d",
+  "#252f52",
+  "#2c3761",
+  "#30303a",
+  "#364376",
+  "#3b3a3f",
+  "#3d486c",
+  "#3d6a9c",
+  "#3e4c84",
+  "#40424e",
+  "#42508b",
+  "#4b4a46",
+  "#4c5e99",
+  "#505054",
+  "#51639c",
+  "#596486",
+  "#5a4636",
+  "#5a5a5e",
+  "#5d74ad",
+  "#5e74a0",
+  "#606166",
+  "#639cc8",
+  "#6680b2",
+  "#6a6b72",
+  "#6b5e57",
+  "#6c8db6",
+  "#6e819e",
+  "#6ecae8",
+  "#74747b",
+  "#7694b8",
+  "#7aa0be",
+  "#7c94cc",
+  "#808086",
+  "#86aac7",
+  "#8a6a50",
+  "#8c8d91",
+  "#92c6e2",
+  "#97b7cd",
+  "#97f0fa",
+  "#99989c",
+  "#a2c2d3",
+  "#afb0b0",
+  "#b09c7a",
+  "#b7b7b8",
+  "#c1e4f2",
+  "#c5ccd1",
+  "#dbdcdc",
+  "#e0e2e2",
+  "#e4d9bd",
+  "#f0fbfd"
+ ],
+ "feet": {
+  "middle": 30.5,
+  "row": 75
+ },
+ "anchor": [
+  31.0,
+  76
+ ],
+ "key": "green",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   6.5,
+   6.5
+  ],
+  "lattice": {
+   "cell": 6.5,
+   "offset": [
+    0.0,
+    -0.5
+   ],
+   "equal": 2536,
+   "cells": 2554,
+   "share": 0.993
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.5
+   ],
+   "flat": 16972,
+   "flatUnshifted": 16912,
+   "cells": 17024
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    18,
+    24,
+    42
+   ],
+   "specks": 1,
+   "bareCells": 4,
+   "lineCellsAdded": 6,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 0.993,
+ "heightRows": 76,
+ "masterHeightRows": 75,
+ "solesBelowMasters": 0.08,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/frost_witch-redraw-take1-onkey.png",
+  "sha256": "1db15fff946c941f03c3e79afdc979b3ab0f993d74f3438ea73274d528d3660a"
+ },
+ "files": {
+  "sprite": "frost_witch.png",
+  "how": "frost_witch-how.png",
+  "review": "frost_witch-review.png",
+  "grounds": "frost_witch-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   55,
+   76
+  ],
+  "colours": 16,
+  "targetHeight": 76,
+  "heightAsked": 76,
+  "heightMade": 76,
+  "lowered": []
+ },
+ "fixedBy": "requests/frost_witch-fix_master.py: 675 cells drawn again (gauntlet, braids, belt, icicle hem, tufts), outline closed with 1 cells, anchor between both boots; `source` is the untouched picture"
+}

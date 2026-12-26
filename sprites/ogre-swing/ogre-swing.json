@@ -1,0 +1,139 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "ogre-strike",
+ "size": [
+  107,
+  84
+ ],
+ "cells": 4019,
+ "colours": 47,
+ "palette": [
+  "#000000",
+  "#16110d",
+  "#1c1511",
+  "#211c19",
+  "#2a2120",
+  "#302d2b",
+  "#35150f",
+  "#39261a",
+  "#3e3937",
+  "#402e20",
+  "#493323",
+  "#504640",
+  "#521f14",
+  "#563a26",
+  "#5f422c",
+  "#60524a",
+  "#6a4a30",
+  "#6b5c56",
+  "#712819",
+  "#76675f",
+  "#795637",
+  "#7a422c",
+  "#807169",
+  "#825e3d",
+  "#87543a",
+  "#8b6643",
+  "#8c7e74",
+  "#956d47",
+  "#9b3110",
+  "#9b8e84",
+  "#9d744d",
+  "#a47d54",
+  "#ab9f96",
+  "#af865a",
+  "#b09872",
+  "#b9ada4",
+  "#bb9163",
+  "#c69c6b",
+  "#cfa573",
+  "#d0c4bb",
+  "#d7ae7b",
+  "#dcb580",
+  "#dfd4cd",
+  "#e6c18c",
+  "#efd19c",
+  "#f48d31",
+  "#f5d7aa"
+ ],
+ "feet": {
+  "middle": 95.0,
+  "row": 83
+ },
+ "anchor": [
+  95.5,
+  84
+ ],
+ "change": "he is in the middle of a heavy downward smash toward the left: his whole upper body and head lean FORWARD toward the left by about five pixels, his forward arm (the arm that holds the mace, on the viewer's left) has swung down from in front of his head and is stretched out toward the left, so that his fist is well in front of his chest, a little below the height of his chin, about sixteen pixels farther to the left and about seventeen pixels higher than now, the elbow only a little bent, and the mace points forward and DOWN from his fist toward the lower left, about thirty degrees below level, seen from the side with its whole handle, so that the spiked ball is at the height of his belt and is the part of the picture that is farthest to the LEFT, about twenty-eight pixels farther left than the ball is now; his other arm (on the viewer's right) is ONE complete arm hanging at his side: the upper arm comes down from under the pauldron, the elbow is bent a little, the forearm goes on down beside his hip, the iron bracer is wrapped around that forearm just above the wrist, and his closed tan fist follows directly below the bracer; the bracer is never a loose piece of iron at his hip, and the forearm does not lie across his belly or cover the belt; this arm stays close to his body and does not go farther right than his back foot; his mouth is wide open in a roar; the place in front of his front knee where the spiked ball was before is now empty background; the mace keeps exactly its size, curve and design: a heavy one-handed iron mace: a thick reddish-brown wooden handle and one big round dark-iron ball with short thick spikes at its end, exactly as long as it is now (about forty-two pixels from his fist, seen from the side; now it points partly toward the viewer and so looks shorter, to the tip, NOT longer); nothing is left in the place where the mace was held before; the spiked iron pauldron stays only on his rear shoulder (on the viewer's right), the same size and in the same place on that shoulder; the belt with its round skull buckle and small bones, the dark red loincloth, both legs with their shin guards and both bare feet stay exactly as they are now, in exactly the same place; no second weapon, no shield, no chain, no dust and no extra armour is added anywhere, and nothing is added on his front shoulder; he keeps facing left with the same broad ogre face with the same red-orange eye, the same short ivory tusks and the same two short dark-grey horns; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  30,
+  0
+ ],
+ "lattice": {
+  "cell": 16.0,
+  "offset": [
+   -0.0,
+   0.5
+  ],
+  "equal": 3094,
+  "cells": 3719,
+  "share": 0.8319
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 3105,
+  "cellsTaken": 1310,
+  "newCells": 709,
+  "cellsEmptied": 411,
+  "extraGroups": []
+ },
+ "masterCellsKept": 3118,
+ "masterCells": 3719,
+ "masterKeptShare": 0.8384,
+ "newColours": 2,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 2,
+  "bareCells": 3,
+  "lineCellsAdded": 4,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/ogre-strike-take1-onkey.png",
+  "sha256": "1f09c7649cd9507958e62efe303b91e943e58ca571b9fa594e81274c73c0b1fd"
+ },
+ "files": {
+  "sprite": "ogre-strike.png",
+  "review": "ogre-strike-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

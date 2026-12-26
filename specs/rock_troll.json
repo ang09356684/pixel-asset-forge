@@ -1,0 +1,257 @@
+{
+  "schema": "forge.character.v1",
+  "slug": "rock_troll",
+  "side": "enemy",
+  "facing": "left",
+  "type": "melee",
+  "walks": true,
+  "key": "blue",
+  "promptLog": "requests/rock_troll-index-pending.json",
+  "subject": "huge heavy troll built entirely of rounded grey-brown boulders with thin dark joints, a bald cracked stone head with a heavy brow, one small pale eye and a wide closed grim mouth, one great boulder for the rear shoulder, very thick long arms with big stone hands and a few patches of yellow-green moss, with two empty hands",
+  "design": {
+    "spec": "requests/rock_troll-design.json",
+    "ref": "requests/rock_troll-rest-ref.png",
+    "take": 1
+  },
+  "master": {
+    "height": 84,
+    "beside": "sprites/ogre/ogre.png",
+    "rulerColors": 32,
+    "take": 3
+  },
+  "prompt": {
+    "pronoun": "he",
+    "identity": "the same bald cracked stone head with the same heavy brow, the same small pale eye, the same wide closed mouth and the same massive chin",
+    "weapon": null,
+    "unarmed": "石巨人空手，用前面那隻石拳打；碎石由遊戲用程式畫",
+    "keep": [
+      "both hands stay empty; a closed fist is one big block of stone with four thick fingers and a thumb",
+      "his other arm (on the viewer's right) with its great shoulder boulder hangs at his side exactly where it is now",
+      "every boulder keeps its shape, its size and its place on the body, and the moss stays in the same few patches",
+      "both legs and both stone feet stay exactly as they are now, in exactly the same place"
+    ],
+    "noAdded": "no weapon, no rock in the hand, no third arm, no extra hand, no horns and no clothes are added anywhere",
+    "noEffects": "there is no trail, no flying stones, no dust, no cracks in the ground, no glow and no particles anywhere"
+  },
+  "poses": {
+    "raise": {
+      "weapon": "none",
+      "changed": "groups",
+      "label": "攻擊：抬手",
+      "room": "10,6,6,3",
+      "tip": [
+        1,
+        31
+      ],
+      "motion": "he makes a fist and lifts it for a heavy punch: his forward arm (the arm on the viewer's left) is bent at the elbow, so that the forearm is LEVEL and points to the left; the forward hand is closed to a fist, and the middle of the fist moves from where the middle of that hand is now about 3 squares to the LEFT and about 25 squares UP, so that it is in the empty space in front of his chest, lower than his chin and far above his waist; the fist and the arm do not cover his face; the arm does not grow: from the shoulder to the knuckles it is exactly as long as it is now, about 30 squares, never longer, and just as thick; the fist is about 12 squares wide; his head and his chest stay exactly as they are now; the place in front of his front thigh where the forward forearm and hand were before is now empty background, and nobody and nothing else is in the picture",
+      "take": 1,
+      "given": true
+    },
+    "windup": {
+      "weapon": "none",
+      "changed": "groups",
+      "label": "攻擊：蓄力",
+      "room": "8,8,8,3",
+      "tip": [
+        1,
+        16
+      ],
+      "motion": "he holds his stone fist up beside his face, ready for a punch: his upper body and his head lean BACK a very little, so that his whole head moves from where it is now about 2 squares to the RIGHT; his forward arm (the arm on the viewer's left) is bent sharply: the elbow is in front of his chest, about as high as his chin, and the forearm stands straight UP in the empty space to the left of his face; the forward hand is closed to a fist, and the middle of the fist moves from where the middle of that hand is now straight UP by about 43 squares, so that it is beside his brow, to the left of it, its top only a very little higher than the top of his bald head; there is a small empty gap between the fist and the forearm on one side and his brow and nose on the other side; nothing covers his eye, his nose, his mouth or his chin; the fist is beside the head, NOT over the top of the head; the arm does not grow: from the shoulder to the knuckles it is exactly as long as it is now, about 30 squares, never longer, and just as thick; the fist is about 12 squares wide; his mouth stays closed and his brow is lowered; the place in front of his front thigh where the forward forearm and hand were before is now empty background, and nobody and nothing else is in the picture",
+      "take": 1,
+      "given": true
+    },
+    "strike": {
+      "weapon": "none",
+      "changed": "groups",
+      "label": "攻擊：命中＝hit",
+      "room": "20,6,6,3",
+      "tip": [
+        1,
+        42
+      ],
+      "motion": "he throws one heavy straight stone punch through the empty air, forward and DOWN toward the lower left: his upper body and his head lean FORWARD, so that his whole head moves from where it is now about 4 squares to the LEFT and about 3 squares DOWN; his forward arm (the arm on the viewer's left) is now STRAIGHT and slopes from the shoulder down toward the lower left, halfway between level and straight down; the forward hand is closed to a fist, and the middle of the fist moves from where the middle of that hand is now about 15 squares to the LEFT and about 7 squares UP, so that it is far in front of him in the empty space, exactly as high as his WAIST, clearly lower than his chest and clearly higher than his knees; the knuckles point to the lower left and are the part of the picture that is farthest to the LEFT; it is NOT a blow on the ground: the fist is far above the ground; the arm does not cover his face; the arm does not grow: from the shoulder to the knuckles it is exactly as long as it is now, about 30 squares, never longer, and just as thick; the fist is about 12 squares wide; his mouth stays closed, grim; the place in front of his front thigh where the forward forearm and hand were before is now empty background, and nobody and nothing else is in the picture",
+      "take": 1,
+      "given": true
+    },
+    "follow": {
+      "weapon": "none",
+      "changed": "groups",
+      "label": "攻擊：收拳（用抬手改，不送圖片）",
+      "room": "12,6,6,3",
+      "tip": [
+        1,
+        31
+      ],
+      "motion": "he has just punched and draws the fist back: his upper body and his head still lean FORWARD a little, so that his whole head moves from where it is now about 2 squares to the LEFT and about 1 square DOWN; his forward arm (the arm on the viewer's left) is half bent, the elbow in front of his ribs, the forearm sloping a little down toward the left; the forward hand is closed to a fist, and the middle of the fist moves from where the middle of that hand is now about 7 squares to the LEFT and about 11 squares UP, so that it is in the empty space in front of his belly, a little higher than his waist; the arm does not cover his face; the arm does not grow: from the shoulder to the knuckles it is exactly as long as it is now, about 30 squares, never longer, and just as thick; the fist is about 12 squares wide; the place in front of his front thigh where the forward forearm and hand were before is now empty background, and nobody and nothing else is in the picture",
+      "given": true
+    },
+    "hurt-light": {
+      "weapon": "none",
+      "changed": "groups",
+      "label": "受傷：輕（母圖改，不送圖片）",
+      "given": true
+    },
+    "hurt": {
+      "weapon": "none",
+      "changed": "groups",
+      "label": "受傷：重（母圖改，不送圖片）",
+      "given": true
+    }
+  },
+  "clips": {
+    "walk": {
+      "file": "clips/rock_troll-walk-t01-veo31lite.mp4",
+      "stripGroundLine": true,
+      "measure": true,
+      "points": 10,
+      "request": {
+        "extra": "He walks in place toward the LEFT with very heavy, SHORT, plodding steps at an even pace: when a foot is set down in front, its heel lands right beside the toes of the other foot, so that there is no gap between the two feet and they are clearly closer together than in the first frame; the feet are never as far apart as in the first frame while he walks. Both legs and both stone feet keep exactly the grey-brown stone colours of the first frame for the whole clip: the leg that passes behind the other one never turns darker or black; the moss, the pale stones and the dark joints keep exactly the colours of the first frame. He keeps exactly the same three-quarter view facing left as in the first frame for the whole clip and never turns toward the camera or away. His two short thick stone legs step in turn: the front leg and the back leg swing forward and back one after the other, the knees bend, and one stone foot is always flat on the ground line; the rear foot never kicks up behind him. He does not run and does not lean farther forward than in the first frame. Both thick arms hang as in the first frame and swing only a little: the forward hand (on the viewer's left) never reaches farther forward than in the first frame, and the rear elbow never goes farther back than in the first frame; both hands stay empty. The body is hard stone: every boulder keeps its shape and its size, nothing bends like rubber, no stone comes loose and the moss stays in its place. The stone head stays level and keeps its shape, the mouth stays closed. No dust, no falling stones, no cracks, no shadow, no ground line and no effects appear."
+      }
+    },
+    "walk-body": {
+      "file": "clips/rock_troll-walk-t01-veo31lite.mp4",
+      "job": "jobs/rock_troll-px-walk",
+      "frames": "frames/rock_troll-walk-body"
+    }
+  },
+  "actions": {
+    "idle": {
+      "kind": "program",
+      "loop": "cycle",
+      "sequence": "b,d,b,bk,b,d",
+      "ms": [
+        860,
+        760,
+        400,
+        120,
+        240,
+        760
+      ],
+      "eyes": "22,12",
+      "lid": "#322a1c"
+    },
+    "walk": {
+      "kind": "clip",
+      "clip": "walk-body",
+      "loop": "cycle",
+      "pick": [
+        43,
+        48,
+        53,
+        58,
+        62,
+        67,
+        72,
+        77,
+        82,
+        29,
+        33,
+        38
+      ],
+      "ms": [
+        150,
+        150,
+        150,
+        100,
+        120,
+        115,
+        125,
+        125,
+        125,
+        105,
+        130,
+        125
+      ],
+      "jumpOk": [
+        [
+          7,
+          8
+        ]
+      ]
+    },
+    "attack": {
+      "kind": "compose",
+      "loop": "oneshot",
+      "base": {
+        "room": "30,18,12,4"
+      },
+      "jumpOk": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "frames": [
+        {
+          "pose": "master",
+          "ms": 60
+        },
+        {
+          "pose": "raise",
+          "ms": 130
+        },
+        {
+          "pose": "windup",
+          "ms": 290
+        },
+        {
+          "pose": "strike",
+          "ms": 110,
+          "event": "hit"
+        },
+        {
+          "pose": "follow",
+          "ms": 170
+        },
+        {
+          "pose": "master",
+          "ms": 90
+        }
+      ]
+    },
+    "hurt": {
+      "kind": "compose",
+      "loop": "oneshot",
+      "base": {
+        "room": "30,18,12,4"
+      },
+      "frames": [
+        {
+          "pose": "master",
+          "ms": 40
+        },
+        {
+          "pose": "hurt-light",
+          "ms": 80
+        },
+        {
+          "pose": "hurt",
+          "ms": 160
+        },
+        {
+          "pose": "hurt-light",
+          "ms": 80
+        },
+        {
+          "pose": "master",
+          "ms": 80
+        }
+      ]
+    }
+  },
+  "game": {
+    "style": "melee",
+    "extraArgs": [
+      "--walk-stride",
+      "61"
+    ]
+  }
+}

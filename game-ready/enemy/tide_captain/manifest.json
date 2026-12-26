@@ -1,0 +1,174 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "tide_captain",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 72,
+ "master": {
+  "path": "sprites/tide_captain/tide_captain.png",
+  "size": [
+   42,
+   72
+  ],
+  "anchor": [
+   27.0,
+   71.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    70,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    110,
+    260,
+    90,
+    170,
+    90
+   ],
+   "anchor": [
+    55.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 430,
+     "frame": 3
+    }
+   ],
+   "source": "sets/tide_captain-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    48,
+    72
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    27.0,
+    71.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/tide_captain-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    42,
+    72
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    720,
+    680,
+    400,
+    120,
+    160,
+    680
+   ],
+   "anchor": [
+    27.0,
+    71.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/tide_captain-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    50,
+    72
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    125,
+    125
+   ],
+   "anchor": [
+    30.0,
+    71.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/tide_captain-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   37
+  ],
+  "reach": 55.0,
+  "bladeTips": {
+   "2": [
+    46,
+    1
+   ],
+   "3": [
+    0,
+    37
+   ],
+   "4": [
+    8,
+    64
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 54.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 8,
+   "byColour": {
+    "#bc4845": 4,
+    "#cf4e48": 1,
+    "#963b40": 3
+   }
+  }
+ },
+ "setRoot": "sets/tide_captain-px"
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/summoner-fix_attack.py",
+ "kind": "pose",
+ "name": "summoner-cast",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  32.0,
+  85
+ ],
+ "size": [
+  71,
+  86
+ ],
+ "cells": 3488,
+ "madeFrom": "read picture, staff 10 and hand 6 cells down, the master's head"
+}

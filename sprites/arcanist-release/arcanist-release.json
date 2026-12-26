@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/arcanist-fix_attack.py",
+ "kind": "pose",
+ "name": "arcanist-release",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  26.0,
+  83
+ ],
+ "size": [
+  62,
+  83
+ ],
+ "cells": 2704,
+ "madeFrom": "read picture"
+}

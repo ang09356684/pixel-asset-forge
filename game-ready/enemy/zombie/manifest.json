@@ -1,0 +1,176 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "zombie",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 71,
+ "master": {
+  "path": "sprites/zombie/zombie.png",
+  "size": [
+   45,
+   71
+  ],
+  "anchor": [
+   24.0,
+   71.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    69,
+    71
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    130,
+    270,
+    100,
+    190,
+    90
+   ],
+   "anchor": [
+    48.0,
+    71.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 460,
+     "frame": 3
+    }
+   ],
+   "source": "sets/zombie-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    45,
+    71
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    24.0,
+    71.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/zombie-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    45,
+    71
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    820,
+    760,
+    520,
+    150,
+    150,
+    760
+   ],
+   "anchor": [
+    24.0,
+    71.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/zombie-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    55,
+    68
+   ],
+   "columns": 8,
+   "frames": 10,
+   "durationsMs": [
+    106,
+    165,
+    106,
+    106,
+    117,
+    120,
+    117,
+    113,
+    113,
+    137
+   ],
+   "anchor": [
+    32.0,
+    68.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/zombie-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   25
+  ],
+  "reach": 48.0,
+  "bladeTips": {
+   "1": [
+    10,
+    24
+   ],
+   "2": [
+    23,
+    32
+   ],
+   "3": [
+    1,
+    25
+   ],
+   "4": [
+    10,
+    40
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 35.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/zombie-px"
+}

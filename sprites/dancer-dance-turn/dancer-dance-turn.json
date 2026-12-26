@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dancer-fix_dance.py",
+ "kind": "pose",
+ "name": "dancer-dance-turn",
+ "masterAt": [
+  1,
+  2
+ ],
+ "anchor": [
+  26.0,
+  84
+ ],
+ "size": [
+  67,
+  85
+ ],
+ "cells": 2930,
+ "madeFrom": "turn, take 1, with the raised arm of knee; 9 columns forward"
+}

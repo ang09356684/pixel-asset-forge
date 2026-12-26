@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dragoon-fix_attack.py",
+ "kind": "pose",
+ "name": "dragoon-rush-hit",
+ "masterAt": [
+  0,
+  -7
+ ],
+ "anchor": [
+  28.5,
+  74
+ ],
+ "size": [
+  99,
+  76
+ ],
+ "cells": 3208,
+ "madeFrom": "hit, take 1, a shorter lance"
+}

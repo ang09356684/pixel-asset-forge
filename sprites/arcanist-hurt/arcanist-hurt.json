@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "arcanist-hurt",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  26.0,
+  83
+ ],
+ "size": [
+  53,
+  83
+ ],
+ "cells": 2716,
+ "madeFrom": "sprites/arcanist/arcanist.png by requests/arcanist-lean.json"
+}

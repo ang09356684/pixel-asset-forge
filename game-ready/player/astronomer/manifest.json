@@ -1,0 +1,183 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "astronomer",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 84,
+ "master": {
+  "path": "sprites/astronomer/astronomer.png",
+  "size": [
+   63,
+   84
+  ],
+  "anchor": [
+   30.0,
+   84.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    63,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    220,
+    100,
+    90
+   ],
+   "anchor": [
+    30.0,
+    84.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/astronomer-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    63,
+    84
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    30.0,
+    84.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/astronomer-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    63,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    30.0,
+    84.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/astronomer-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    71,
+    7
+   ],
+   [
+    71,
+    7
+   ],
+   [
+    71,
+    7
+   ],
+   [
+    71,
+    7
+   ],
+   [
+    71,
+    7
+   ],
+   [
+    71,
+    7
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "frost",
+  "offsetsFromAnchor": [
+   [
+    41.5,
+    -76.5
+   ],
+   [
+    41.5,
+    -76.5
+   ],
+   [
+    41.5,
+    -76.5
+   ],
+   [
+    41.5,
+    -76.5
+   ],
+   [
+    41.5,
+    -76.5
+   ],
+   [
+    41.5,
+    -76.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor; emitterShift: the spell starts this many cells in front of and above that cell",
+  "emitterShift": [
+   12,
+   20
+  ]
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/astronomer-px"
+}

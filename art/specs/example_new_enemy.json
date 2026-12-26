@@ -1,0 +1,32 @@
+{
+ "name": "example_new_enemy",
+ "subject": "a sturdy mine forewoman with one short pickaxe, an original character, an adult woman standing on the ground, full body",
+ "identity": "a broad, strong adult woman with a BIG head, the whole figure from the top of the cap to the soles only about FOUR heads tall: the chin lies about one quarter of the whole height below the top of the cap; a round weathered face with light brown skin, a short nose, a firm closed mouth and thick dark eyebrows; BOTH eyes are open, whole and clearly visible below the fringe, each one with a dark green pupil and clear eye white beside it; copper-red hair in exactly three clearly different tones (a deep rust brown in the gaps, a copper red as the main tone, a light orange band of sheen), a short fringe that ends ABOVE the eyebrows and ONE thick braid that hangs down behind her rear shoulder to the belt; a plain round grey-blue IRON CAP with a flat rim, one flat rivet in front and nothing standing up on it; a thick quilted work coat in dull TEAL that is closed up to the chin with a row of four big pale brass buttons, with long sleeves down to the wrists and a skirt of the coat that covers the hips and ends just above the knees; a wide dark brown leather belt with ONE square brass buckle; loose dark grey-brown trousers tucked into high heavy brown boots with thick pale soles; thick pale ochre leather gloves; the coat is the middle tone, the gloves, the buttons and the face are clearly lighter, the trousers and the belt are clearly darker, so that the arms, the coat, the belt and the legs can be told apart when the figure is small; all outlines are a very dark brown and never pure black, and no large part is filled with black; her ONE weapon is a short miner's pickaxe: one straight wooden handle about one third as long as she is tall and one curved head of bright steel at its upper end, with a long point on one side and a short flat blade on the other",
+ "pose": "a calm, ready fighting stance: standing upright on both feet, the feet a little apart and both flat on the ground on the same line, the knees a little bent, the body turned three-quarters toward the left; her forward arm (the arm on the viewer's left) is bent, the elbow close to her body, and that hand holds the pickaxe by the lower third of its handle in the empty space in front of her, at the height of her belt; the handle points up and a little to the left, the steel head is at the height of her chest, clearly LOWER than her chin, and does not cover the face, the coat buttons or the belt; the whole pickaxe is visible from the end of the handle to both ends of the head, with nothing covering it but her fingers; her other arm (on the viewer's right) hangs relaxed beside her body with an empty, loosely closed hand; the long point of the pickaxe is the part of the figure that is farthest to the LEFT, and the braid and the rear elbow are the farthest to the RIGHT; the whole figure is clearly taller than it is wide (about six parts wide to ten parts tall), and the highest point of the picture is the top of the iron cap",
+ "recap": "sturdy adult woman with a big head, a round face with two dark green eyes, copper-red hair with a short fringe and one thick braid behind her shoulder, a plain round grey-blue iron cap, a thick teal quilted coat closed up to the chin with four brass buttons and long sleeves, a brown belt with a square brass buckle, dark grey-brown trousers, high brown boots, pale ochre gloves and one short miner's pickaxe with a bright steel head in her forward hand",
+ "facing": "left",
+ "class": "mob",
+ "finish": "hd",
+ "key": "#ff00ff",
+ "genre": "a 2D fantasy battle game",
+ "pronoun": "she",
+ "opaque_parts": "the steel head of the pickaxe, the eyes, the braid and the narrow gaps between the fingers",
+ "extra_bans": [
+  "second person, animal, enemy or companion in the picture",
+  "likeness to a character of any existing film, comic, book or game",
+  "bare shoulders, bare arms, bare midriff, bare thighs or low neckline",
+  "tight or see-through clothing",
+  "pose of a fashion model, pushed-out hip or bent-back body",
+  "second weapon, shield, bag, lantern or tool",
+  "glow, aura, light rays, sparks, smoke, dust or particles",
+  "magic circle",
+  "flying object",
+  "letter, number, symbol or badge on the clothes",
+  "third arm or extra hand",
+  "cape, scarf or cloth blowing in the wind",
+  "ground, grass, stones or base under the feet",
+  "blood",
+  "white specks or white outline around the figure",
+  "no pixelation, no blocky pixels, no blur"
+ ]
+}

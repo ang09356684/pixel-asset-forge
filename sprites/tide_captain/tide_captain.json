@@ -1,0 +1,191 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "tide_captain",
+ "size": [
+  42,
+  72
+ ],
+ "cells": 1731,
+ "colours": 70,
+ "palette": [
+  "#1b110d",
+  "#1b353a",
+  "#1d393f",
+  "#1e130f",
+  "#202432",
+  "#222835",
+  "#241f1b",
+  "#2a484c",
+  "#2b241e",
+  "#305255",
+  "#335a5d",
+  "#366164",
+  "#38281e",
+  "#3c474c",
+  "#403326",
+  "#424c5d",
+  "#437c7f",
+  "#474339",
+  "#474f21",
+  "#4c3827",
+  "#4c5459",
+  "#515c6e",
+  "#557b79",
+  "#575e62",
+  "#576274",
+  "#5b6223",
+  "#5e6468",
+  "#623d1f",
+  "#636e26",
+  "#69563f",
+  "#6b4e2b",
+  "#6f7e8e",
+  "#727273",
+  "#727d28",
+  "#78d0d2",
+  "#7a949b",
+  "#7b7b7a",
+  "#7ba39f",
+  "#7d8a29",
+  "#845837",
+  "#88653d",
+  "#8f9696",
+  "#8fa3b4",
+  "#949495",
+  "#963b40",
+  "#9c8160",
+  "#a3c6c0",
+  "#a5a8a8",
+  "#a67d45",
+  "#ab3b3d",
+  "#acb2b3",
+  "#b29062",
+  "#b2c0be",
+  "#bc4845",
+  "#bc9b6e",
+  "#be9255",
+  "#c3cbcb",
+  "#c5ac87",
+  "#c89e5c",
+  "#ced1d0",
+  "#cf4e48",
+  "#cfe5dd",
+  "#dab168",
+  "#e15c51",
+  "#eacb90",
+  "#ec5a51",
+  "#eef3ef",
+  "#f6dca0",
+  "#fae9bc",
+  "#fefffe"
+ ],
+ "feet": {
+  "middle": 27.0,
+  "row": 70
+ },
+ "anchor": [
+  27.0,
+  71
+ ],
+ "key": "magenta",
+ "howZoom": 13,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    0.2,
+    0.2
+   ],
+   "equal": 1712,
+   "cells": 1712,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 18685,
+   "flatUnshifted": 18685,
+   "cells": 18688
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 1,
+   "bareCells": 31,
+   "lineCellsAdded": 38,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 71,
+ "masterHeightRows": 71,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/tide_captain-redraw-take1-onkey.png",
+  "sha256": "780d77c963d9520358c7715df3fdfe5d561e006eb7353958d3dc76b55098fd5b"
+ },
+ "files": {
+  "sprite": "tide_captain.png",
+  "how": "tide_captain-how.png",
+  "review": "tide_captain-review.png",
+  "grounds": "tide_captain-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   42,
+   72
+  ],
+  "colours": 28,
+  "targetHeight": 72,
+  "heightAsked": 72,
+  "heightMade": 72,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  27.5,
+  71
+ ],
+ "anchorNote": "set by requests/tide_captain-fix_master.py: midway between the two feet (the reader takes the rear one)",
+ "fixedBy": "requests/tide_captain-fix_master.py: skin tint, braid, barnacles, foot anchor"
+}

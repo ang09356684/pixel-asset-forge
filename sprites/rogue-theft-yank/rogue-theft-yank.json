@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/rogue-fix_steal.py",
+ "kind": "pose",
+ "name": "rogue-theft-yank",
+ "masterAt": [
+  -1,
+  -6
+ ],
+ "anchor": [
+  26.0,
+  80
+ ],
+ "size": [
+  62,
+  80
+ ],
+ "cells": 2109,
+ "madeFrom": "yank, take 1, the upper body leans back, both fists nearer to the belt"
+}

@@ -1,0 +1,163 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "ninja",
+ "size": [
+  56,
+  83
+ ],
+ "cells": 2410,
+ "colours": 48,
+ "palette": [
+  "#1c1416",
+  "#1e1318",
+  "#21171a",
+  "#262229",
+  "#312b37",
+  "#3b3640",
+  "#3f2925",
+  "#42131a",
+  "#493f4c",
+  "#524653",
+  "#58362a",
+  "#5a1d2f",
+  "#5e515c",
+  "#681c24",
+  "#6c432e",
+  "#6e616c",
+  "#76706e",
+  "#7c4d33",
+  "#812a42",
+  "#855f68",
+  "#862025",
+  "#8a7e8d",
+  "#8c623c",
+  "#91908c",
+  "#9c7042",
+  "#a42627",
+  "#a8875c",
+  "#a89e8a",
+  "#b08789",
+  "#b4b5b2",
+  "#ba2c2c",
+  "#bd4f30",
+  "#bf8e51",
+  "#c49399",
+  "#c7c9cc",
+  "#c98669",
+  "#cc9e5d",
+  "#d1352f",
+  "#d2a3a8",
+  "#d8b06e",
+  "#d9997b",
+  "#dad9cf",
+  "#e3a686",
+  "#f1d295",
+  "#f3bd9a",
+  "#fed5b4",
+  "#fefef6",
+  "#ffeac9"
+ ],
+ "feet": {
+  "middle": 32.5,
+  "row": 81
+ },
+ "anchor": [
+  33.0,
+  82
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.5,
+    0.5
+   ],
+   "equal": 2432,
+   "cells": 2432,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.5,
+    0.0
+   ],
+   "flat": 17014,
+   "flatUnshifted": 17014,
+   "cells": 17024
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    24
+   ],
+   "specks": 10,
+   "bareCells": 45,
+   "lineCellsAdded": 70,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 81,
+ "masterHeightRows": 81,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/ninja-redraw-take1-onkey.png",
+  "sha256": "ddea26909cce9fd56fe3733b8dadca8cd38a854dfa06190cb46c48bb1063425f"
+ },
+ "files": {
+  "sprite": "ninja.png",
+  "how": "ninja-how.png",
+  "review": "ninja-review.png",
+  "grounds": "ninja-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   55,
+   83
+  ],
+  "colours": 26,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 83,
+  "lowered": []
+ }
+}

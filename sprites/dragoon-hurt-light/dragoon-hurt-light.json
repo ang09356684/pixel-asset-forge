@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "dragoon-hurt-light",
+ "masterAt": [
+  1,
+  0
+ ],
+ "anchor": [
+  29.5,
+  81
+ ],
+ "size": [
+  73,
+  83
+ ],
+ "cells": 2722,
+ "madeFrom": "sprites/dragoon/dragoon.png by requests/dragoon-lean.json"
+}

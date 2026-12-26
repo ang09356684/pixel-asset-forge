@@ -1,0 +1,160 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "undead_knight-hurt",
+ "size": [
+  61,
+  83
+ ],
+ "cells": 2846,
+ "colours": 47,
+ "palette": [
+  "#000000",
+  "#000209",
+  "#0e0e0f",
+  "#121213",
+  "#1b1a1e",
+  "#231922",
+  "#231f24",
+  "#282328",
+  "#2b292c",
+  "#2c1d28",
+  "#312d30",
+  "#382433",
+  "#383236",
+  "#3f393a",
+  "#423431",
+  "#433948",
+  "#452e50",
+  "#473e3d",
+  "#492d42",
+  "#4e3931",
+  "#4f3146",
+  "#4f4440",
+  "#514a48",
+  "#563a64",
+  "#56504d",
+  "#5e3e6c",
+  "#5e5a5a",
+  "#605653",
+  "#665d58",
+  "#6a467a",
+  "#6c635e",
+  "#76685e",
+  "#786e68",
+  "#81776e",
+  "#8626b8",
+  "#8a8c8c",
+  "#8b8279",
+  "#929191",
+  "#94877a",
+  "#9e9184",
+  "#aa9c8e",
+  "#b5a997",
+  "#c1b49c",
+  "#ccbfae",
+  "#dcdddb",
+  "#ded4b4",
+  "#f8f0d8"
+ ],
+ "feet": {
+  "middle": 33.0,
+  "row": 81
+ },
+ "anchor": [
+  33.5,
+  82
+ ],
+ "change": "the rider is knocked back by a hard hit coming from the left (the side he faces): his whole upper body, his skull and his crown tilt back toward the right edge of the picture (his shoulders move about four pixels to the right), his skull tips back so that it faces up toward the upper left and his jaw hangs wide open, and his sword arm is pulled straight; the sword and the hand that holds it stay exactly where they are now, upright beside the horse's ears, the sword exactly as long and exactly the same design; the horse does not move at all: its head, ears, neck, mane, body, all four legs, tail, bridle, chest strap and saddle cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, head and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps exactly the same view facing left; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   0.65,
+   -0.6
+  ],
+  "equal": 2319,
+  "cells": 2854,
+  "share": 0.8125
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2332,
+  "cellsTaken": 686,
+  "newCells": 181,
+  "cellsEmptied": 188,
+  "extraGroups": [
+   {
+    "cells": 47,
+    "emptied": 15,
+    "box": [
+     45,
+     38,
+     56,
+     48
+    ]
+   },
+   {
+    "cells": 44,
+    "emptied": 0,
+    "box": [
+     57,
+     40,
+     69,
+     50
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2351,
+ "masterCells": 2854,
+ "masterKeptShare": 0.8238,
+ "newColours": 2,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 24,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 7,
+  "bareCells": 4,
+  "lineCellsAdded": 6,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/undead_knight-hurt-take1-onkey.png",
+  "sha256": "35ae78c437309b96b802be03b1dd247e7203ebf4c937ccf46295cb6d3382a527"
+ },
+ "files": {
+  "sprite": "undead_knight-hurt.png",
+  "review": "undead_knight-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

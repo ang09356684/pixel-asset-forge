@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/naga-crawl_from_master.py",
+ "kind": "pose",
+ "name": "naga-crawl4",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "anchor": [
+  34.0,
+  85
+ ],
+ "size": [
+  67,
+  85
+ ],
+ "cells": 3029,
+ "madeFrom": "push 4 of 6"
+}

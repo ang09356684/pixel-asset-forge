@@ -1,0 +1,258 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "goblin_2",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "magenta",
+ "promptLog": "requests/goblin_2-index-pending.json",
+ "subject": "stocky bright-green goblin raider with a dark-iron helmet crowned by curved bone spines with dark red tips, one spiked steel pauldron on his rear shoulder and a ragged rust-brown kilt, holding one broad saw-toothed sword",
+ "design": {
+  "spec": "requests/goblin_2-design.json",
+  "ref": "requests/goblin_2-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 72,
+  "beside": "sprites/banshee/banshee.png",
+  "rulerColors": 32,
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same long hooked nose, the same orange eye, the same helmet with its pale rim and cheek guard and the same six bone spines",
+  "weapon": {
+   "noun": "sword",
+   "design": "a broad rust-brown blade with big crooked thorn-like teeth along both edges, a bare pale steel point that hooks to one side, a small iron crossguard and a short brown grip",
+   "lengthCells": 27,
+   "lengthFrom": "the crossguard",
+   "heldIn": "his forward hand (the hand on the viewer's left)"
+  },
+  "keep": [
+   "the spiked pauldron stays only on his rear shoulder (on the viewer's right), the same size and in the same place on that shoulder",
+   "the belt with its round buckle, the cloth flap, the ragged kilt, both legs and both boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second weapon, no shield and no cape is added anywhere, and nothing is added on his front shoulder"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：舉起",
+   "room": "8,18,6,3",
+   "tip": [
+    22,
+    1
+   ],
+   "motion": "he lifts his saw-toothed sword for a heavy downward chop: his forward arm (the arm on the viewer's left, the one that holds the sword) is RAISED with the elbow bent, so that his fist is in the empty space to the left of his nose, as high as his eye, far ABOVE his belt: about ten pixels farther to the left and about thirty pixels higher than now, with a small empty gap between the fist and his nose; the sword stands straight UP from the fist, its hooked point leaning a little toward the right, in front of the helmet without covering the helmet, a spine or his face; the sword does not grow: from the crossguard to the point it is only as long as his head is high from the chin to the top of the helmet without the spines; his other arm (on the viewer's right) with its iron bracer stays beside his hip exactly where it is now; the place in front of his belt and his knee where the sword was before is now empty background",
+   "take": 1,
+   "given": true
+  },
+  "windup": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：蓄力",
+   "room": "10,17,8,3",
+   "tip": [
+    35,
+    1
+   ],
+   "motion": "he holds his saw-toothed sword raised over his head for a heavy downward chop: his forward arm (the arm on the viewer's left, the one that holds the sword) is RAISED with the elbow bent, so that his fist is in the empty space just to the left of the pointed brow plate of the helmet, as high as the brow plate, far ABOVE his chin: about ten pixels farther to the left and about thirty-six pixels higher than now, and the sword leans BACK from the fist over his head: it points up and toward the RIGHT at about fifty degrees above level, just above the bone spines, so that all the spines can still be seen below the blade; the sword does not grow: from the crossguard to the point it is only as long as his head is high from the chin to the top of the helmet without the spines; nothing covers his face; nothing reaches farther to the right than his kilt does now; his upper body leans back a very little toward the right and his mouth opens wider in a snarl; his other arm (on the viewer's right) with its iron bracer stays beside his hip with the hand in a fist; the place in front of his belt and his knee where the sword was before is now empty background",
+   "take": 1,
+   "given": true
+  },
+  "strike": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "room": "30,6,6,3",
+   "tip": [
+    1,
+    25
+   ],
+   "motion": "his heavy downward chop lands on an enemy who stands in front of him at the left: his upper body and his head lean FORWARD toward the left by about three pixels; his forward arm (the arm that holds the sword, on the viewer's left) is RAISED to the height of his shoulder and reaches out level in front of him toward the left, so that his fist is level with his chin, in the empty space to the left of his chin and below the tip of his nose, far ABOVE his belt: about fifteen pixels farther to the left and about twenty-one pixels higher than now; the sword continues the line of the arm to the left: it lies nearly LEVEL, seen from the side with its whole blade and all its teeth, and its hooked point is a little LOWER than the fist, at the height of his collar, never higher than the fist; the sword does not grow: from the crossguard to the point it is only as long as his head is high from the chin to the top of the helmet without the spines, so the point is only about eighteen pixels farther to the left than it is now; his other arm (on the viewer's right) with its iron bracer stays beside his hip exactly where it is now; his mouth is wide open in a snarl; the place in front of his belt and his knee where the sword was before is now empty background",
+   "round": 2,
+   "take": 1,
+   "given": true
+  },
+  "follow": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：收勢",
+   "room": "20,6,6,3",
+   "tip": [
+    1,
+    62
+   ],
+   "motion": "he has just finished a heavy downward chop toward the left: his upper body and his head lean FORWARD toward the left by about three pixels; his forward arm (the arm that holds the sword, on the viewer's left) is stretched forward and DOWN toward the lower left, so that his fist is in the empty space to the left of his front knee, no higher than his belt: about twelve pixels farther to the left than now and about as high as now; the sword continues the line of the arm: it points DOWN and forward from the fist toward the lower left, about thirty-five degrees below level, seen from the side with its whole blade and all its teeth, so that its hooked point is the LOWEST part of the sword, as high as his ankle, about ten pixels above the ground, well to the left of his front boot, and never lower than the soles of his boots; the sword does not grow: from the crossguard to the point it is only as long as his head is high from the chin to the top of the helmet without the spines; his other arm (on the viewer's right) with its iron bracer stays beside his hip exactly where it is now; his teeth are clenched in a grin; the place in front of his chest and his belt where the sword was before is now empty background",
+   "take": 1,
+   "given": true
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/goblin_2-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": true,
+   "points": 10,
+   "request": {
+    "extra": "He walks in place toward the LEFT with quick, SHORT, stamping steps: when a foot is set down in front, the two feet are clearly closer together than they are in the first frame, about three quarters of that distance, never farther apart; he keeps exactly the same three-quarter view facing left as in the first frame for the whole clip and never turns toward the camera or away. His two short legs step in turn: the front leg and the back leg swing forward and back one after the other, the knees bend, and one boot is always flat on the ground line. He does not run and does not lean forward. His forward hand (on the viewer's left) grips the same saw-toothed sword for the whole clip: the sword keeps pointing forward and up in front of him exactly as in the first frame, swings only a very little with the step, never reaches farther forward than in the first frame, and never changes its length or its teeth. His other arm swings a little at his side with an empty fist and never goes farther back than his kilt does in the first frame. His head, the helmet, the bone spines, the ear and the pauldron on his rear shoulder keep their shape; the kilt sways a little. No cape, no dust, no stones, no shadow, no ground line and no effects appear."
+   }
+  },
+  "walk-fit": {
+   "file": "clips/goblin_2-walk-t01-veo31lite.mp4",
+   "job": "jobs/goblin_2-px-walk",
+   "frames": "frames/goblin_2-walk-fit"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    700,
+    450,
+    120,
+    130,
+    700
+   ],
+   "eyes": "34,20:35,20:36,20:35,19:36,19:35,21"
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk-fit",
+   "loop": "cycle",
+   "pick": [
+    97,
+    99,
+    78,
+    80,
+    82,
+    84,
+    93,
+    95
+   ],
+   "ms": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+   ],
+   "lock": {
+    "parts": [
+     "torso:36,32,54,42:interior:0",
+     "head:20,0,68,31:replace:0",
+     "pauldron:48,24,69,38:interior:0:@torso"
+    ],
+    "review": "review/goblin_2-walk-lock/compare-before-after.png"
+   }
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,24,12,4"
+   },
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 110
+    },
+    {
+     "pose": "windup",
+     "ms": 240
+    },
+    {
+     "pose": "strike",
+     "ms": 90,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 150
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,24,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--walk-stride",
+   "45"
+  ]
+ }
+}

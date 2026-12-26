@@ -1,0 +1,125 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "hellhound_hurt",
+ "frames": {
+  "path": "frames/hellhound-hurt-final",
+  "sha256": "8201eb0cf7a777155c0f2abaea1b7f3fe8daf025407ab90d0bfe633528eb7a47"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  27,
+  7,
+  107,
+  81
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0014,
+  0.4227,
+  0.5652,
+  0.4227,
+  0.0014
+ ],
+ "clipDrift": [
+  0.0,
+  0.4213,
+  0.5638,
+  0.4213,
+  0.0
+ ],
+ "warnings": [
+  "the drawings differ from the sprite on 28 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 57): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 2881,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 2,
+   "cells": 2882,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 5,
+   "cells": 2882,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 2,
+   "cells": 2882,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 2881,
+   "videoFrame": 4
+  }
+ ],
+ "durationsMs": [
+  40,
+  80,
+  160,
+  80,
+  80
+ ],
+ "totalMs": 440,
+ "loopPolicy": "oneshot",
+ "events": [],
+ "frameSize": [
+  80,
+  74
+ ],
+ "anchor": [
+  40.5,
+  73.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  2093,
+  1955,
+  1955,
+  2093,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

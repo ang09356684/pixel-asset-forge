@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "steamwright-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  24.0,
+  85
+ ],
+ "size": [
+  53,
+  85
+ ],
+ "cells": 2509,
+ "madeFrom": "sprites/steamwright/steamwright.png by requests/steamwright-lean.json"
+}

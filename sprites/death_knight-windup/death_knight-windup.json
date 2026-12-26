@@ -1,0 +1,180 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "death_knight-windup",
+ "size": [
+  58,
+  82
+ ],
+ "cells": 2950,
+ "colours": 47,
+ "palette": [
+  "#000000",
+  "#000100",
+  "#0e0e0e",
+  "#141213",
+  "#1d1c1c",
+  "#232121",
+  "#251622",
+  "#2a1a27",
+  "#2e2b2c",
+  "#3a3637",
+  "#412f29",
+  "#42273b",
+  "#433650",
+  "#482940",
+  "#484344",
+  "#51362a",
+  "#524270",
+  "#531d7c",
+  "#565252",
+  "#5a4032",
+  "#635d58",
+  "#654a8c",
+  "#6c6666",
+  "#766d6c",
+  "#7d5534",
+  "#807976",
+  "#8c30be",
+  "#908986",
+  "#96663c",
+  "#9a86a8",
+  "#a29c94",
+  "#a690ba",
+  "#a72fde",
+  "#a77242",
+  "#b6834f",
+  "#b69ec6",
+  "#b6b1a8",
+  "#c48c51",
+  "#c7c0b6",
+  "#cfc2e3",
+  "#d19a5e",
+  "#d2c8b5",
+  "#deaa6e",
+  "#e6b57c",
+  "#e759fe",
+  "#e7dfd3",
+  "#f568ff"
+ ],
+ "feet": {
+  "middle": 28.0,
+  "row": 85
+ },
+ "anchor": [
+  28.5,
+  86
+ ],
+ "change": "he pulls his sword back for a big slash: his sword arm (the arm on the viewer's left) is raised with the elbow bent, so that his sword hand is just in front of (on the viewer's left of) the crown spikes, at the height of the spikes, and the greatsword points BACKWARD over his head toward the right edge of the picture, lying LEVEL right on top of his crown and hiding only the very tips of the spikes, so that its end is above his rear shoulder; no part of the hand or the sword is more than four pixels higher than the top of the crown spikes; the sword does not cover his visor or his eyes; his upper body leans back a little toward the right; where his fist was before, right above the horse's head, only the horse's two short pointed black ears and the top of its head are left, with empty background above them; the greatsword keeps exactly its size, curve and design: one BROAD straight single-edged greatsword, about five pixels wide, with a pale-violet and dark-violet blade, a slanted end and a small bronze crossguard, exactly as long as it is now (about eighteen pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the greatsword was held before; the horse does not move at all: its head, steel face plate, violet eye, neck, mane, body, all four legs, tail, gold chain reins, chest band with the white skull and the ragged purple cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, helm and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right, with the small skull on its elbow) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps facing left with the same closed black helm with the same two violet eyes in its slit and the same crown of spikes, all exactly the same size; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  -2
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "equal": 2599,
+  "cells": 2874,
+  "share": 0.9043
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 2 cells or more",
+  "pictureEqual": 2599,
+  "cellsTaken": 578,
+  "newCells": 303,
+  "cellsEmptied": 227,
+  "extraGroups": [
+   {
+    "cells": 9,
+    "emptied": 3,
+    "box": [
+     28,
+     41,
+     31,
+     46
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2599,
+ "masterCells": 2874,
+ "masterKeptShare": 0.9043,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 1,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/death_knight-windup-take1-onkey.png",
+  "sha256": "ed4bf65748ab9f0fbc81644906801a2f17046cfd741633609d33cde622086f30"
+ },
+ "files": {
+  "sprite": "death_knight-windup.png",
+  "review": "death_knight-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  0,
+  2
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/death_knight-windup-g1/death_knight-windup.png",
+  "guard": [
+   19,
+   11
+  ],
+  "tip": [
+   49,
+   0
+  ],
+  "shift": [
+   -11,
+   4
+  ],
+  "keepTip": 14.0,
+  "width": 3.6,
+  "lengthBefore": 32.0,
+  "lengthAfter": 20.2,
+  "cellsCleared": 148,
+  "cellsMoved": 76,
+  "cropMoved": [
+   0,
+   4
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "undead_knight-hurt-light",
+ "size": [
+  61,
+  86
+ ],
+ "cells": 2870,
+ "colours": 48,
+ "palette": [
+  "#000000",
+  "#000209",
+  "#000400",
+  "#0e0e0f",
+  "#121213",
+  "#1b1a1e",
+  "#231922",
+  "#231f24",
+  "#282328",
+  "#2b292c",
+  "#2c1d28",
+  "#312d30",
+  "#382433",
+  "#383236",
+  "#3f393a",
+  "#423431",
+  "#433948",
+  "#452e50",
+  "#473e3d",
+  "#492d42",
+  "#4e3931",
+  "#4f3146",
+  "#4f4440",
+  "#514a48",
+  "#563a64",
+  "#56504d",
+  "#5e3e6c",
+  "#5e5a5a",
+  "#605653",
+  "#665d58",
+  "#6a467a",
+  "#6c635e",
+  "#76685e",
+  "#786e68",
+  "#81776e",
+  "#8626b8",
+  "#8a8c8c",
+  "#8b8279",
+  "#929191",
+  "#94877a",
+  "#9e9184",
+  "#aa9c8e",
+  "#b5a997",
+  "#c1b49c",
+  "#d4caac",
+  "#dcdddb",
+  "#ded4b4",
+  "#f8f0d8"
+ ],
+ "feet": {
+  "middle": 33.0,
+  "row": 84
+ },
+ "anchor": [
+  33.5,
+  85
+ ],
+ "change": "the rider flinches from a hit coming from the left (the side he faces): his skull with the crown is thrown back a little and his upper body leans back a little toward the right edge of the picture (his shoulders move about one or two pixels to the right), and his sword arm straightens a little; the sword and the hand that holds it stay exactly where they are now, upright beside the horse's ears, the sword exactly as long and exactly the same design; the horse does not move at all: its head, ears, neck, mane, body, all four legs, tail, bridle, chest strap and saddle cloth stay exactly as they are now, in exactly the same place; only the rider's upper body, head and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right) keeps holding the reins at the front of the saddle; no second sword, no shield, no light, no motion trail and no extra armour is added anywhere; he keeps exactly the same view facing left; all four hooves of the horse stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  2
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 2246,
+  "cells": 2854,
+  "share": 0.787
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2257,
+  "cellsTaken": 821,
+  "newCells": 252,
+  "cellsEmptied": 229,
+  "extraGroups": [
+   {
+    "cells": 10,
+    "emptied": 0,
+    "box": [
+     54,
+     43,
+     58,
+     47
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2286,
+ "masterCells": 2854,
+ "masterKeptShare": 0.801,
+ "newColours": 2,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 26,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 1
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 9,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/undead_knight-hurt-light-take1-onkey.png",
+  "sha256": "63201ac27a42e593d35d66448699ae2b2e09cbdd53b034b8ca1b16d8fc721a94"
+ },
+ "files": {
+  "sprite": "undead_knight-hurt-light.png",
+  "review": "undead_knight-hurt-light-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

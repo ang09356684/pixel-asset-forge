@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dragoon-fix_attack.py",
+ "kind": "pose",
+ "name": "dragoon-rush-coil",
+ "masterAt": [
+  0,
+  -6
+ ],
+ "anchor": [
+  28.5,
+  75
+ ],
+ "size": [
+  87,
+  77
+ ],
+ "cells": 3081,
+ "madeFrom": "coil, take 1, a shorter lance"
+}

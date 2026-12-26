@@ -1,0 +1,143 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "samurai",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 83,
+ "master": {
+  "path": "sprites/samurai/samurai.png",
+  "size": [
+   55,
+   83
+  ],
+  "anchor": [
+   29.0,
+   83.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    118,
+    83
+   ],
+   "columns": 7,
+   "frames": 7,
+   "durationsMs": [
+    260,
+    140,
+    80,
+    90,
+    90,
+    200,
+    100
+   ],
+   "anchor": [
+    30.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "dash",
+     "atMs": 260,
+     "frame": 1
+    },
+    {
+     "name": "hit",
+     "atMs": 400,
+     "frame": 2
+    },
+    {
+     "name": "sheathe",
+     "atMs": 660,
+     "frame": 5
+    }
+   ],
+   "source": "sets/samurai-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    56,
+    83
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    30.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/samurai-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    55,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    29.0,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/samurai-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 2,
+  "tip": [
+   96,
+   29
+  ],
+  "reach": 67.0,
+  "bladeTips": {
+   "1": [
+    96,
+    29
+   ],
+   "2": [
+    96,
+    29
+   ]
+  }
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/samurai-px"
+}

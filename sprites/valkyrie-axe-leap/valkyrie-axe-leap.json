@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/valkyrie-fix_attack.py",
+ "kind": "pose",
+ "name": "valkyrie-axe-leap",
+ "masterAt": [
+  -3,
+  4
+ ],
+ "anchor": [
+  25.5,
+  86
+ ],
+ "size": [
+  73,
+  85
+ ],
+ "cells": 3267,
+ "madeFrom": "leap, take 1, shaft as long as the master's, lining; -10 columns forward, 3 rows off the ground"
+}

@@ -1,0 +1,28 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/priestess-fix_poses.py",
+ "kind": "pose",
+ "name": "priestess-idle-blink",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  24.0,
+  83
+ ],
+ "size": [
+  63,
+  83
+ ],
+ "cells": 2913,
+ "ring": [
+  54,
+  13
+ ],
+ "anchorNote": "the master's: the middle of both boots",
+ "handFix": {
+  "script": "requests/priestess-fix_poses.py",
+  "what": "made from the master: the eyes shut, one row under the open lid"
+ }
+}

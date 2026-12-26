@@ -1,0 +1,170 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "skeleton_soldier_1",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 72,
+ "master": {
+  "path": "sprites/skeleton_soldier_1/skeleton_soldier_1.png",
+  "size": [
+   70,
+   72
+  ],
+  "anchor": [
+   39.5,
+   72.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    89,
+    79
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    110,
+    250,
+    90,
+    140,
+    90
+   ],
+   "anchor": [
+    58.5,
+    79.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 420,
+     "frame": 3
+    }
+   ],
+   "source": "sets/skeleton_soldier_1-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    70,
+    72
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    39.5,
+    72.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/skeleton_soldier_1-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    70,
+    72
+   ],
+   "columns": 2,
+   "frames": 2,
+   "durationsMs": [
+    720,
+    640
+   ],
+   "anchor": [
+    39.5,
+    72.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/skeleton_soldier_1-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    77,
+    74
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120,
+    120
+   ],
+   "anchor": [
+    45.5,
+    73.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/skeleton_soldier_1-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   33
+  ],
+  "reach": 58.5,
+  "bladeTips": {
+   "1": [
+    32,
+    12
+   ],
+   "2": [
+    49,
+    0
+   ],
+   "3": [
+    0,
+    33
+   ],
+   "4": [
+    15,
+    65
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 46.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/skeleton_soldier_1-px"
+}

@@ -1,0 +1,23 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/frost_witch-fix_poses.py",
+ "kind": "pose",
+ "name": "frost_witch-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  31.0,
+  76
+ ],
+ "size": [
+  55,
+  76
+ ],
+ "cells": 2565,
+ "handFix": {
+  "script": "requests/frost_witch-fix_poses.py",
+  "what": "made from the master: sheared to the right (hood 3 in one piece, shoulders 1-2), eyes dark"
+ }
+}

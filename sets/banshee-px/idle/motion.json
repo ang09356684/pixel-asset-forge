@@ -1,0 +1,111 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "banshee_idle",
+ "frames": {
+  "path": "frames/banshee-idle-prog",
+  "sha256": "533337a581e2fb72057a5187b4c1a4252247bda4f2d12d2e570e3261a801480a"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  0,
+  43,
+  73
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0013,
+  0.0013,
+  0.464,
+  0.0013
+ ],
+ "clipDrift": [
+  0.0,
+  0.0,
+  0.4653,
+  0.0
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 1556,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 1556,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 1556,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 1556,
+   "videoFrame": 3
+  }
+ ],
+ "durationsMs": [
+  400,
+  260,
+  400,
+  260
+ ],
+ "totalMs": 1320,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  42,
+  73
+ ],
+ "anchor": [
+  31.5,
+  72.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1287,
+  1287,
+  1287,
+  1287
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

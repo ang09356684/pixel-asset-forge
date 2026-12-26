@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/scholar-fix_poses.py",
+ "kind": "pose",
+ "name": "scholar-cast",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  22.0,
+  83
+ ],
+ "size": [
+  55,
+  84
+ ],
+ "cells": 2420,
+ "madeFrom": "art/pixel/scholar-cast-g1"
+}

@@ -1,0 +1,161 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "chimera-windup",
+ "size": [
+  68,
+  84
+ ],
+ "cells": 3865,
+ "colours": 48,
+ "palette": [
+  "#110904",
+  "#140e08",
+  "#1b120b",
+  "#23170f",
+  "#292018",
+  "#2a3613",
+  "#303e16",
+  "#33180d",
+  "#331a26",
+  "#33291f",
+  "#3c1f31",
+  "#3e3328",
+  "#463b31",
+  "#49581e",
+  "#4c1b0b",
+  "#51601f",
+  "#544433",
+  "#58200c",
+  "#5d2f46",
+  "#64310b",
+  "#68533f",
+  "#6f2712",
+  "#753f0f",
+  "#768231",
+  "#78634c",
+  "#7f445b",
+  "#7f8c37",
+  "#843817",
+  "#876f54",
+  "#8d4c15",
+  "#977c5b",
+  "#9a5b18",
+  "#9aa84d",
+  "#a62f1a",
+  "#aa8c66",
+  "#ae986e",
+  "#b16c1e",
+  "#b76043",
+  "#bf7b27",
+  "#c2a47c",
+  "#cc7450",
+  "#ce8a30",
+  "#ceb38e",
+  "#dbc09a",
+  "#e09f42",
+  "#ebb054",
+  "#f3c23f",
+  "#face77"
+ ],
+ "feet": {
+  "middle": 34.0,
+  "row": 83
+ },
+ "anchor": [
+  34.5,
+  84
+ ],
+ "change": "it has drawn its mace back LOW to sweep it diagonally up from below: its one mace arm (the arm at the front of the chest, on the viewer's left) is bent across the front of its chest, so that its fist is right below the lowest point of the mane, in front of the top of the far front leg; the mace points BACK from the fist toward the lower RIGHT, about thirty degrees below level, seen from the side with its whole handle, so that the whole spiked ball is in front of the knee of the near front leg, as wide as before and lower than the belly; the near front leg stands still behind the ball, its shin and its whole paw stay visible below the lowest spike; the mace is NOT raised: fist, handle and ball are all lower than the lion's chin, nothing is held above or beside the head; the lion lowers its brow and its mouth opens a little wider; the place in front of the far front leg and to the left of it is now empty background; the mace keeps exactly its size, curve and design: a short one-handed iron mace, a short reddish-brown wooden handle and one big round dark-iron ball with short thick spikes at its end, exactly as long as it is now (about twenty-four pixels from the middle of its fist to the tip, NOT longer); nothing is left in the place where the mace was held before; all four legs, all four paws, the belly, the hips, the purple wing and the tail stay exactly as they are now, in exactly the same place; the beast stands on all four paws and never rears up; only the one arm at the front of the chest holds and swings the mace; none of the four legs is lifted or used as an arm; the goat head keeps its size, its closed mouth and its grey wool, and the snake keeps its S curve, its thickness and its head turned to the right; no second arm, no fifth leg, no fourth head, no second wing, no chain, no dust and no second weapon is added anywhere; it keeps facing left with the same broad golden lion face with the same amber eye, the same dark red-brown mane and the same two long dark-grey horns, the same grey goat head on the shoulder and the same green snake on the back; all four paws stay exactly where they are; nothing else changes",
+ "masterAt": [
+  -14,
+  0
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 3446,
+  "cells": 4062,
+  "share": 0.8484
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 3454,
+  "cellsTaken": 635,
+  "newCells": 69,
+  "cellsEmptied": 266,
+  "extraGroups": [
+   {
+    "cells": 59,
+    "emptied": 0,
+    "box": [
+     27,
+     36,
+     40,
+     49
+    ]
+   },
+   {
+    "cells": 24,
+    "emptied": 0,
+    "box": [
+     31,
+     49,
+     41,
+     57
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 3496,
+ "masterCells": 4062,
+ "masterKeptShare": 0.8607,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   17,
+   9,
+   4
+  ],
+  "specks": 0,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/chimera-windup-take1-onkey.png",
+  "sha256": "0a7daf17903ae482ecf32d81d33477ac4db9520338adec67773f644c8aa405fa"
+ },
+ "files": {
+  "sprite": "chimera-windup.png",
+  "review": "chimera-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "assassin",
+  "subject": "a young assassin with one dagger in each hand, an original character, standing on the ground, full body",
+  "identity": "a slim, quick young man with a rather LARGE head and a short body, like a small game hero: the figure from the top of the hair to the soles is NOT more than four heads tall; a fair face with a sharp, determined look, a small closed mouth and two large, OPEN, clearly visible VIOLET eyes with a dark pupil, a clear white and a small light glint; unlike in the attached image, where a dark band lies across his mouth, the whole face is free down to the chin, NO mask; short, smooth, tousled hair in a dark PLUM VIOLET exactly as in the attached image, clearly lighter than black: a full fringe of long pointed locks, ONE of them falls between his eyes, so that, unlike in the attached image, BOTH eyes stay visible to its left and to its right, one small curved tuft that stands up on top; the hair is painted in at least three clearly different steps, a very dark violet only in the gaps, a dark plum violet on most of the locks and a light grey-violet as a broad band of sheen, so that the single locks can be told apart; one ordinary ROUND human ear visible at the side; at the back of his head ONE short tied tuft of the same hair stands out to the left at the height of his ear, and from under his scarf ONE thin dark braid swings out behind his rear shoulder and ends in one small bright VIOLET tassel at the height of his chest; a dark grey cloth SCARF wound closely around his neck, below his chin; a fitted long coat of CHARCOAL-GREY leather, clearly lighter than black, with small round shoulder guards and a thin GOLD edge along every hem, closed over the chest with two crossed narrow gold-edged straps; long charcoal sleeves with one gold band, dark forearm guards and dark gloves with slender separate fingers; a very dark brown leather BELT with one big round pale-gold BUCKLE that is clearly brighter than the belt; below the belt the coat is open in front and splits into pointed tails with gold tips, charcoal grey outside and deep VIOLET inside, down to his knees, and one narrow dark cloth panel with a gold edge hangs in the middle; slim grey-violet TROUSERS that are clearly lighter than the coat, gold knee bands and high BOOTS of very dark brown leather with light brown edges and gold buckles, both legs and both boots clearly visible; the hair, the leather, the trousers, the violet lining and the gold have clearly different lightness, so that they can be told apart at a very small size, and the leather has light grey edges where the light falls; every edge of the figure has a thin outline in a very dark brown, not pure black, and no shadow is filled with black; in EACH hand he holds ONE short straight DAGGER, two equal ones: a narrow double-edged blade of pale polished steel, a small gold crossguard, a short dark brown grip and a round gold pommel; from pommel to point each dagger is about one quarter as long as he is tall",
+  "pose": "almost exactly the pose of the attached image: a light, alert ready stance, standing upright, feet a little apart and flat on the ground, his body turned three-quarters toward the right, his head upright and turned to the right with BOTH eyes visible; his forward arm (the arm on the viewer's right) hangs down in front of him and a little forward to the right, its hand at the height of his hip, and its dagger continues the line of the arm: it points DOWN to the right at about fifty degrees, its point is in the empty space in front of him at the height of his knee; his rear arm (the arm on the viewer's left) hangs at his side, a little away from his body, and unlike in the attached image this hand holds the SECOND dagger, which points almost straight DOWN and only a little to the left, its whole blade is visible against the empty background or the dark coat; the coat tails hang close behind his legs and do NOT fly out to the left: neither they nor the braid nor the rear dagger reach further to the left than the violet tassel; the figure is clearly TALLER than it is wide (about two thirds as wide as it is tall), and the highest point of the picture is the small tuft on top of his hair",
+  "recap": "slim young assassin with short tousled dark plum-violet hair (lighter than black), two large open violet eyes, a free face without a mask, a short tied tuft of hair and one thin braid with a bright violet tassel behind him, a dark grey scarf around his neck, a fitted charcoal-grey leather coat with thin gold edges, crossed chest straps and pointed knee-long tails with a deep violet lining, a very dark brown belt with a big round pale-gold buckle, slim grey-violet trousers, high very dark brown boots with gold buckles, one short straight pale steel dagger with a gold crossguard in EACH hand, both pointing down",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "opaque_parts": "the hair, the braid, the scarf, the coat tails, both daggers",
+  "extra_bans": [
+    "likeness to a character of any existing film, comic, book or game",
+    "glow, aura, halo, light rays or shine, also not on the daggers, the tassel or the eyes",
+    "purple flames, sparkles, smoke, mist, shadows or particles",
+    "after-image or second figure",
+    "magic circle",
+    "flying object, orb or projectile",
+    "long sword, curved sword, scythe, bow, chain or whip",
+    "more than two daggers",
+    "mask, face cloth, hood, hat or headband",
+    "hair covering a whole eye",
+    "high ponytail or several braids",
+    "red scarf or red cloth",
+    "coat flying in the wind",
+    "scar or paint on the face",
+    "green or turquoise anywhere on the figure",
+    "letters, runes or symbols on the clothes",
+    "third arm or extra hand",
+    "mittens or thick cartoon hands",
+    "bare feet or high heels",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ],
+  "identity_ref": {
+    "path": "../refs/assassin-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character in almost exactly this pose (enlarged, so it looks blocky)",
+    "copy": "tousled dark plum-violet hair with the small tuft on top, the tied tuft and the thin braid with its violet tassel, the dark grey scarf, body proportions, the charcoal leather coat with its gold edges, chest straps and pointed tails, the shoulder guards, sleeves and gloves, belt, buckle, front panel, trousers, knee bands, boots, the design of the dagger in his forward hand, the way he stands and all colours"
+  }
+}

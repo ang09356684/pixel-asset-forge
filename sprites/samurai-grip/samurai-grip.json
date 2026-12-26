@@ -1,0 +1,177 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "samurai-grip",
+ "size": [
+  65,
+  74
+ ],
+ "cells": 2459,
+ "colours": 52,
+ "palette": [
+  "#1b1e2a",
+  "#1e130f",
+  "#282e40",
+  "#333c53",
+  "#3c4459",
+  "#3d2327",
+  "#4b5872",
+  "#4c2f2e",
+  "#532328",
+  "#5a687f",
+  "#5f6c83",
+  "#623a2e",
+  "#6c1f23",
+  "#6e4c2e",
+  "#773e4a",
+  "#802a28",
+  "#82515d",
+  "#825c40",
+  "#849bb5",
+  "#863f32",
+  "#90a6bc",
+  "#91636e",
+  "#957375",
+  "#986e41",
+  "#99302f",
+  "#a4909b",
+  "#a65a44",
+  "#ad7d89",
+  "#b27837",
+  "#b4a9b6",
+  "#b67739",
+  "#ba3c33",
+  "#bb7d3b",
+  "#c0686e",
+  "#cbb9be",
+  "#cd3f35",
+  "#d3896c",
+  "#d49d42",
+  "#d67e81",
+  "#d68e91",
+  "#d7cbcc",
+  "#d9a547",
+  "#dc9372",
+  "#dc9d9d",
+  "#e09c7c",
+  "#eee6c6",
+  "#f2aba9",
+  "#f2cc6a",
+  "#f5c5c0",
+  "#f5ccc8",
+  "#f5f1e7",
+  "#fdd7ad"
+ ],
+ "feet": {
+  "middle": 32.5,
+  "row": 73
+ },
+ "anchor": [
+  30.0,
+  74
+ ],
+ "change": "He has sunk down into a LOW, wide stance and waits without moving, ready to draw his sword. The front foot (on the viewer's right) is flat on the ground, about 30 squares in front of the rear foot (on the viewer's left), which stands with its toes on the ground and the heel a little lifted. BOTH knees are deeply bent and point to the right, his sash is about 11 squares closer to the ground than on the first figure, and his weight is evenly on both legs. The wide trousers still reach down to his ankles and fall in broad folds over the bent knees, and the two legs are clearly separate. His back is straight and leans FORWARD to the right, about 18 degrees from upright; his face is not farther to the right than the toes of his front foot. The sword is still completely in its SHEATH, no steel is seen, and it lies across his waist in the same slanting line as on the first figure, about 30 degrees, only about 11 squares lower: the handle points forward to the right and a little up, the golden cap is behind him on the left, about 9 squares above the ground. His front hand is closed around the mouth of the sheath right behind the golden guard, as on the first figure. His REAR arm (the arm that hangs down on the first figure) now crosses in FRONT of his belly, and its hand is closed around the white handle right in front of the golden guard, so that the two fists lie one behind the other with the golden guard between them, and the golden end of the handle is still seen in front of the second fist. The very wide white sleeve of this arm hangs down in front of his belly and thigh; it covers neither the golden guard nor one of the two fists. His head is upright, his chin is a little pulled in, and he looks to the right; nothing covers his face",
+ "masterAt": [
+  1,
+  -9
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2396,
+  "cells": 2396,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 17021,
+  "flatUnshifted": 17021,
+  "cells": 17024
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 74
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 74.0
+  },
+  "x": 3.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 29.0,
+   "pose": 33.0
+  },
+  "front": 35.0,
+  "back": 30.0,
+  "topCell": 74,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "21,0,39,20",
+  "without": [
+   "21,0,22,12",
+   "21,17,23,20"
+  ],
+  "likeness": 0.874,
+  "turnForward": 0.0,
+  "at": [
+   13,
+   1
+  ],
+  "byHand": false,
+  "clearedAround": 5
+ },
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 2,
+  "bareCells": 13,
+  "lineCellsAdded": 16,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/samurai-grip-take1-onkey.png",
+  "sha256": "958b52c9f29a1f45903151fb066d9d95eb639d9d4dfa75cf2c7ace399949b561"
+ },
+ "files": {
+  "sprite": "samurai-grip.png",
+  "review": "samurai-grip-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

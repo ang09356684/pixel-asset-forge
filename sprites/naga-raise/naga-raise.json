@@ -1,0 +1,144 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "naga-raise",
+ "size": [
+  69,
+  86
+ ],
+ "cells": 2926,
+ "colours": 52,
+ "palette": [
+  "#000000",
+  "#010001",
+  "#010101",
+  "#020202",
+  "#09080a",
+  "#100d14",
+  "#191519",
+  "#1e1027",
+  "#1f1349",
+  "#211c29",
+  "#2d1836",
+  "#2e2736",
+  "#351a14",
+  "#3a3147",
+  "#3d1e49",
+  "#49415f",
+  "#4a1468",
+  "#4d264f",
+  "#4e2517",
+  "#544445",
+  "#555480",
+  "#5d3068",
+  "#655b6d",
+  "#67351c",
+  "#6a6ea2",
+  "#6c374e",
+  "#713f80",
+  "#7c3a95",
+  "#7e441e",
+  "#802c56",
+  "#8d91be",
+  "#905424",
+  "#907f8a",
+  "#935351",
+  "#943c6b",
+  "#95589b",
+  "#a192a0",
+  "#a86c2d",
+  "#ad6cb0",
+  "#aea4b2",
+  "#bc8231",
+  "#c08670",
+  "#c481c1",
+  "#c7cbd7",
+  "#cb903b",
+  "#d49982",
+  "#e1ad4a",
+  "#edb594",
+  "#eec25a",
+  "#f3dbc1",
+  "#fbde83",
+  "#fdf1cf"
+ ],
+ "feet": {
+  "middle": 40.5,
+  "row": 85
+ },
+ "anchor": [
+  41.0,
+  86
+ ],
+ "change": "she lifts her golden claw against someone in front of her: her forward arm (the arm on the viewer's left) is bent at the elbow, so that the forearm is LEVEL and the golden hand is in the empty space in front of her chest, the palm open and turned to the left, the talons spread, the highest talon as high as her chin and the lowest as high as her belt; there is empty space between the golden hand and her body; the hand and the arm do not cover her face; the arm does not grow: from the shoulder to the tips of the talons it is only as long as the distance from the tips of her golden horns down to the middle of her cuirass; her head and her body stay as they are now; the place in front of her belt where the golden hand was before is now empty background; the golden claw gauntlet stays on her forward hand, with three long talons and a thumb talon of the same length as now; her other arm (on the viewer's right) with its dark bracer hangs at her side exactly where it is now; the scale cuirass covers her whole torso and both shoulders exactly as it does now; it, the gold belt and the cloth strips keep their design and move with the body; the black loop on the ground and the curled tail stay exactly as they are now, in exactly the same place, and the violet column stays on the ground at exactly the same place; no weapon, no second golden claw, no legs, no third arm, no extra hand and no second tail are added anywhere; she keeps facing left with the same pale stern face with the same dark eyes and closed lips, the same dark crown with its two tall golden horns, the same violet flower and the same long black hair; there is no claw trail, no slash, no glow, no magic, no dust and no particles anywhere; nothing else changes",
+ "masterAt": [
+  6,
+  0
+ ],
+ "lattice": {
+  "cell": 20.025,
+  "offset": [
+   -0.94,
+   -1.0
+  ],
+  "equal": 2686,
+  "cells": 2879,
+  "share": 0.933
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2687,
+  "cellsTaken": 408,
+  "newCells": 218,
+  "cellsEmptied": 169,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2689,
+ "masterCells": 2879,
+ "masterKeptShare": 0.934,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 3,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/naga-raise-take1-onkey.png",
+  "sha256": "f2687ccb297ceefb205859a592de804699121f091338bd2982b4232c90e78f61"
+ },
+ "files": {
+  "sprite": "naga-raise.png",
+  "review": "naga-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

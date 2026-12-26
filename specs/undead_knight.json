@@ -1,0 +1,310 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "undead_knight",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "subject": "a skeleton knight in dark plate armour with a spiked iron crown and a torn plum-purple cape, holding one straight sword, riding a black armoured war horse",
+ "design": {
+  "spec": "art/specs/undead_knight.json",
+  "ref": "art/refs/undead_knight-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 84,
+  "take": 1,
+  "beside": "sprites/archer/archer.png"
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same bare skull face under the same spiked crown",
+  "weapon": {
+   "noun": "sword",
+   "design": "one straight double-edged sword with a plain dark steel blade with pale edges and a short spiked dark-iron crossguard",
+   "lengthCells": 21,
+   "lengthFrom": "the crossguard",
+   "heldIn": "his forward hand (the hand on the viewer's left)",
+   "stillClause": "the sword and the hand that holds it stay exactly where they are now, upright beside the horse's ears, the sword exactly as long and exactly the same design"
+  },
+  "keep": [
+   "the horse does not move at all: its head, ears, neck, mane, body, all four legs, tail, bridle, chest strap and saddle cloth stay exactly as they are now, in exactly the same place",
+   "only the rider's upper body, head and arms move: his hips stay in the saddle, his armoured leg and boot stay exactly where they are, and his other hand (on the viewer's right) keeps holding the reins at the front of the saddle"
+  ],
+  "noAdded": "no second sword, no shield, no light, no motion trail and no extra armour is added anywhere",
+  "feet": "all four hooves of the horse stay exactly where they are"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：舉起",
+   "motion": "he begins a big sword slash: his sword arm (the arm on the viewer's left) bends and pulls the sword up and back, so that his sword hand is close in front of his chin, on the left side of his skull, and the sword points straight up from his fist, not covering his face, its tip only a little higher than the top of his crown; his upper body straightens a little; the place beside the horse's ears where the sword stood before is now empty background",
+   "room": "24,10,12,4",
+   "take": 1
+  },
+  "windup": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：蓄力",
+   "motion": "he pulls his sword back for a big slash: his sword arm (the arm on the viewer's left) is raised with the elbow bent, so that his sword hand is just above the front of his crown, and the sword points BACKWARD over his head toward the right edge of the picture, almost level, rising only slightly, so that its tip is above his rear shoulder and at most five pixels higher than the top of his crown; the sword does not cover his face; his upper body leans back a little toward the right; the place beside the horse's ears where the sword stood before is now empty background",
+   "room": "22,11,14,3",
+   "take": 1,
+   "tip": [
+    23,
+    7
+   ],
+   "trim": {
+    "guard": [
+     23,
+     9
+    ],
+    "tip": [
+     49,
+     1
+    ],
+    "shift": [
+     -6,
+     2
+    ],
+    "keepTip": 12,
+    "width": 2.5,
+    "review": "review/undead_knight-trim/windup.png"
+   }
+  },
+  "strike": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "motion": "he is in the middle of a fast slash toward the left: his whole upper body and head lean far FORWARD toward the left, low over the horse's mane, his sword arm (the arm on the viewer's left) is stretched out completely straight toward the left edge, passing just above the horse's ears, so that his fist is above the horse's forehead, and the sword points forward to the left and slightly down, ahead of his fist and in front of the horse's face, so that the tip of the sword is far to the LEFT of the horse's nose, more than ten pixels beyond it, at about the height of the horse's eyes; he reaches this far by leaning forward, not by a longer sword; the place beside the horse's ears where the sword stood before is now empty background",
+   "room": "26,9,10,5",
+   "take": 1,
+   "tip": [
+    0,
+    12
+   ]
+  },
+  "follow": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "攻擊：收勢",
+   "motion": "he has just finished a fast downward slash toward the left: his upper body leans forward toward the left over the horse's mane, his sword arm (the arm on the viewer's left) is stretched forward over the horse's head, so that his fist is just in front of the horse's forehead, and the sword points steeply DOWN toward the lower left in the empty space in front of the horse's nose, not covering the horse's face, its tip at the height of the horse's nose or a little lower; the place beside the horse's ears where the sword stood before is now empty background",
+   "room": "25,12,11,2",
+   "take": 1,
+   "tip": [
+    1,
+    38
+   ],
+   "trim": {
+    "guard": [
+     16,
+     22
+    ],
+    "tip": [
+     1,
+     40
+    ],
+    "shift": [
+     2,
+     -2
+    ],
+    "keepTip": 9,
+    "review": "review/undead_knight-trim/follow.png"
+   }
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕",
+   "motion": "the rider flinches from a hit coming from the left (the side he faces): his skull with the crown is thrown back a little and his upper body leans back a little toward the right edge of the picture (his shoulders move about one or two pixels to the right), and his sword arm straightens a little",
+   "room": "23,9,13,5",
+   "take": 1
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重",
+   "motion": "the rider is knocked back by a hard hit coming from the left (the side he faces): his whole upper body, his skull and his crown tilt back toward the right edge of the picture (his shoulders move about four pixels to the right), his skull tips back so that it faces up toward the upper left and his jaw hangs wide open, and his sword arm is pulled straight",
+   "room": "21,12,15,2",
+   "take": 1
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d",
+   "ms": [
+    700,
+    650
+   ]
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk-legs",
+   "loop": "cycle",
+   "pick": [
+    75,
+    77,
+    79,
+    81,
+    83,
+    85,
+    87,
+    89,
+    91,
+    93,
+    95,
+    97,
+    99,
+    101
+   ],
+   "ms": [
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    60
+   ],
+   "lock": {
+    "parts": [
+     "rider:27,18,50,36:interior:0.05",
+     "chest:10,46,32,60:interior:0.15",
+     "leg:30,36,46,62:interior:0:@chest",
+     "head:25,0,50,20:replace:0:@rider",
+     "sword:14,0,24,27:replace:0:@rider",
+     "horse_head:0,20,14,45:interior:0.05"
+    ],
+    "review": "review/undead_knight-walk-lock/compare-before-after.png",
+    "reach": 5
+   }
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "26,16,15,5"
+   },
+   "jumpOk": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "windup",
+     "ms": 240
+    },
+    {
+     "pose": "strike",
+     "ms": 90,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 160
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "26,16,15,5"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--near",
+   "5",
+   "--walk-stride",
+   "48"
+  ]
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/undead_knight-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": true,
+   "points": 10,
+   "request": {
+    "extra": "The one that walks is the HORSE, not the rider: 'the feet' above are the horse's FOUR hooves, and the rider's arms do NOT swing. One full stride, in which each of the four legs steps once, takes about 1.2 seconds. The black war horse walks in place at a slow, heavy, calm WALK toward the LEFT, keeping exactly the same side view facing left as in the first frame for the whole clip; it never turns toward the camera or away, never trots, never gallops, never rears. It is a four-beat walk: the four legs step one after another, each leg in its turn lifts its hoof a little, swings forward with a bent knee, is set down flat on the ground line and then slides backward along the ground line; at least two hooves are always on the ground line, and all four legs keep stepping evenly for the whole clip. The horse's body, neck and head stay in the same place and only bob up and down by about one big pixel; its tail hangs down. The rider sits still in the saddle and does not move his arms: his forward hand holds the one straight sword upright beside the horse's ears for the whole clip, the same length, never swinging it, and his other hand holds the reins. His skull face, crown, armour and cape stay the same. Nothing is added: no ground line, no shadow, no dust, no purple light, no motion lines.",
+    "label": "走路（馬慢步，8 秒）"
+   }
+  },
+  "walk-fourbeat": {
+   "file": "clips/undead_knight-walk-t01-veo31lite.mp4",
+   "job": "jobs/undead_knight-px-walk",
+   "frames": "frames/undead_knight-walk-fourbeat"
+  },
+  "walk-legs": {
+   "file": "clips/undead_knight-walk-t01-veo31lite.mp4",
+   "job": "jobs/undead_knight-px-walk",
+   "frames": "frames/undead_knight-walk-legs"
+  },
+  "walk2": {
+   "file": "clips/undead_knight-walk2-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": true,
+   "points": 10,
+   "request": {
+    "extra": "The one that walks is the HORSE, not the rider: 'the feet' above are the horse's FOUR hooves, and the rider's arms do NOT swing. One full stride, in which each of the four legs steps once, takes about 1.2 seconds. The black war horse walks in place at a slow, heavy, calm WALK toward the LEFT, keeping exactly the same side view facing left as in the first frame for the whole clip; it never turns toward the camera or away, never trots, never gallops, never rears. It is a four-beat walk: the four legs step one after another, each leg in its turn lifts its hoof a little, swings forward with a bent knee, is set down flat on the ground line and then slides backward along the ground line; at least two hooves are always on the ground line, and all four legs keep stepping evenly for the whole clip. The steps are short: each hoof travels only about three times its own length, and the legs never reach far forward or far back. The horse's body, neck and head stay in the same place and only bob up and down by about one big pixel; its tail and the ragged purple cloth hang down. The rider sits still in the saddle and does not move his arms: his forward hand holds the one straight sword upright beside the horse's ears for the whole clip, the same length, never swinging it, and his other hand holds the reins. His skull face, crown, armour and cape stay the same. Nothing is added: no ground line, no shadow, no dust, no purple light, no motion lines.",
+    "label": "走路重做（四拍、步幅較小，8 秒）"
+   }
+  }
+ }
+}

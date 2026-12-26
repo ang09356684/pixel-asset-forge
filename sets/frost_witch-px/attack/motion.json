@@ -1,0 +1,146 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "frost_witch_attack",
+ "frames": {
+  "path": "frames/frost_witch-attack-final",
+  "sha256": "a1954871a7aa2f89f5693e381710b75edc3231cc695ac45d72674acfd579c98c"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  22,
+  17,
+  90,
+  95
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#12182a",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0,
+  0.1607,
+  0.1716,
+  0.4554,
+  0.1607,
+  0.0
+ ],
+ "clipDrift": [
+  0.0,
+  0.1607,
+  0.1716,
+  0.4554,
+  0.1607,
+  0.0
+ ],
+ "warnings": [
+  "the drawings differ from the sprite on 16 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 46): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 55,
+   "cells": 2558,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 73,
+   "cells": 2655,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 66,
+   "cells": 2659,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 76,
+   "cells": 2707,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 73,
+   "cells": 2655,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 55,
+   "cells": 2558,
+   "videoFrame": 5
+  }
+ ],
+ "durationsMs": [
+  60,
+  160,
+  380,
+  160,
+  100,
+  90
+ ],
+ "totalMs": 950,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "custom:cast_start",
+   "atMs": 220
+  },
+  {
+   "name": "hit",
+   "atMs": 600
+  }
+ ],
+ "frameSize": [
+  68,
+  78
+ ],
+ "anchor": [
+  43.0,
+  77.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  427,
+  401,
+  1289,
+  1390,
+  427,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "sorceress_hurt",
+ "frames": {
+  "path": "frames/sorceress-hurt-final",
+  "sha256": "03349c66b2c234c32574612be129f148ff03eec60cf9233d3a803e2f18a4c2c8"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  85,
+  43,
+  154,
+  131
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#0e0807",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": false,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0013,
+  0.4387,
+  0.4828,
+  0.4387,
+  0.0013
+ ],
+ "clipDrift": [
+  0.0,
+  0.4381,
+  0.4815,
+  0.4381,
+  0.0
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 3136,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 6,
+   "cells": 3076,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 11,
+   "cells": 3131,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 3,
+   "edgeCellsMadeLine": 6,
+   "cells": 3076,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 4,
+   "edgeCellsMadeLine": 0,
+   "cells": 3136,
+   "videoFrame": 4
+  }
+ ],
+ "durationsMs": [
+  40,
+  70,
+  150,
+  80,
+  80
+ ],
+ "totalMs": 420,
+ "loopPolicy": "oneshot",
+ "events": [],
+ "frameSize": [
+  69,
+  88
+ ],
+ "anchor": [
+  38.0,
+  86.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1464,
+  1396,
+  1396,
+  1464,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

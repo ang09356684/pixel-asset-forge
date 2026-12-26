@@ -1,0 +1,291 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "samurai",
+ "side": "player",
+ "facing": "right",
+ "type": "melee",
+ "walks": false,
+ "subject": "a calm young samurai swordsman with one long curved sword in its sheath at his waist",
+ "key": "green",
+ "promptLog": "requests/samurai-index-pending.json",
+ "design": {
+  "spec": "art/specs/samurai-new.json",
+  "take": 1,
+  "still": "art/inbox/samurai-new-A-fix.png",
+  "run": "art/master/samurai-new-words",
+  "out": "art/master/samurai-new"
+ },
+ "master": {
+  "design": "art/master/samurai-new",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/sniper/sniper.png",
+  "words": {
+   "size": "the second figure is the SAME character in the SAME pose and in the SAME size as the first figure, only drawn more cleanly: if it were moved to the left and laid over the first figure, the two outlines would cover each other square for square, the top of the hair, the tips of the ponytail, the golden end of the sword handle, the golden cap of the sheath and both soles in the same places, and it is neither taller nor wider than the first figure; counted in squares, the whole second figure is {rows} squares tall from the top of the hair to the soles and about {columns} squares wide, and his head from the top of the hair to the chin is about 21 squares tall; both soles stand on ONE line; the handle in front of the golden guard is about 12 squares long, and about 17 squares of the sheath are seen behind him; the sleeve at the back, the sheath and the ponytail are clearly apart from each other; every square is filled with ONE flat colour, and inside a square there is no finer line, no smaller dot and no gradient",
+   "face": "The face reads at this size, as pixel artists draw it, and it is clearly the face of a young MAN: a firm jaw with a chin that is FOUR squares wide and flat below, no eyelashes, no make-up and no pink on the cheeks or the mouth. BOTH eyes are large, open and bright, never one dark bar across the face, and each eye is THREE squares tall: one dark straight upper lid, below it a crimson-brown iris TWO squares tall with clear eye white beside it. In BOTH eyes the iris is dark in its upper row and bright in its lower row; in the far eye the iris lies on the side of the nose and the eye white on the outer side, beside the hair, and in the near eye the eye white lies on the left of the iris; the far eye (on the viewer's right) is drawn just as clearly as the near eye, with skin between it and the edge of the face, and it is never left out, never a dot or a line smaller than one square; above each eye lies one straight, strong dark eyebrow ONE square high and at least FOUR squares long above the near eye, that slopes down a little toward the nose, with skin between eyebrow and eye; the mouth is one short straight line about THREE squares wide; no lock of hair crosses a pupil.",
+   "more": "The hair is painted in exactly three clearly different blue-greys, a dark one in the gaps, a middle blue-grey on the locks and a light grey-blue as one band of shine, in broad pointed locks, and nothing in the hair is nearly black; the pink cord on it is one line ONE square wide with one small loop and one tassel. The vermilion surcoat has three clear steps and stays a bright red also in its folds; along each front panel runs one golden edge, one unbroken line ONE square wide, and there is no other golden pattern on it. There are exactly THREE cherry blossoms, each of them one clear pale pink flower about THREE squares wide, one on the hem of the surcoat and one on the lining of each sleeve, and no loose petals and no single pink squares anywhere. The kimono and the sleeves are white areas in two or three flat steps with only a few long folds, and the sleeve at the back turns pale pink toward its lower end. The sash is one solid cream-white band at least THREE squares high with one knot. The trousers are dark navy in three clear steps, clearly lighter than the outline, with straight fold lines ONE square wide from the sash down to the hem. The sheath is THREE squares wide in a glossy dark red with one light line along it and one dark line along both its edges, so that it never merges with the red surcoat; the hand at the mouth of the sheath is one clear patch of skin directly behind the guard; the golden guard is at least FOUR squares high, the golden cap is at least THREE squares wide, and the handle is THREE squares wide, white with a few small golden squares."
+  },
+  "request": "art/pixel/samurai-ask-h83-r3",
+  "take": 2,
+  "head": {
+   "box": "21,0,39,20",
+   "without": [
+    "21,0,22,12",
+    "21,17,23,20"
+   ]
+  }
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same calm young man's face seen from the same side, with the same firm jaw, the same two large, open crimson-brown eyes under straight dark eyebrows, the same short straight mouth, and the same blue-grey hair with a full fringe, two side locks and one high ponytail tied with a pale pink cord",
+  "looks": "he wears the same clothes in the same colours as now: the white kimono with a pale pink collar and very wide white sleeves with a rose-red lining, over it the sleeveless open vermilion red surcoat with one narrow golden edge on each front panel and three pale pink cherry blossoms, the broad cream-white sash with a knot, the long pleated dark navy hakama trousers, the white socks and the brown sandals with dark red straps",
+  "weapon": {
+   "noun": "sword",
+   "design": "a straight handle wrapped in white cloth with a few small golden squares and a golden end, one round golden guard, and one long, slender, only very slightly curved steel blade that fits exactly into its own sheath; the sheath is glossy dark red with one light line along it and one golden cap at its rear end, and it is about 47 squares long",
+   "lengthCells": 57,
+   "lengthFrom": "the golden end of the handle",
+   "heldIn": "his rear hand"
+  },
+  "keep": [
+   "his head, his face, his hair, his upper body, both legs, both feet and all his clothes except the wide sleeve of his rear arm stay exactly as they are now, square for square",
+   "his front arm and its hand, which is closed around the mouth of the sheath, stay exactly as they are now",
+   "the dark red sheath with its golden cap stays exactly in its place"
+  ],
+  "noAdded": "there is exactly ONE sword and exactly ONE sheath, and he has exactly two arms and two legs: no second blade, no short sword and no third hand is added anywhere",
+  "noEffects": "there is no trail of light behind the blade, no slash line, no glow, no spark, no dust, no loose flower petal in the air and no motion line anywhere"
+ },
+ "poses": {
+  "grip": {
+   "how": "beside",
+   "weapon": "none",
+   "label": "攻擊 1：低姿勢、後手按上刀柄，完全不動（刀進鞘那張也用它）",
+   "stand": {
+    "lift": 0,
+    "top": 74,
+    "x": 3,
+    "wide": 52
+   },
+   "motion": "He has sunk down into a LOW, wide stance and waits without moving, ready to draw his sword. The front foot (on the viewer's right) is flat on the ground, about 30 squares in front of the rear foot (on the viewer's left), which stands with its toes on the ground and the heel a little lifted. BOTH knees are deeply bent and point to the right, his sash is about 11 squares closer to the ground than on the first figure, and his weight is evenly on both legs. The wide trousers still reach down to his ankles and fall in broad folds over the bent knees, and the two legs are clearly separate. His back is straight and leans FORWARD to the right, about 18 degrees from upright; his face is not farther to the right than the toes of his front foot. The sword is still completely in its SHEATH, no steel is seen, and it lies across his waist in the same slanting line as on the first figure, about 30 degrees, only about 11 squares lower: the handle points forward to the right and a little up, the golden cap is behind him on the left, about 9 squares above the ground. His front hand is closed around the mouth of the sheath right behind the golden guard, as on the first figure. His REAR arm (the arm that hangs down on the first figure) now crosses in FRONT of his belly, and its hand is closed around the white handle right in front of the golden guard, so that the two fists lie one behind the other with the golden guard between them, and the golden end of the handle is still seen in front of the second fist. The very wide white sleeve of this arm hangs down in front of his belly and thigh; it covers neither the golden guard nor one of the two fists. His head is upright, his chin is a little pulled in, and he looks to the right; nothing covers his face",
+   "swing": "the long high ponytail is as long as now (about 30 squares from the pink cord to its tip) and as thick as now, it hangs down behind his back as on the first figure; the loose panels of the red surcoat are as long as now (about 16 squares from the sash to their lower edge), they hang straight down and part over his bent thighs; the two wide sleeves are as long and as wide as now, and nothing is blown by the wind",
+   "detail": [
+    "No hand hangs down beside his body",
+    "The sword in its sheath keeps exactly its size and design: the straight white handle with its golden end, the round golden guard, the dark red sheath with one light line along it and its golden cap; from the golden end of the handle to the golden cap are about 60 squares, exactly as on the first figure, NOT longer"
+   ],
+   "take": 1
+  },
+  "cut": {
+   "how": "beside",
+   "weapon": "moves",
+   "label": "攻擊 2：拔刀一斬，刀往前上方 25 度＝hit（刀光由特效畫）",
+   "stand": {
+    "lift": 0,
+    "top": 78,
+    "x": 5,
+    "wide": 103
+   },
+   "motion": "In ONE great step he has drawn his sword and cut. It is a long, low lunge to the right: the front foot (on the viewer's right) is flat on the ground and the front knee is bent deeply right above it; the rear leg (on the viewer's left) is stretched out almost STRAIGHT behind him, and the rear foot is about 48 squares behind the front foot, with its toes on the ground. His sash is about 14 squares closer to the ground than on the first figure and nearer to the front foot. The wide trousers still reach down to his ankles. His upper body leans FORWARD to the right, about 28 degrees from upright. His REAR arm (the arm that hangs down on the first figure) has swung round in FRONT of his chest and is stretched out forward to the right, a little bent, at the height of his chest and lower than his chin; its hand is closed around the white handle, about 24 squares in front of the middle between his feet. The very wide white sleeve of this arm trails back and down from his forearm and covers neither his face nor the fist nor the guard. From this hand the sword points FORWARD and UP to the right in one straight slanting line, about 25 degrees above level: the golden guard is right in front of the fist, and the whole bare STEEL BLADE, about 43 squares long, two or three squares wide, pale silver-white with one blue-grey line along it, is seen in front of the guard. The tip of the blade is the part of the figure that is farthest to the RIGHT, and it is lower than the top of his hair. The sheath is EMPTY and is still pushed through his sash: his front hand is closed around its open mouth at his waist and has pulled it back a little, and the sheath slants down to the left behind him, its golden cap about 7 squares above the ground. His head is held up and he looks to the right along the blade; nothing covers his face",
+   "swing": "the long high ponytail is as long as now (about 30 squares from the pink cord to its tip) and as thick as now, it flies back to the left in one long low curve, lower than the top of his head, and its tip is not farther to the left than the golden cap of the sheath; the loose panels of the red surcoat are as long as now (about 16 squares from the sash to their lower edge), they are flung back to the left behind his hips and above his rear thigh, spread like the fingers of a hand",
+   "detail": [
+    "Only ONE arm points to the right",
+    "There is no handle and no guard at the mouth of the sheath",
+    "Between the blade and the front thigh is empty background"
+   ],
+   "take": 1
+  },
+  "sheathe": {
+   "weapon": "moves",
+   "changed": "groups",
+   "room": "20,4,6,3",
+   "label": "攻擊 3：低姿勢不動，後手把刀伸在身後（底圖是 grip 那張，不是母圖）",
+   "motion": "he has drawn the sword and holds it out BEHIND him: his rear arm no longer crosses in front of his belly, it is stretched BACK and a little down to the left behind his body, and its hand is closed around the white handle about 14 squares behind the middle of his body, a little higher than his sash; the very wide white sleeve goes with this arm and hangs down behind his back, and where it was in front of his belly the sash and the trousers are seen; from this hand the golden guard and the whole bare steel blade, pale silver-white with one blue-grey line along it and about 43 squares long, point DOWN and BACK to the left in one straight slanting line, about 45 degrees, and the tip of the blade is at the far LEFT, about 10 squares above the ground line, behind the golden cap of the sheath and not touching it; the sheath is now EMPTY: in front of his front hand, where the handle and the guard were, only the small dark open mouth of the sheath is seen, and in front of it nothing",
+   "on": "grip",
+   "take": 1
+  },
+  "iai-grip": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 0：低姿勢，手按刀柄，完全不動"
+  },
+  "iai-cut": {
+   "given": true,
+   "weapon": "none",
+   "tip": [
+    95,
+    24
+   ],
+   "label": "攻擊 1、2：拔刀一斬，第 2 格＝hit（刀光由特效畫）"
+  },
+  "iai-behind": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 3：低姿勢，刀伸在身後"
+  },
+  "iai-half": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 4：低姿勢，刀收到一半"
+  },
+  "iai-home": {
+   "given": true,
+   "weapon": "none",
+   "label": "攻擊 5：刀完全進鞘"
+  },
+  "idle-low": {
+   "given": true,
+   "weapon": "none",
+   "label": "待機：上半身低 1 格"
+  },
+  "idle-blink": {
+   "given": true,
+   "weapon": "none",
+   "label": "待機：眨眼"
+  },
+  "hurt-light": {
+   "given": true,
+   "weapon": "none",
+   "label": "受傷：輕"
+  },
+  "hurt": {
+   "given": true,
+   "weapon": "none",
+   "label": "受傷：重"
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "4,4,66,4"
+   },
+   "frames": [
+    {
+     "pose": "iai-grip",
+     "ms": 260
+    },
+    {
+     "pose": "iai-cut",
+     "ms": 140,
+     "event": "custom:dash"
+    },
+    {
+     "pose": "iai-cut",
+     "ms": 80,
+     "event": "hit"
+    },
+    {
+     "pose": "iai-behind",
+     "ms": 90
+    },
+    {
+     "pose": "iai-half",
+     "ms": 90
+    },
+    {
+     "pose": "iai-home",
+     "ms": 200,
+     "event": "custom:sheathe"
+    },
+    {
+     "pose": "master",
+     "ms": 100
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

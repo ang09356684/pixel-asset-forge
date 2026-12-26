@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "dancer-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  25.0,
+  82
+ ],
+ "size": [
+  54,
+  83
+ ],
+ "cells": 2498,
+ "madeFrom": "sprites/dancer/dancer.png by requests/dancer-lean.json"
+}

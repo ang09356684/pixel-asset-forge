@@ -1,0 +1,169 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "martial_artist",
+ "size": [
+  51,
+  83
+ ],
+ "cells": 2352,
+ "colours": 48,
+ "palette": [
+  "#14090d",
+  "#174044",
+  "#1e130f",
+  "#1f6c6c",
+  "#227d76",
+  "#235a5f",
+  "#244a51",
+  "#245057",
+  "#24857b",
+  "#3f231d",
+  "#512e20",
+  "#58634f",
+  "#5d3721",
+  "#673d23",
+  "#78452b",
+  "#80492c",
+  "#805c3c",
+  "#848f6c",
+  "#8b653d",
+  "#8f7356",
+  "#90693f",
+  "#967b5e",
+  "#985a36",
+  "#9a6f40",
+  "#9d8266",
+  "#a95c3f",
+  "#af9472",
+  "#b88f56",
+  "#b97c2a",
+  "#bb945c",
+  "#bba484",
+  "#bc7548",
+  "#c6882c",
+  "#cab694",
+  "#cf7a16",
+  "#d4972f",
+  "#d68560",
+  "#da8e68",
+  "#ddba86",
+  "#dea434",
+  "#dfe6ef",
+  "#e7a074",
+  "#e7d7b9",
+  "#eebc43",
+  "#f4c751",
+  "#f8efd3",
+  "#fed09b",
+  "#fffdf8"
+ ],
+ "feet": {
+  "middle": 24.5,
+  "row": 82
+ },
+ "anchor": [
+  24.5,
+  83
+ ],
+ "key": "magenta",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2355,
+   "cells": 2355,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "flat": 17652,
+   "flatUnshifted": 17652,
+   "cells": 17664
+  },
+  "key": [
+   255,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 11,
+   "bareCells": 52,
+   "lineCellsAdded": 58,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 83,
+ "masterHeightRows": 83,
+ "solesBelowMasters": 0.0,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/martial_artist-redraw-take2-onkey.png",
+  "sha256": "9fc32d82a0fd079212d4e432a9f9d6989855b465c912be088f9964d79edc9273"
+ },
+ "files": {
+  "sprite": "martial_artist.png",
+  "how": "martial_artist-how.png",
+  "review": "martial_artist-review.png",
+  "grounds": "martial_artist-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   50,
+   83
+  ],
+  "colours": 26,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 83,
+  "lowered": []
+ },
+ "fixedBy": "requests/martial_artist-fix_master.py: eyelids, brows, shine of the hair, shirt, bandages, fastenings, flat soles",
+ "anchorFromFeet": [
+  25.0,
+  83
+ ],
+ "anchorNote": "midway between the outer edges of the two feet (tools/anchor_feet.py); the reader takes the rear one"
+}

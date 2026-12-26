@@ -1,0 +1,43 @@
+{
+  "name": "astronomer",
+  "subject": "a young astronomer holding a golden telescope, an original character, standing on the ground, full body",
+  "identity": "a slim young man with a rather LARGE head and a short body, like a small game hero: the figure from the top of the hair to the soles is NOT more than four heads tall; a fair face with a calm, thoughtful, a little stern look, a small closed mouth and two large, OPEN, clearly visible deep-BLUE eyes with a dark pupil, a clear white and a small light glint, both eyes fully visible below the fringe; short, tousled hair in a dark SLATE BLUE exactly as in the attached image, clearly lighter than black: a full fringe of pointed locks that ends ABOVE his eyes, a few loose tufts that stick out on top and at the front, one short lock in front of his ear; the hair is painted in at least three clearly different steps, a very dark blue only in the gaps, a dark slate blue on most of the locks and a light grey-blue as a broad band of sheen, so that the single locks can be told apart; one ordinary ROUND human ear visible at the side; a thin GOLD circlet lies across his hair from above the ear to the forehead, with one small gold star on it; behind his rear shoulder ONE slim, straight golden ROD stands upright close behind his head, and on its top sits ONE big golden STAR with four long points like a compass star; this star is only a little higher than his hair and its upper point is the highest point of the whole figure; low behind the same shoulder sits one small brass instrument of two crossed rings, and from it hangs ONE short golden chain with one drop-shaped golden weight, close to his back, down to the height of his belt; a long NAVY-BLUE COAT that is open in front, with a short navy shoulder cape and a turned-up collar, a clean gold edge along every hem and a broad CREAM-WHITE lining that is seen as one wide light stripe along its open front edge, down to the middle of his shins; navy sleeves with one gold band and wide cream-white cuffs; a cream-white neckcloth; a fitted very dark blue vest with a few gold clasps; a dark leather BELT with one big round gold BUCKLE that is clearly brighter than the belt, one cream-coloured pouch on his rear hip, and one narrow mid-blue cloth panel with a gold edge that hangs below the buckle; wide, puffed mid-BLUE TROUSERS, clearly lighter than the coat, gathered below the knee; dark brown leather BOOTS with gold bands, both legs and both boots clearly visible; the hair, the navy coat, the blue trousers, the cream-white and the gold have clearly different lightness, so that they can be told apart at a very small size; every edge of the figure has a thin outline in a very dark brown, not pure black, and no shadow is filled with black; in his forward hand he holds ONE polished golden brass TELESCOPE as in the attached image: a plain, straight, round tube of two sections, the far one a little thicker, with one broad raised ring at its far end; it is a little less than one third as long as he is tall",
+  "pose": "almost exactly the pose of the attached image: relaxed ready stance, standing upright, feet a little apart and flat on the ground, his body turned three-quarters toward the right, his head upright and turned to the right with BOTH eyes visible; his forward arm (the arm on the viewer's right) hangs down in front of him and a little forward to the right, its hand closed around the near end of the telescope at the height of his hip; the telescope continues the line of that arm and slants DOWN to the right at about forty degrees, its far end is in the empty space in front of him at the height of his knee, clearly above the ground; his rear arm (the arm on the viewer's left) is bent, its bare hand rests loosely on his belt with slender separate fingers; unlike in the attached image the coat does NOT flare out to the left: it hangs straight down close behind his legs, and it ends to the left no further out than the golden weight on its chain; the figure is clearly TALLER than it is wide (about two thirds as wide as it is tall), and the highest point of the picture is the upper point of the golden star",
+  "recap": "slim young astronomer with short tousled dark slate-blue hair (lighter than black), a thin gold circlet with a small star, two large open deep-blue eyes, one upright golden rod with a big four-pointed golden star behind his head, a small brass ring instrument with one short chain and a golden weight at his back, a long navy-blue coat with gold edges and a broad cream-white lining hanging close behind his legs, a navy shoulder cape, a dark vest with gold clasps, a belt with a big round gold buckle, a cream pouch, wide puffed mid-blue trousers, dark brown boots with gold bands, his forward hand holding one golden brass telescope that slants down to the right, his rear hand on his belt",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "opaque_parts": "the hair, the coat, the golden star, the chain, the telescope",
+  "extra_bans": [
+    "likeness to a character of any existing film, comic, book or game",
+    "glow, aura, halo, light rays or shine, also not on the telescope, the star or the eyes",
+    "star chart, constellation, magic circle or lines in the air",
+    "sparkles, smoke, mist or particles",
+    "flying object, orb or projectile",
+    "gun, cannon, sword or second telescope",
+    "glasses, goggles or monocle",
+    "hood, hat or crown",
+    "pointed elf ears",
+    "hair covering a whole eye",
+    "beard",
+    "several chains, tassels or dangling ornaments",
+    "coat flying in the wind",
+    "scar or paint on the face",
+    "green or turquoise anywhere on the figure",
+    "letters, runes or symbols on the clothes",
+    "third arm or extra hand",
+    "mittens or thick cartoon hands",
+    "bare feet or high heels",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ],
+  "identity_ref": {
+    "path": "../refs/astronomer-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character in almost exactly this pose (enlarged, so it looks blocky)",
+    "copy": "face, tousled dark slate-blue hair with its loose tufts, the gold circlet, body proportions, the golden rod with its four-pointed star behind the head, the brass instrument with its chain and weight, the navy coat with its gold edges and cream-white lining, the shoulder cape, the vest, the cuffs, belt, buckle, pouch, the blue panel, the puffed blue trousers, the boots, the golden telescope, the way he stands and all colours"
+  }
+}

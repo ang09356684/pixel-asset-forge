@@ -1,0 +1,174 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "undead_knight",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 84,
+ "master": {
+  "path": "sprites/undead_knight/undead_knight.png",
+  "size": [
+   61,
+   84
+  ],
+  "anchor": [
+   33.5,
+   83.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    86,
+    90
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    100,
+    240,
+    90,
+    160,
+    90
+   ],
+   "anchor": [
+    58.5,
+    89.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 400,
+     "frame": 3
+    }
+   ],
+   "source": "sets/undead_knight-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    61,
+    86
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    33.5,
+    85.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/undead_knight-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    61,
+    84
+   ],
+   "columns": 2,
+   "frames": 2,
+   "durationsMs": [
+    700,
+    650
+   ],
+   "anchor": [
+    33.5,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/undead_knight-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    74,
+    84
+   ],
+   "columns": 8,
+   "frames": 14,
+   "durationsMs": [
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    82,
+    60
+   ],
+   "anchor": [
+    36.5,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/undead_knight-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   23
+  ],
+  "reach": 58.5,
+  "bladeTips": {
+   "2": [
+    48,
+    11
+   ],
+   "3": [
+    0,
+    23
+   ],
+   "4": [
+    8,
+    46
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 48.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 1,
+   "byColour": {
+    "#5e3e6c": 1
+   }
+  }
+ },
+ "setRoot": "sets/undead_knight-px"
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/skeleton_soldier_1-fix_poses.py",
+ "kind": "pose",
+ "name": "skeleton_soldier_1-follow",
+ "masterAt": [
+  4,
+  0
+ ],
+ "anchor": [
+  43.5,
+  72
+ ],
+ "size": [
+  74,
+  72
+ ],
+ "cells": 2044,
+ "madeFrom": "art/pixel/skeleton_soldier_1-follow-g1, sword cut shorter: 0 cuts"
+}

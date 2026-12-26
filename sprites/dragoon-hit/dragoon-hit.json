@@ -1,0 +1,185 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dragoon-hit",
+ "size": [
+  108,
+  76
+ ],
+ "cells": 3266,
+ "colours": 61,
+ "palette": [
+  "#1e130f",
+  "#311a1a",
+  "#331616",
+  "#331815",
+  "#341516",
+  "#38282e",
+  "#3e343d",
+  "#461b25",
+  "#4a4044",
+  "#4d1e29",
+  "#54202c",
+  "#545568",
+  "#5a282c",
+  "#5c5e70",
+  "#653a25",
+  "#69272f",
+  "#754232",
+  "#772535",
+  "#7d4736",
+  "#884e38",
+  "#8e543b",
+  "#8f2b3d",
+  "#9397a6",
+  "#974d3e",
+  "#985b3d",
+  "#992e41",
+  "#a5663b",
+  "#a68684",
+  "#a83444",
+  "#ac8e8b",
+  "#ae6f43",
+  "#b39478",
+  "#b97a3e",
+  "#bca29a",
+  "#c08341",
+  "#c14050",
+  "#c68050",
+  "#c84854",
+  "#cc4e58",
+  "#ce8b4a",
+  "#cfb9aa",
+  "#d1beb1",
+  "#d79759",
+  "#d85761",
+  "#dda25b",
+  "#de941e",
+  "#dee0e5",
+  "#e6ae5b",
+  "#eaa582",
+  "#ee687b",
+  "#ef7882",
+  "#f0c26c",
+  "#f1c8a8",
+  "#f2b593",
+  "#f6f8fb",
+  "#f7cd78",
+  "#f7d282",
+  "#f7efda",
+  "#fbda8f",
+  "#ffdfc0",
+  "#fff4cd"
+ ],
+ "feet": {
+  "middle": 32.0,
+  "row": 75
+ },
+ "anchor": [
+  28.5,
+  75
+ ],
+ "change": "She THRUSTS the lance forward with her whole body, at the end of a charge. It is a long, low lunge to the right: the front foot (on the viewer's right) is flat on the ground and the front knee is bent deeply right above it; the rear leg (on the viewer's left) is stretched out almost STRAIGHT behind her, and the rear foot is about 44 squares behind the front foot, with its toes on the ground. Her belt is about 12 squares closer to the ground than on the first figure and nearer to the front foot. Her upper body leans FORWARD to the right, about 30 degrees from upright, and her shoulders are turned into the thrust. On the first figure only one hand holds the lance; here BOTH hands hold it, and no hand is empty: two fists in BROWN leather gloves, each clearly seen as one brown patch about 5 squares wide on the red shaft. The front arm is stretched out forward to the right, almost straight, at the height of her chest and lower than her chin, and its fist closes around the shaft about 36 squares behind the tip of the blade; this front fist is farther to the right than her face. The rear arm is bent, its elbow points back, and its fist closes around the shaft beside her ribs, about 22 squares behind the front fist. The lance is exactly LEVEL, one straight horizontal line about 41 squares above the ground line, in FRONT of her body: the small golden cap is behind her back on the left, the shaft runs past her ribs through both fists, then come the golden guard and the whole silver blade. The tip of the blade is the part of the figure that is farthest to the RIGHT, about 42 squares in front of her front foot. Her head is held up, her chin is a little forward, and she looks to the right along the lance; nothing covers her face",
+ "masterAt": [
+  0,
+  -6
+ ],
+ "lattice": {
+  "cell": 13.025,
+  "offset": [
+   -1.46,
+   -1.59
+  ],
+  "equal": 2725,
+  "cells": 2726,
+  "share": 0.9996
+ },
+ "ownLattice": {
+  "shift": [
+   -1.5,
+   -0.5
+  ],
+  "flat": 14719,
+  "flatUnshifted": 14494,
+  "cells": 14720
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 77
+  },
+  "measured": {
+   "lift": 1.04,
+   "top": 77.04
+  },
+  "x": 4.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 28.5,
+   "pose": 32.5
+  },
+  "front": 79.5,
+  "back": 28.5,
+  "topCell": 77,
+  "lowestCell": 1
+ },
+ "head": {
+  "box": "12,0,40,21",
+  "without": [
+   "12,11,20,21"
+  ],
+  "likeness": 0.626,
+  "turnForward": 0.0,
+  "at": [
+   18,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 2
+ },
+ "newColours": 7,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 7,
+  "bareCells": 96,
+  "lineCellsAdded": 105,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dragoon-hit-take1-onkey.png",
+  "sha256": "d96b14b40f591003f68532a36415f44597850d5cff5ceeb85336af5c3b5be001"
+ },
+ "files": {
+  "sprite": "dragoon-hit.png",
+  "review": "dragoon-hit-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

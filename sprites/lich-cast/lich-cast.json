@@ -1,0 +1,125 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "lich-cast",
+ "size": [
+  60,
+  76
+ ],
+ "cells": 2148,
+ "colours": 29,
+ "palette": [
+  "#24100d",
+  "#351011",
+  "#351e15",
+  "#463a2c",
+  "#4e1719",
+  "#4e2e1c",
+  "#5b3919",
+  "#5d4b37",
+  "#655539",
+  "#6e1f20",
+  "#6f6552",
+  "#70462a",
+  "#7c161c",
+  "#7d3b31",
+  "#875821",
+  "#8b7a57",
+  "#8e2c2b",
+  "#8f162c",
+  "#8f7650",
+  "#9a8d72",
+  "#b1a077",
+  "#b37f2d",
+  "#b8242a",
+  "#bfa87d",
+  "#d1c29a",
+  "#d4404a",
+  "#dcae52",
+  "#e2d2ad",
+  "#f4ebd3"
+ ],
+ "feet": {
+  "middle": 37.5,
+  "row": 74
+ },
+ "anchor": [
+  36.0,
+  76
+ ],
+ "change": "he casts a spell toward the left: his forward arm (the arm on the viewer's left) is stretched forward toward the left edge at the height of his chest with the elbow still a little bent, the open palm of the thin bone hand facing left and all five bone fingers spread, the bare wrist bones visible between the palm and the cuff; the wide linen sleeve with its gold trim hangs down in a long soft fold below the stretched forearm; his skull, the crown, the collar, the book and the hand that holds it, the robe and the cloak stay exactly as they are now, in exactly the same place; the open book stays exactly as it is now, in the same hand, against his chest; the robe, its hem, the dark-red cloak behind his back and both shoes stay exactly as they are now, in exactly the same place, flat on the ground; no staff, no wand, no second book, no third arm and no extra armour is added anywhere; he keeps facing left with the same clean ivory skull with the same two dark-red dots in its black eye sockets, the same tall narrow gold crown with the red gemstone, the same dark-red collar, the same gold band over the shoulder and the same old dark-red cloak behind his back; nothing is in or around the bone hand: no magic circle, no glow, no orb, no light, no flame, no smoke and no particles anywhere, also not in the eye sockets or on the gemstone; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  13,
+  0
+ ],
+ "lattice": {
+  "cell": 10.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 1813,
+  "cells": 1975,
+  "share": 0.918
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1813,
+  "cellsTaken": 447,
+  "newCells": 285,
+  "cellsEmptied": 131,
+  "extraGroups": []
+ },
+ "masterCellsKept": 1813,
+ "masterCells": 1975,
+ "masterKeptShare": 0.918,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   36,
+   16,
+   13
+  ],
+  "specks": 5,
+  "bareCells": 5,
+  "lineCellsAdded": 6,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/lich-cast-take1-onkey.png",
+  "sha256": "1e292d646edf6b21fd57957eaa6f20142a6b8f6fc3b74da5d620116a1384a961"
+ },
+ "files": {
+  "sprite": "lich-cast.png",
+  "review": "lich-cast-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "handFix": {
+  "script": "requests/lich-fix_poses.py",
+  "what": "the master's hand 13 left and 17 up, sleeve set after the picture; body from the master"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/boar-fix_poses.py",
+ "kind": "pose",
+ "name": "boar-raise",
+ "masterAt": [
+  -14,
+  0
+ ],
+ "anchor": [
+  33.0,
+  77
+ ],
+ "size": [
+  58,
+  78
+ ],
+ "cells": 2946,
+ "madeFrom": "the master with the strike's cleaver hanging down"
+}

@@ -1,0 +1,137 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "dragoon",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 83,
+ "master": {
+  "path": "sprites/dragoon/dragoon.png",
+  "size": [
+   73,
+   83
+  ],
+  "anchor": [
+   28.5,
+   81.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    99,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    240,
+    110,
+    110,
+    270,
+    130,
+    120
+   ],
+   "anchor": [
+    28.5,
+    81.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "dash",
+     "atMs": 240,
+     "frame": 1
+    },
+    {
+     "name": "hit",
+     "atMs": 460,
+     "frame": 3
+    }
+   ],
+   "source": "sets/dragoon-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    75,
+    83
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    30.5,
+    81.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/dragoon-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    73,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    28.5,
+    81.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/dragoon-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   98,
+   41
+  ],
+  "reach": 70.5,
+  "bladeTips": {
+   "2": [
+    98,
+    41
+   ],
+   "3": [
+    98,
+    41
+   ]
+  }
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/dragoon-px"
+}

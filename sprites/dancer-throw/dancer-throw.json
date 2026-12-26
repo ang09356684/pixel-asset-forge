@@ -1,0 +1,173 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dancer-throw",
+ "size": [
+  69,
+  80
+ ],
+ "cells": 2742,
+ "colours": 49,
+ "palette": [
+  "#1c110c",
+  "#1e130f",
+  "#35191a",
+  "#422020",
+  "#482040",
+  "#4e234a",
+  "#4f2a23",
+  "#593342",
+  "#613429",
+  "#622d63",
+  "#702948",
+  "#72396f",
+  "#764132",
+  "#783e76",
+  "#7a2e50",
+  "#854a82",
+  "#884b38",
+  "#965d90",
+  "#9747a2",
+  "#9d4170",
+  "#9e5b3c",
+  "#a06ea5",
+  "#a374a7",
+  "#a44576",
+  "#ac663f",
+  "#b283b5",
+  "#b56e43",
+  "#ba6480",
+  "#bc5481",
+  "#bc784a",
+  "#bd60b2",
+  "#c8834a",
+  "#cba0d0",
+  "#ce5888",
+  "#ce9f9e",
+  "#d3924e",
+  "#d6d2d7",
+  "#e09e82",
+  "#e16793",
+  "#e3a858",
+  "#e3c0ee",
+  "#eeb28b",
+  "#efc36b",
+  "#f879a0",
+  "#fdcc9f",
+  "#fefefe",
+  "#ff90b6",
+  "#ffd59c",
+  "#ffe2b7"
+ ],
+ "feet": {
+  "middle": 42.0,
+  "row": 78
+ },
+ "anchor": [
+  28.0,
+  79
+ ],
+ "change": "The end of her dance: she has come out of the turn and flings one arm out in a held final pose. Squares are counted from her middle, the vertical line through the middle of her belt. Her weight is on the leg on the viewer's right, its knee bent, its foot flat on the ground line, the toe about 7 squares to the right of her middle. The other leg is stretched out behind her to the left, and only its toe touches the ground line, about 24 squares to the left of her middle. It is a light, upright dance step and NOT a deep lunge: the bent knee lowers her whole body, her head too, by only three squares. The long skirt still swings back to the left, its hem reaches from the rear shin to the front ankle, and the lilac trouser leg is seen between the hem and the rear shoe. Her trunk is upright and proud. The arm on the viewer's right is stretched out to the right at the height of her chest, almost straight and NOT longer than her other arm, its wrist with the pink bow about 22 squares to the right of her middle, its open bare hand pointing to the right with the palm up. The arm on the viewer's left is stretched out behind her to the left and up, its elbow softly bent, its open bare hand as high as her eyes, above the toe of the rear foot or only a little further out, about 29 squares to the left of her middle; the wrist of this arm has only its gold band, and no pink bow",
+ "masterAt": [
+  3,
+  -3
+ ],
+ "lattice": {
+  "cell": 12.975,
+  "offset": [
+   0.74,
+   1.36
+  ],
+  "equal": 2521,
+  "cells": 2523,
+  "share": 0.9992
+ },
+ "ownLattice": {
+  "shift": [
+   3.0,
+   0.5
+  ],
+  "flat": 17018,
+  "flatUnshifted": 16150,
+  "cells": 17024
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 80
+  },
+  "measured": {
+   "lift": -0.04,
+   "top": 79.96
+  },
+  "x": -3.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 25.5,
+   "pose": 25.5
+  },
+  "front": 40.5,
+  "back": 28.5,
+  "topCell": 80,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "15,0,35,25",
+  "without": [
+   "15,0,20,3"
+  ],
+  "likeness": 0.922,
+  "turnForward": 0.0,
+  "at": [
+   9,
+   -2
+  ],
+  "byHand": false,
+  "clearedAround": 6
+ },
+ "newColours": 3,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 6,
+  "bareCells": 6,
+  "lineCellsAdded": 6,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dancer-throw-take1-onkey.png",
+  "sha256": "cc57694acc071078090e9819276ca13c8472072311551cef3488c96aa8de8d36"
+ },
+ "files": {
+  "sprite": "dancer-throw.png",
+  "review": "dancer-throw-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

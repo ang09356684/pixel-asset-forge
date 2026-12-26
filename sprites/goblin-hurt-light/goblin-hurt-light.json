@@ -1,0 +1,134 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "goblin-hurt-light",
+ "size": [
+  50,
+  56
+ ],
+ "cells": 1597,
+ "colours": 43,
+ "palette": [
+  "#0e0a05",
+  "#221a12",
+  "#271d15",
+  "#312419",
+  "#3c2c22",
+  "#433b1b",
+  "#44372e",
+  "#4a2f1e",
+  "#4d451d",
+  "#4e4035",
+  "#523420",
+  "#574c1d",
+  "#5a5047",
+  "#60561e",
+  "#6a4122",
+  "#6c6020",
+  "#714f3a",
+  "#71594a",
+  "#765f4d",
+  "#7a4926",
+  "#807023",
+  "#816a5b",
+  "#84572b",
+  "#854f2a",
+  "#866848",
+  "#8d7563",
+  "#917e26",
+  "#968372",
+  "#9a8527",
+  "#9f7b5c",
+  "#a0682e",
+  "#a78d2c",
+  "#ac7931",
+  "#ac937a",
+  "#ae8044",
+  "#b2a08e",
+  "#b79e35",
+  "#bbad9d",
+  "#c3a271",
+  "#c9baaa",
+  "#d6bf6e",
+  "#e0cebe",
+  "#ecdaaa"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 55
+ },
+ "anchor": [
+  30.5,
+  56
+ ],
+ "change": "he flinches from a hit coming from the left (the side he faces): his head is thrown back a little, his eyes are squeezed shut, his mouth is open in a pained grimace, his shoulders hunch up, his upper body leans back a little toward the right edge of the picture and his knees bend a little; the curved blade stays lowered in his forward hand (the hand on the viewer's left), exactly as it is held now and exactly as long; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 29.975,
+  "offset": [
+   0.9,
+   0.88
+  ],
+  "equal": 1385,
+  "cells": 1609,
+  "share": 0.8608
+ },
+ "taken": {
+  "how": "the differing groups of 10 cells or more (nothing new lies outside the silhouette)",
+  "pictureEqual": 1392,
+  "cellsTaken": 209,
+  "newCells": 1,
+  "cellsEmptied": 15
+ },
+ "masterCellsKept": 1402,
+ "masterCells": 1609,
+ "masterKeptShare": 0.8713,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   14,
+   10,
+   5
+  ],
+  "specks": 0,
+  "bareCells": 2,
+  "lineCellsAdded": 2,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/goblin-hurt-light-take1.jpg",
+  "sha256": "bce63b18ba5a60f4a24054d2eff21fb0cfe296c6ba679b9da3d2752aa575eec1"
+ },
+ "files": {
+  "sprite": "goblin-hurt-light.png",
+  "review": "goblin-hurt-light-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

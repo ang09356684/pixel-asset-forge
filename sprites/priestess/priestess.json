@@ -1,0 +1,166 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "priestess",
+ "size": [
+  63,
+  83
+ ],
+ "cells": 2913,
+ "colours": 49,
+ "palette": [
+  "#1c110c",
+  "#2a1b14",
+  "#2f2421",
+  "#36231a",
+  "#3c2b25",
+  "#40271b",
+  "#463731",
+  "#492e21",
+  "#51443e",
+  "#533424",
+  "#574f4c",
+  "#603b27",
+  "#655c57",
+  "#6e472f",
+  "#726c67",
+  "#7c5136",
+  "#827a74",
+  "#8e5d39",
+  "#8f8780",
+  "#936f51",
+  "#999087",
+  "#9e6b3c",
+  "#a69c91",
+  "#aa825d",
+  "#ac7847",
+  "#b5aca0",
+  "#b87333",
+  "#bb874d",
+  "#c2baaf",
+  "#c5945c",
+  "#cb9271",
+  "#cfc7bb",
+  "#d49e47",
+  "#d8a962",
+  "#dcd6ca",
+  "#e4bb75",
+  "#e5b38f",
+  "#eae3d4",
+  "#eceae3",
+  "#edc4a0",
+  "#f1cf85",
+  "#f3eddd",
+  "#f5f0e4",
+  "#f6d1ad",
+  "#f6d9bd",
+  "#f6dea8",
+  "#f8f5eb",
+  "#fbddb6",
+  "#fce2bf"
+ ],
+ "feet": {
+  "middle": 23.5,
+  "row": 82
+ },
+ "anchor": [
+  24.0,
+  83
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   6.5,
+   6.5
+  ],
+  "lattice": {
+   "cell": 6.5,
+   "offset": [
+    0.0,
+    0.5
+   ],
+   "equal": 2780,
+   "cells": 2799,
+   "share": 0.9932
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    1.0
+   ],
+   "flat": 14631,
+   "flatUnshifted": 14525,
+   "cells": 16640
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 4,
+    "darkened": 31
+   },
+   "keyTinted": 8,
+   "keyNear": 82,
+   "keyHoles": 5,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 5
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    47,
+    29,
+    19
+   ],
+   "specks": 5,
+   "bareCells": 331,
+   "lineCellsAdded": 313,
+   "closed": true,
+   "offset": [
+    1,
+    1
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 0.9932,
+ "heightRows": 83,
+ "masterHeightRows": 81,
+ "solesBelowMasters": 0.15,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/priestess-redraw-take1-onkey.png",
+  "sha256": "45cafb7511d9104145a7b405c5cf48f884005a2593cd05b23459a317b57cde2d"
+ },
+ "files": {
+  "sprite": "priestess.png",
+  "how": "priestess-how.png",
+  "review": "priestess-review.png",
+  "grounds": "priestess-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 16,
+  "size": [
+   58,
+   82
+  ],
+  "colours": 16,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 82,
+  "lowered": []
+ },
+ "fixedBy": "requests/priestess-fix_master.py: read on the picture's own 5.20 px grid (103 rows), rows [4, 5, 13, 15, 27, 32, 37, 49, 51, 55, 57, 69, 71, 75, 77, 82, 85, 98, 100] and columns [1, 7, 10, 16, 18, 28, 30, 41, 48, 50, 62, 68, 72, 74] taken out, 48 colours, eyes, boots and ring set, outline closed (63 cells added); `source` is the untouched picture",
+ "anchorNote": "set by hand: the middle of both boots (the reader takes the rear one)"
+}

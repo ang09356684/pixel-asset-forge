@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "zombie",
+ "size": [
+  45,
+  71
+ ],
+ "cells": 1788,
+ "colours": 48,
+ "palette": [
+  "#020100",
+  "#171511",
+  "#1a1814",
+  "#1e1b16",
+  "#282520",
+  "#2b1914",
+  "#2f2b23",
+  "#352e27",
+  "#373227",
+  "#3c362a",
+  "#401e16",
+  "#423c2e",
+  "#472419",
+  "#484132",
+  "#4e4636",
+  "#51291f",
+  "#564e3a",
+  "#5f3426",
+  "#5f5640",
+  "#671d0e",
+  "#693a29",
+  "#695549",
+  "#695f47",
+  "#6e4030",
+  "#72664c",
+  "#796d53",
+  "#7a5645",
+  "#7d4b3b",
+  "#807458",
+  "#84614f",
+  "#875743",
+  "#884a33",
+  "#897c60",
+  "#908265",
+  "#91745b",
+  "#97896a",
+  "#9d8f72",
+  "#a69979",
+  "#a7240c",
+  "#b1a584",
+  "#b8ad8b",
+  "#bdb392",
+  "#c2a476",
+  "#cac0a3",
+  "#dcd2b0",
+  "#ddc094",
+  "#e3daba",
+  "#fd661e"
+ ],
+ "feet": {
+  "middle": 38.5,
+  "row": 70
+ },
+ "anchor": [
+  24.0,
+  71
+ ],
+ "key": "blue",
+ "howZoom": 13,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   16.25,
+   16.25
+  ],
+  "lattice": {
+   "cell": 16.25,
+   "offset": [
+    0.05,
+    0.3
+   ],
+   "equal": 1872,
+   "cells": 1872,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    -1.0,
+    -0.5
+   ],
+   "flat": 10414,
+   "flatUnshifted": 10321,
+   "cells": 10608
+  },
+  "key": [
+   0,
+   0,
+   255
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    2,
+    1,
+    0
+   ],
+   "specks": 17,
+   "bareCells": 35,
+   "lineCellsAdded": 40,
+   "closed": true,
+   "offset": [
+    0,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 58,
+ "masterHeightRows": 58,
+ "solesBelowMasters": -0.03,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/zombie-redraw-take1-onkey.png",
+  "sha256": "6aaacf80d2a548df881991286b4a60a0850f7926431ad28121b4def6a60ee32c"
+ },
+ "files": {
+  "sprite": "zombie.png",
+  "how": "zombie-how.png",
+  "review": "zombie-review.png",
+  "grounds": "zombie-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   45,
+   72
+  ],
+  "colours": 21,
+  "targetHeight": 72,
+  "heightAsked": 72,
+  "heightMade": 72,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  39.0,
+  71
+ ],
+ "anchorNote": "set by requests/zombie-anchor.py: midway between the two feet (the reader takes the rear one)"
+}

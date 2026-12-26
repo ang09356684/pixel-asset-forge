@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "summoner-idle-low",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "anchor": [
+  32.0,
+  84
+ ],
+ "size": [
+  69,
+  85
+ ],
+ "cells": 3333,
+ "madeFrom": "sprites/summoner/summoner.png by requests/summoner-lean.json"
+}

@@ -1,0 +1,161 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "1.0.0"
+ },
+ "name": "valkyrie_attack",
+ "frames": {
+  "path": "frames/valkyrie-attack-final",
+  "sha256": "f853e5dc67c1380a0733cf099d7d6983b9172304b9b6bd3d1a2ba98496d227da"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  1,
+  115,
+  94
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": null,
+ "closedOutline": false,
+ "bodyLock": null,
+ "walkView": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  1.3019,
+  1.3959,
+  1.4247,
+  1.3926,
+  1.3926,
+  1.0797,
+  0.0006
+ ],
+ "clipDrift": [
+  1.3019,
+  1.3959,
+  1.4247,
+  1.3926,
+  1.3926,
+  1.0797,
+  0.0
+ ],
+ "torn": [],
+ "paintedAgain": null,
+ "warnings": [
+  "the drawings differ from the sprite on 114 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 142): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 3143,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 3267,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 3267,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 3449,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 3449,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 3379,
+   "videoFrame": 5
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 3089,
+   "videoFrame": 6
+  }
+ ],
+ "durationsMs": [
+  240,
+  33,
+  167,
+  130,
+  240,
+  150,
+  140
+ ],
+ "totalMs": 1100,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "custom:dash",
+   "atMs": 240
+  },
+  {
+   "name": "hit",
+   "atMs": 440
+  }
+ ],
+ "frameSize": [
+  114,
+  93
+ ],
+ "anchor": [
+  35.5,
+  90.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  4199,
+  3122,
+  4671,
+  0,
+  4672,
+  3699,
+  4248
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

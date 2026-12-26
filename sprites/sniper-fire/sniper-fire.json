@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/sniper-fix_attack.py",
+ "kind": "pose",
+ "name": "sniper-fire",
+ "masterAt": [
+  -1,
+  0
+ ],
+ "anchor": [
+  25.0,
+  83
+ ],
+ "size": [
+  60,
+  83
+ ],
+ "cells": 2413,
+ "madeFrom": "from aim: muzzle one cell up, hem one column in"
+}

@@ -1,0 +1,159 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "rock_troll-raise",
+ "size": [
+  69,
+  84
+ ],
+ "cells": 3226,
+ "colours": 50,
+ "palette": [
+  "#000000",
+  "#040403",
+  "#18140f",
+  "#1e1812",
+  "#231e15",
+  "#2a2418",
+  "#322a1c",
+  "#34302c",
+  "#393022",
+  "#393419",
+  "#403526",
+  "#45401c",
+  "#463b2b",
+  "#4c402f",
+  "#504620",
+  "#524635",
+  "#584c3a",
+  "#584e1c",
+  "#5e5822",
+  "#5f523d",
+  "#645742",
+  "#664f18",
+  "#6a5d48",
+  "#6c6427",
+  "#71624c",
+  "#796b53",
+  "#7c7228",
+  "#807058",
+  "#867762",
+  "#867828",
+  "#8c7d66",
+  "#8e883a",
+  "#907e48",
+  "#968670",
+  "#9c914e",
+  "#9e8e76",
+  "#9f9b3a",
+  "#a49680",
+  "#a69670",
+  "#ac9d88",
+  "#b7a685",
+  "#b8a892",
+  "#bba963",
+  "#c0b19b",
+  "#c2b660",
+  "#c9b9a3",
+  "#d2c2ac",
+  "#daccb4",
+  "#e7dac0",
+  "#fcf4eb"
+ ],
+ "feet": {
+  "middle": 52.0,
+  "row": 83
+ },
+ "anchor": [
+  38.0,
+  84
+ ],
+ "change": "he makes a fist and lifts it for a heavy punch: his forward arm (the arm on the viewer's left) is bent at the elbow, so that the forearm is LEVEL and points to the left; the forward hand is closed to a fist, and the middle of the fist moves from where the middle of that hand is now about 3 squares to the LEFT and about 25 squares UP, so that it is in the empty space in front of his chest, lower than his chin and far above his waist; the fist and the arm do not cover his face; the arm does not grow: from the shoulder to the knuckles it is exactly as long as it is now, about 30 squares, never longer, and just as thick; the fist is about 12 squares wide; his head and his chest stay exactly as they are now; the place in front of his front thigh where the forward forearm and hand were before is now empty background, and nobody and nothing else is in the picture; both hands stay empty; a closed fist is one big block of stone with four thick fingers and a thumb; his other arm (on the viewer's right) with its great shoulder boulder hangs at his side exactly where it is now; every boulder keeps its shape, its size and its place on the body, and the moss stays in the same few patches; both legs and both stone feet stay exactly as they are now, in exactly the same place; no weapon, no rock in the hand, no third arm, no extra hand, no horns and no clothes are added anywhere; he keeps facing left with the same bald cracked stone head with the same heavy brow, the same small pale eye, the same wide closed mouth and the same massive chin; there is no trail, no flying stones, no dust, no cracks in the ground, no glow and no particles anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  5,
+  0
+ ],
+ "lattice": {
+  "cell": 11.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2975,
+  "cells": 3242,
+  "share": 0.9176
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2982,
+  "cellsTaken": 405,
+  "newCells": 152,
+  "cellsEmptied": 168,
+  "extraGroups": [
+   {
+    "cells": 12,
+    "emptied": 0,
+    "box": [
+     28,
+     35,
+     32,
+     40
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2989,
+ "masterCells": 3242,
+ "masterKeptShare": 0.922,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 0,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/rock_troll-raise-take1-onkey.png",
+  "sha256": "5e92b7021c1ff4c62da8a9d3937a26f8259d16c0ac6d38589f61a542e5d2d17c"
+ },
+ "files": {
+  "sprite": "rock_troll-raise.png",
+  "review": "rock_troll-raise-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "fixed": {
+  "tool": "requests/rock_troll-fix_poses.py",
+  "from": "art/pixel/rock_troll-raise-g1",
+  "leanTop": 0,
+  "outlineCells": 0
+ }
+}

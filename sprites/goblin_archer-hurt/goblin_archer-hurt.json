@@ -1,0 +1,138 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "goblin_archer-hurt",
+ "size": [
+  58,
+  57
+ ],
+ "cells": 1794,
+ "colours": 47,
+ "palette": [
+  "#000000",
+  "#010101",
+  "#14120e",
+  "#191612",
+  "#2a231b",
+  "#382d1f",
+  "#3e3c2a",
+  "#422d1f",
+  "#444730",
+  "#4a3120",
+  "#4a4e35",
+  "#503c24",
+  "#505637",
+  "#523520",
+  "#554127",
+  "#565a42",
+  "#5a4f37",
+  "#5d643e",
+  "#613c22",
+  "#656b49",
+  "#674429",
+  "#6f7652",
+  "#715932",
+  "#72634a",
+  "#744b2d",
+  "#76664d",
+  "#767e57",
+  "#793429",
+  "#7f5030",
+  "#825a33",
+  "#82884f",
+  "#866f56",
+  "#898e52",
+  "#8a5f36",
+  "#949662",
+  "#9b9c62",
+  "#9c663c",
+  "#a2aa6e",
+  "#a39a78",
+  "#a46b3a",
+  "#a88259",
+  "#b08a5f",
+  "#b17e3f",
+  "#b88a4b",
+  "#c2a178",
+  "#c8aa82",
+  "#e4d4a7"
+ ],
+ "feet": {
+  "middle": 30.0,
+  "row": 56
+ },
+ "anchor": [
+  30.5,
+  57
+ ],
+ "change": "he is knocked back by a hit coming from the left (the side he faces): his whole upper body and head tilt back toward the right edge of the picture (the shoulders move about three pixels to the right), his head tips back so his face points up, his eyes are squeezed shut and his mouth is wide open in a yell; his rear arm (on the viewer's right) flies out a little behind him; his knees stay bent; the bow stays lowered in his forward hand (the hand on the viewer's left), exactly as it is held now; his feet stay exactly where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 25.975,
+  "offset": [
+   0.86,
+   0.51
+  ],
+  "equal": 872,
+  "cells": 1736,
+  "share": 0.5023
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 899,
+  "cellsTaken": 1030,
+  "newCells": 244,
+  "cellsEmptied": 186
+ },
+ "masterCellsKept": 950,
+ "masterCells": 1736,
+ "masterKeptShare": 0.5472,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 6,
+  "bareCells": 6,
+  "lineCellsAdded": 6,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/goblin_archer-hurt-take3.jpg",
+  "sha256": "dd42b7a7ce542252a66bd22d63747217072958b0e46a963f1ea6aed33d6e6f5e"
+ },
+ "files": {
+  "sprite": "goblin_archer-hurt.png",
+  "review": "goblin_archer-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

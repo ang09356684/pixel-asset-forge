@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dark_lord-strike",
+ "size": [
+  83,
+  75
+ ],
+ "cells": 2612,
+ "colours": 46,
+ "palette": [
+  "#000000",
+  "#0a0a0a",
+  "#0e0e0d",
+  "#1a100f",
+  "#1c1616",
+  "#221a1a",
+  "#261010",
+  "#291f1f",
+  "#2b2727",
+  "#352e2d",
+  "#382721",
+  "#3a1515",
+  "#3d393c",
+  "#42312c",
+  "#451716",
+  "#4c3732",
+  "#4e423e",
+  "#504b4b",
+  "#595453",
+  "#5c2623",
+  "#5f3e34",
+  "#63605e",
+  "#641a18",
+  "#664d46",
+  "#6e6965",
+  "#725b56",
+  "#741f1d",
+  "#7a746f",
+  "#7d201e",
+  "#805242",
+  "#807b76",
+  "#8c6556",
+  "#8f8a85",
+  "#966c5a",
+  "#9e8682",
+  "#a09691",
+  "#a67664",
+  "#a9a29c",
+  "#ae9182",
+  "#b8aea8",
+  "#c0a28c",
+  "#c23027",
+  "#c8c0b9",
+  "#d4d0cb",
+  "#e0dcd6",
+  "#e43c2c"
+ ],
+ "feet": {
+  "middle": 58.5,
+  "row": 74
+ },
+ "anchor": [
+  59.0,
+  75
+ ],
+ "change": "he is in the middle of a fast slash toward the left with his forward arm (the arm on the viewer's left) kept CLOSE to his body: the elbow is strongly bent and stays beside his chest, and his fist is right under the chin of his helmet, directly below the front edge of the visor and NOT in front of it, so that almost no forearm is seen; from that fist the sabre points straight forward to the left, LEVEL, at the height of his scarf, so that the crossguard is about three pixels in front of the visor and the tip of the blade is the point of the whole figure that is farthest to the left; the place in front of his chest where the sabre was held before is now empty background; the sabre keeps exactly its size, curve and design: one short broad curved single-edged sabre with a dark steel blade, a pale steel edge, a thin dark-red line along the middle of the blade and a small spiked dark-iron crossguard, exactly as long as it is now (about twenty-six pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the sabre was held before; his helmet keeps exactly its shape and size, with the same two horns, the same closed visor and the same small red eye, and no part of it opens; his legs, knee guards, boots, armour skirt, the cloth panel in front and the torn cape stay exactly as they are now, in exactly the same place; his rear arm (on the viewer's right) with its empty gauntlet and the spiked pauldron keep their design and stay beside his body; no second sabre and no extra armour is added anywhere; he keeps facing left with the same closed horned helmet, the same visor and the same small red eye; there is no slash trail, no crescent, no glow, no light, no sparks and no smoke anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  13,
+  0
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   0.4,
+   0.25
+  ],
+  "equal": 2274,
+  "cells": 2538,
+  "share": 0.896
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2278,
+  "cellsTaken": 492,
+  "newCells": 235,
+  "cellsEmptied": 161,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2281,
+ "masterCells": 2538,
+ "masterKeptShare": 0.8987,
+ "newColours": 3,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 1,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dark_lord-strike-r2-take1-onkey.png",
+  "sha256": "8298f0b1c9b65197fdaf741a19a06b28c6eb436d1c0be8868d8d9aee06aa533b"
+ },
+ "files": {
+  "sprite": "dark_lord-strike.png",
+  "review": "dark_lord-strike-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "masterAtBeforeTrim": [
+  17,
+  0
+ ],
+ "bladeTrim": {
+  "tool": "tools/trim_blade.py",
+  "from": "art/pixel/dark_lord-strike-r2-g1-trim/dark_lord-strike.png",
+  "guard": [
+   38,
+   29
+  ],
+  "tip": [
+   0,
+   29
+  ],
+  "shift": [
+   4,
+   0
+  ],
+  "keepTip": 28.5,
+  "width": 8.0,
+  "lengthBefore": 38.0,
+  "lengthAfter": 34.0,
+  "cellsCleared": 266,
+  "cellsMoved": 228,
+  "cropMoved": [
+   4,
+   0
+  ]
+ }
+}

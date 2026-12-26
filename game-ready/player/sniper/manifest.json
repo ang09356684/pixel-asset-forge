@@ -1,0 +1,179 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "sniper",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 83,
+ "master": {
+  "path": "sprites/sniper/sniper.png",
+  "size": [
+   60,
+   83
+  ],
+  "anchor": [
+   26.0,
+   83.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    61,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    160,
+    380,
+    240,
+    100,
+    60
+   ],
+   "anchor": [
+    26.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "cast_start",
+     "atMs": 220,
+     "frame": 2
+    },
+    {
+     "name": "hit",
+     "atMs": 600,
+     "frame": 3
+    }
+   ],
+   "source": "sets/sniper-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    60,
+    83
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    26.0,
+    83.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/sniper-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    60,
+    83
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    640,
+    600,
+    420,
+    120,
+    260,
+    600
+   ],
+   "anchor": [
+    26.0,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/sniper-px/idle"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "cast",
+ "cast": {
+  "emitters": [
+   [
+    59,
+    23
+   ],
+   [
+    59,
+    23
+   ],
+   [
+    59,
+    23
+   ],
+   [
+    59,
+    22
+   ],
+   [
+    59,
+    22
+   ],
+   [
+    59,
+    22
+   ]
+  ],
+  "emittersGiven": [
+   2,
+   3
+  ],
+  "ramp": "steel",
+  "offsetsFromAnchor": [
+   [
+    33.5,
+    -59.5
+   ],
+   [
+    33.5,
+    -59.5
+   ],
+   [
+    33.5,
+    -59.5
+   ],
+   [
+    33.5,
+    -60.5
+   ],
+   [
+    33.5,
+    -60.5
+   ],
+   [
+    33.5,
+    -60.5
+   ]
+  ],
+  "note": "emitters: the staff tip cell per attack drawing, cells of the cropped attack cell as drawn (facing the manifest's facing); offsetsFromAnchor: its centre from the feet anchor"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/sniper-px"
+}

@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "skeleton_knight",
+ "size": [
+  64,
+  78
+ ],
+ "cells": 2570,
+ "colours": 48,
+ "palette": [
+  "#020202",
+  "#0a0a09",
+  "#0e0d0c",
+  "#151212",
+  "#1a1818",
+  "#251c1a",
+  "#282421",
+  "#332d28",
+  "#341f18",
+  "#3a171e",
+  "#3b3330",
+  "#442720",
+  "#453c35",
+  "#482a30",
+  "#4b4747",
+  "#542126",
+  "#573427",
+  "#585454",
+  "#594638",
+  "#61605f",
+  "#685543",
+  "#693a2d",
+  "#6b252c",
+  "#6f2119",
+  "#724a36",
+  "#73706e",
+  "#79604c",
+  "#7a2931",
+  "#848483",
+  "#866d52",
+  "#89342c",
+  "#905748",
+  "#919292",
+  "#94785e",
+  "#9a6755",
+  "#a38b6e",
+  "#a4a6a3",
+  "#a6201f",
+  "#aeaeac",
+  "#b8a081",
+  "#c1c3c3",
+  "#c8b094",
+  "#d4c0a2",
+  "#d6d6d3",
+  "#e2d3b6",
+  "#e5e4e4",
+  "#eadabd",
+  "#fff8e3"
+ ],
+ "feet": {
+  "middle": 21.5,
+  "row": 77
+ },
+ "anchor": [
+  35.5,
+  78
+ ],
+ "key": "green",
+ "howZoom": 12,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    0.2,
+    -0.0
+   ],
+   "equal": 2661,
+   "cells": 2661,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    0.5
+   ],
+   "flat": 16121,
+   "flatUnshifted": 16123,
+   "cells": 16128
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 0
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    2,
+    2,
+    2
+   ],
+   "specks": 26,
+   "bareCells": 15,
+   "lineCellsAdded": 17,
+   "closed": true,
+   "offset": [
+    -1,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 72,
+ "masterHeightRows": 77,
+ "solesBelowMasters": 1.04,
+ "warnings": [
+  "the redrawn body is 72 rows tall, its ruler's 77: it was asked to be exactly as tall; generate again"
+ ],
+ "source": {
+  "image": "art/inbox/skeleton_knight-redraw-take1-onkey.png",
+  "sha256": "5bc999628406dede718906d7b1c1e0187fc3a2a64455ce43e04258cae0c2717a"
+ },
+ "files": {
+  "sprite": "skeleton_knight.png",
+  "how": "skeleton_knight-how.png",
+  "review": "skeleton_knight-review.png",
+  "grounds": "skeleton_knight-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   62,
+   78
+  ],
+  "colours": 23,
+  "targetHeight": 78,
+  "heightAsked": 78,
+  "heightMade": 78,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  22.0,
+  78
+ ],
+ "anchorNote": "set by requests/skeleton_knight-anchor.py: midway between the front and the hind hooves (the reader takes the lowest one)"
+}

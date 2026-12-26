@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/naga-bend.py",
+ "kind": "pose",
+ "name": "naga-follow",
+ "masterAt": [
+  2,
+  0
+ ],
+ "anchor": [
+  36.0,
+  86
+ ],
+ "size": [
+  65,
+  86
+ ],
+ "cells": 2897,
+ "madeFrom": "the model's picture, leaning forward 5 at the head to 1 at row 62"
+}

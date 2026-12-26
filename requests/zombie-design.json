@@ -1,0 +1,34 @@
+{
+  "name": "zombie",
+  "subject": "a thin, hunched walking dead man with a bald forehead, long stringy hair and long bare arms, an original monster character, standing on the ground, full body",
+  "identity": "a thin, HUNCHED undead man with a VERY BIG head (one third of his whole height), a round back, long thin arms and thin bent legs; pale grey-olive skin with darker moss-grey shading, clearly paler on the forehead, the shoulder and the forearms; a high, round, BALD forehead; long, thin, stringy DARK GREY hair that grows only from the back of the head and falls behind his neck to the shoulder; two deep black eye sockets with one small ORANGE-RED eye in each; a short broken nose; a mouth that is WIDE open in a groan, dark red inside, with a few crooked pale teeth above and below; one ear; ribs that show under the skin of the chest and the belly; two or three small dull-red patches on the rear shoulder and on the chest; long bony arms with big knuckly hands, every finger long, thin and clearly separate from the next, with dark nails; a knotted reddish-brown ROPE as a belt; a ragged grey-brown cloth kilt with torn ends, longer at the back than at the front; bare thin legs with big round knees and big bare feet with separate toes; no shoes and no weapon; skin, hair, rope and cloth are painted in clearly different lightness, so that the arms, the ribs, the kilt and the legs can be told apart",
+  "pose": "exactly the pose of the attached image: standing on both feet, the feet apart and flat on the ground, the knees a little bent, the body turned three-quarters toward the left, the back round and the big head pushed forward to the left; his forward arm (the arm on the viewer's left) hangs down in front of him with the elbow a little bent, the empty hand hangs in front of his front knee with the fingers spread and pointing down, with empty space between the hand and the leg; his other arm (on the viewer's right) is bent, the elbow behind his back, and that empty hand hangs in front of his rear thigh with the fingers spread; the fingertips of the forward hand are the part of the figure that is farthest to the LEFT; the whole figure is clearly taller than it is wide (about five parts wide to eight parts tall), and the highest point of the picture is the top of the bald head",
+  "recap": "thin hunched undead man with a very big bald forehead, long stringy dark grey hair at the back of the head, two small orange-red eyes in deep black sockets, a wide open mouth with crooked teeth, pale grey-olive skin with visible ribs, long bony arms with long separate fingers, a reddish-brown rope belt, a ragged grey-brown kilt and bare feet, holding nothing",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#0000FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "zombie-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character in exactly this pose (enlarged, so it looks blocky)",
+    "copy": "pose, the way both arms hang and how far they reach, the round back, bald forehead, hair, black eye sockets with their orange-red eyes, open mouth with its teeth, skin colour, ribs, body proportions, hands with their long fingers, rope belt, ragged kilt, bare legs, bare feet and colours"
+  },
+  "opaque_parts": "the strands of hair, the fingers, the toes and the torn edges of the kilt",
+  "extra_bans": [
+    "shirt, trousers or shoes",
+    "full head of hair, hat or hood",
+    "closed mouth",
+    "blue, cyan or violet colour anywhere on the figure",
+    "weapon, knife, sword or club",
+    "claw trail, motion trail or slash effect",
+    "dust, stones or cracks at the feet",
+    "glow, sparkles or particles",
+    "dripping blood or open wounds with bones",
+    "third arm or extra hand",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

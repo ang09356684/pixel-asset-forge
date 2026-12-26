@@ -1,0 +1,387 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "archer",
+ "side": "player",
+ "facing": "right",
+ "bodyHeightRows": 80,
+ "master": {
+  "path": "sprites/archer/archer.png",
+  "size": [
+   53,
+   80
+  ],
+  "anchor": [
+   16.5,
+   80.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    95,
+    84
+   ],
+   "columns": 8,
+   "frames": 16,
+   "durationsMs": [
+    55,
+    55,
+    55,
+    55,
+    55,
+    55,
+    150,
+    45,
+    45,
+    45,
+    60,
+    70,
+    70,
+    70,
+    70,
+    70
+   ],
+   "anchor": [
+    20.5,
+    84.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 480,
+     "frame": 7
+    }
+   ],
+   "source": "sets/archer-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    67,
+    80
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    40,
+    70,
+    60,
+    120,
+    70,
+    60
+   ],
+   "anchor": [
+    30.5,
+    80.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/archer-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    57,
+    80
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250
+   ],
+   "anchor": [
+    20.5,
+    80.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/archer-px/idle"
+  }
+ },
+ "projectile": {
+  "image": "projectile.png",
+  "cell": [
+   40,
+   8
+  ],
+  "columns": 1,
+  "frames": 1,
+  "durationsMs": [
+   1000
+  ],
+  "loop": true,
+  "spawn": {
+   "action": "attack",
+   "event": "hit",
+   "fromFrame": 6,
+   "releaseFrame": 7,
+   "cellPos": [
+    44,
+    19
+   ],
+   "offsetFromAnchor": [
+    23.5,
+    -65.0
+   ]
+  },
+  "paintedFrames": [
+   5,
+   6
+  ],
+  "angledArrows": [
+   {
+    "frame": 1,
+    "degrees": 49.18,
+    "nock": [
+     48.0,
+     54.98
+    ],
+    "cleared": 41,
+    "at": [
+     46,
+     53
+    ],
+    "size": [
+     29,
+     34
+    ]
+   },
+   {
+    "frame": 2,
+    "degrees": 31.84,
+    "nock": [
+     52.0,
+     49.24
+    ],
+    "cleared": 46,
+    "at": [
+     50,
+     47
+    ],
+    "size": [
+     37,
+     25
+    ]
+   },
+   {
+    "frame": 3,
+    "degrees": 15.09,
+    "nock": [
+     50.0,
+     44.73
+    ],
+    "cleared": 54,
+    "at": [
+     49,
+     41
+    ],
+    "size": [
+     41,
+     16
+    ]
+   },
+   {
+    "frame": 4,
+    "degrees": 4.56,
+    "nock": [
+     55.0,
+     42.27
+    ],
+    "cleared": 64,
+    "at": [
+     54,
+     39
+    ],
+    "size": [
+     42,
+     10
+    ]
+   }
+  ],
+  "imagePoints": "right",
+  "trailColours": [
+   "#b69a70",
+   "#927652",
+   "#935b33"
+  ],
+  "colours": {
+   "O": "#19110a",
+   "a": "#935b33",
+   "b": "#74472d",
+   "d": "#50311f",
+   "f": "#b69a70",
+   "g": "#927652",
+   "e": "#684c3b",
+   "t": "#ecb485",
+   "h": "#d6a458",
+   "k": "#a17239"
+  },
+  "timedLength": 63,
+  "rotations": {
+   "image": "projectile-rot.png",
+   "cell": [
+    42,
+    27
+   ],
+   "columns": 5,
+   "frames": 13,
+   "degrees": [
+    -36,
+    -30,
+    -24,
+    -18,
+    -12,
+    -6,
+    0,
+    6,
+    12,
+    18,
+    24,
+    30,
+    36
+   ],
+   "tips": [
+    [
+     34.456,
+     0.794
+    ],
+    [
+     36.708,
+     1.75
+    ],
+    [
+     38.585,
+     1.703
+    ],
+    [
+     39.067,
+     1.655
+    ],
+    [
+     40.137,
+     2.604
+    ],
+    [
+     40.784,
+     2.552
+    ],
+    [
+     40.0,
+     3.5
+    ],
+    [
+     40.784,
+     7.629
+    ],
+    [
+     40.137,
+     11.713
+    ],
+    [
+     39.067,
+     15.706
+    ],
+    [
+     37.585,
+     19.566
+    ],
+    [
+     36.708,
+     22.25
+    ],
+    [
+     34.456,
+     25.718
+    ]
+   ],
+   "tails": [
+    [
+     2.095,
+     24.305
+    ],
+    [
+     2.067,
+     21.75
+    ],
+    [
+     2.043,
+     17.973
+    ],
+    [
+     1.024,
+     14.015
+    ],
+    [
+     1.011,
+     10.92
+    ],
+    [
+     1.003,
+     6.733
+    ],
+    [
+     0.0,
+     3.5
+    ],
+    [
+     1.003,
+     3.448
+    ],
+    [
+     1.011,
+     3.396
+    ],
+    [
+     1.024,
+     3.345
+    ],
+    [
+     1.043,
+     3.297
+    ],
+    [
+     2.067,
+     2.25
+    ],
+    [
+     2.095,
+     2.206
+    ]
+   ],
+   "note": "degrees: positive = tip down for the arrow pointing right; tips/tails in cell units from the cell's top-left; 0 degrees is projectile.png itself"
+  }
+ },
+ "attackStyle": "ranged",
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 133,
+   "byColour": {
+    "#3d2642": 71,
+    "#6e1e22": 62
+   }
+  },
+  "hurt": {
+   "cellsChanged": 2,
+   "byColour": {
+    "#6e1e22": 2
+   }
+  },
+  "idle": {
+   "cellsChanged": 15,
+   "byColour": {
+    "#6e1e22": 6,
+    "#3d2642": 9
+   }
+  }
+ },
+ "setRoot": "sets/archer-px"
+}

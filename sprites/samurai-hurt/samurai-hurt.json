@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "tools/lean_back.py",
+ "kind": "pose",
+ "name": "samurai-hurt",
+ "masterAt": [
+  1,
+  0
+ ],
+ "anchor": [
+  30.0,
+  83
+ ],
+ "size": [
+  54,
+  83
+ ],
+ "cells": 2374,
+ "madeFrom": "sprites/samurai/samurai.png by requests/samurai-lean.json"
+}

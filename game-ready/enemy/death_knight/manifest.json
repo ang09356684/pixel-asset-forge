@@ -1,0 +1,166 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "death_knight",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 84,
+ "master": {
+  "path": "sprites/death_knight/death_knight.png",
+  "size": [
+   58,
+   84
+  ],
+  "anchor": [
+   28.5,
+   84.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    83,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    100,
+    240,
+    90,
+    160,
+    90
+   ],
+   "anchor": [
+    53.5,
+    84.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 400,
+     "frame": 3
+    }
+   ],
+   "source": "sets/death_knight-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    58,
+    84
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    70,
+    150,
+    80,
+    80
+   ],
+   "anchor": [
+    28.5,
+    84.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/death_knight-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    58,
+    84
+   ],
+   "columns": 2,
+   "frames": 2,
+   "durationsMs": [
+    700,
+    650
+   ],
+   "anchor": [
+    28.5,
+    84.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/death_knight-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    60,
+    84
+   ],
+   "columns": 8,
+   "frames": 8,
+   "durationsMs": [
+    125,
+    125,
+    125,
+    167,
+    125,
+    125,
+    167,
+    167
+   ],
+   "anchor": [
+    28.5,
+    84.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/death_knight-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   25
+  ],
+  "reach": 53.5,
+  "bladeTips": {
+   "2": [
+    45,
+    8
+   ],
+   "3": [
+    0,
+    25
+   ],
+   "4": [
+    6,
+    43
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 40.5,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/death_knight-px"
+}

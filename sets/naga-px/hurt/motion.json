@@ -1,0 +1,125 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "naga_hurt",
+ "frames": {
+  "path": "frames/naga-hurt-final",
+  "sha256": "d5b5c51a040855aced2bc649bbae0c89556b106bf05c1a4df217df8b5ed33169"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  29,
+  11,
+  94,
+  99
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#000000",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 13,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0007,
+  0.29,
+  0.3536,
+  0.29,
+  0.0007
+ ],
+ "clipDrift": [
+  0.0,
+  0.2893,
+  0.3539,
+  0.2893,
+  0.0
+ ],
+ "warnings": [
+  "the drawings differ from the sprite on 19 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 35): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2881,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2883,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 3,
+   "cells": 2886,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2883,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 2881,
+   "videoFrame": 4
+  }
+ ],
+ "durationsMs": [
+  40,
+  70,
+  150,
+  80,
+  80
+ ],
+ "totalMs": 420,
+ "loopPolicy": "oneshot",
+ "events": [],
+ "frameSize": [
+  65,
+  88
+ ],
+ "anchor": [
+  35.0,
+  87.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1070,
+  909,
+  909,
+  1070,
+  0
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

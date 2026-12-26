@@ -1,0 +1,26 @@
+{
+  "name": "banshee",
+  "subject": "a ghostly banshee woman floating in the air, full body",
+  "identity": "a gaunt ghost woman with pale blue-grey skin, a thin face with dark sunken eyes and a small open mouth, very long wild wavy blue-black hair that flows back behind her; a tattered sleeveless gown of dark slate-blue and grey-violet cloth, fitted at the chest, its skirt torn into long ragged strips that hang down and taper into pointed wisps; thin bare arms with long bony clawed fingers; she has no visible feet: the ragged skirt strips end in points below her",
+  "pose": "floating upright a little above the ground, the body turned three-quarters toward the left, both arms hanging loosely at her sides with the clawed hands slightly open, the hair and the skirt strips hanging and drifting back a little",
+  "recap": "gaunt floating banshee ghost woman with pale blue-grey skin, long wild blue-black hair and a tattered dark slate-blue gown torn into ragged pointed strips",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "identity_ref": {
+    "path": "../refs/banshee-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky)",
+    "copy": "face, hair, body proportions, gown, colours and the ragged skirt strips"
+  },
+  "opaque_parts": "the hair, the ragged skirt strips and their pointed ends",
+  "extra_bans": [
+    "transparent or see-through body",
+    "glow, aura, mist or smoke around her",
+    "magic orb or particles",
+    "no pixelation, no blocky pixels, no blur",
+    "blood"
+  ]
+}

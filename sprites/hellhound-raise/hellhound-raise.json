@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/hellhound-bend.py",
+ "kind": "pose",
+ "name": "hellhound-raise",
+ "masterAt": [
+  -2,
+  -3
+ ],
+ "anchor": [
+  37.5,
+  69
+ ],
+ "size": [
+  76,
+  69
+ ],
+ "cells": 2790,
+ "madeFrom": "back 3 at the head to 1 at row 55; rows 55, 58, 61 left out (3 lower)"
+}

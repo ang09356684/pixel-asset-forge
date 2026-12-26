@@ -1,0 +1,162 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "shaman-release",
+ "size": [
+  66,
+  76
+ ],
+ "cells": 2298,
+ "colours": 45,
+ "palette": [
+  "#182628",
+  "#191413",
+  "#1a1412",
+  "#1e1816",
+  "#261c18",
+  "#2c2d2e",
+  "#2d484b",
+  "#2e1f18",
+  "#333638",
+  "#336664",
+  "#345c5a",
+  "#39251b",
+  "#3e3f44",
+  "#427874",
+  "#432a1e",
+  "#484c4d",
+  "#499492",
+  "#4c3220",
+  "#4d5a5e",
+  "#546961",
+  "#56b5b0",
+  "#593422",
+  "#5e7d70",
+  "#5f4029",
+  "#685542",
+  "#6c8779",
+  "#6e492e",
+  "#723c26",
+  "#796550",
+  "#82472e",
+  "#8a7356",
+  "#8e7f68",
+  "#905435",
+  "#987d57",
+  "#a18a70",
+  "#a35f3e",
+  "#ac9474",
+  "#b06e48",
+  "#b5a182",
+  "#bf7850",
+  "#c3ae88",
+  "#c67f57",
+  "#cfba8e",
+  "#decca4",
+  "#f0deb4"
+ ],
+ "feet": {
+  "middle": 64.5,
+  "row": 75
+ },
+ "anchor": [
+  43.0,
+  76
+ ],
+ "change": "he hurls a spell toward the left with a sharp thrust of the staff: his forward arm (the arm on the viewer's left, the one that holds the staff) is stretched out toward the left edge at the height of his chest; he holds the staff at the same point as now and it is tipped FORWARD, about forty degrees from upright, so that the gemstone points at an enemy on the left and is the foremost point of the whole picture, at the height of his mask, and the lower end of the staff points back down in front of his thigh; the whole staff is visible; his upper body leans a little forward into the thrust: his shoulders and his head, together with the horns, the mane and the fur mantle, move about two pixels to the LEFT; the staff keeps exactly its size, curve and design: one plain straight brown wooden shaft with a small fork at its top that holds one round teal gemstone, and three short feathers just below it, all one piece, exactly as long as it is now (about forty-nine pixels from its lower end to the tip, NOT longer); nothing is left in the place where the staff was held before; the horns, the fur mantle and the bone necklace keep exactly their shape and size; his legs, his loincloth and his boots stay exactly as they are now, in exactly the same place; no second staff, no cord, no chain, no shield, no cape, no third arm and no extra armour is added anywhere; he keeps facing left with the same ivory beast skull mask with the same small teal eyes, the same two curved horns and the same dark teal mane; there is no magic circle, no glow, no light, no flame, no smoke, no orb and no particles anywhere, also not on the gemstone, the eyes, the body paint or his hands; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  8,
+  0
+ ],
+ "lattice": {
+  "cell": 10.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 1861,
+  "cells": 2376,
+  "share": 0.7832
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1866,
+  "cellsTaken": 798,
+  "newCells": 289,
+  "cellsEmptied": 305,
+  "extraGroups": [
+   {
+    "cells": 13,
+    "emptied": 0,
+    "box": [
+     70,
+     49,
+     76,
+     53
+    ]
+   },
+   {
+    "cells": 15,
+    "emptied": 1,
+    "box": [
+     74,
+     67,
+     80,
+     72
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1867,
+ "masterCells": 2376,
+ "masterKeptShare": 0.7858,
+ "newColours": 1,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   26,
+   20,
+   18
+  ],
+  "specks": 3,
+  "bareCells": 6,
+  "lineCellsAdded": 7,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/shaman-release-take1-onkey.png",
+  "sha256": "0d618aaf0b3da3b9bdad55189c3337cbab832d529492d08127b619678af6d97e"
+ },
+ "files": {
+  "sprite": "shaman-release.png",
+  "review": "shaman-release-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "handFix": {
+  "script": "requests/shaman-fix_poses.py",
+  "what": "arm 6 columns and upper shaft 2 cells shorter, rear arm from the master; head leans 2 and chest 1 to the left"
+ }
+}

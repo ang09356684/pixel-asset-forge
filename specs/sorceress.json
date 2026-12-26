@@ -1,0 +1,179 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "sorceress",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "subject": "a young sorceress",
+ "poses": {
+  "cast": {
+   "take": 2,
+   "reader": "forge",
+   "emitter": [
+    67,
+    13
+   ]
+  },
+  "hurt-mid": {
+   "take": 2,
+   "request": "art/pixel/sorceress-ask-hurt",
+   "image": "art/inbox/sorceress-hurt-take2.jpg",
+   "read": "art/pixel/sorceress-hurt-t2",
+   "readName": "sorceress-hurt"
+  },
+  "hurt": {
+   "round": 2,
+   "take": 2
+  }
+ },
+ "clips": {
+  "idle": {
+   "file": "clips/sorceress-idle-t01-veo31lite.mp4",
+   "points": 10
+  },
+  "cast": {
+   "file": "clips/sorceress-cast-t01-veo31lite.mp4",
+   "reverse": true,
+   "job": "jobs/sorceress-px-cast2",
+   "points": 10,
+   "fix": {
+    "stance": "cast",
+    "stanceFrame": 191,
+    "pose": "master",
+    "poseFrame": 0,
+    "learn": "40-130",
+    "frames": [
+     170,
+     168,
+     165,
+     162,
+     159,
+     156,
+     153
+    ]
+   }
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "clip",
+   "clip": "idle",
+   "wrap": [
+    [
+     174,
+     191
+    ],
+    [
+     1,
+     20
+    ]
+   ],
+   "finish": {
+    "mode": "cycle",
+    "shortest": 24,
+    "longest": 34
+   }
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "restoreFace": {
+    "headBox": "12,0,52,34",
+    "faceBox": "26,20,42,31",
+    "minScore": 0.33
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "clip": "cast",
+     "frame": 156,
+     "ms": 70
+    },
+    {
+     "clip": "cast",
+     "frame": 162,
+     "ms": 70
+    },
+    {
+     "clip": "cast",
+     "frame": 168,
+     "ms": 80
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "clip": "cast",
+     "frame": 170,
+     "ms": 70,
+     "event": "hit",
+     "emitter": [
+      67,
+      13
+     ]
+    },
+    {
+     "clip": "cast",
+     "frame": 165,
+     "ms": 70
+    },
+    {
+     "clip": "cast",
+     "frame": 159,
+     "ms": 70
+    },
+    {
+     "clip": "cast",
+     "frame": 153,
+     "ms": 70
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "frames": [
+    {
+     "clip": "cast",
+     "frame": 0,
+     "ms": 40
+    },
+    {
+     "pose": "hurt-mid",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-mid",
+     "ms": 80
+    },
+    {
+     "clip": "cast",
+     "frame": 0,
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "extraArgs": [
+   "--emitter",
+   "4:68,15",
+   "--emitter",
+   "5:68,15"
+  ]
+ }
+}

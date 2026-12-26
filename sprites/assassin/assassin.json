@@ -1,0 +1,168 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "master",
+ "name": "assassin",
+ "size": [
+  62,
+  82
+ ],
+ "cells": 2151,
+ "colours": 48,
+ "palette": [
+  "#1e130f",
+  "#241d21",
+  "#282125",
+  "#2d2930",
+  "#2f2e33",
+  "#3b2a42",
+  "#3e393e",
+  "#432f2b",
+  "#454046",
+  "#474448",
+  "#545265",
+  "#564358",
+  "#595253",
+  "#5d5c6e",
+  "#5e376f",
+  "#604537",
+  "#643c78",
+  "#656578",
+  "#685e6b",
+  "#694b39",
+  "#785838",
+  "#797278",
+  "#7a4440",
+  "#7c419a",
+  "#82859b",
+  "#8356a7",
+  "#8a544a",
+  "#8a6c3f",
+  "#8b748c",
+  "#934daa",
+  "#979ab2",
+  "#9e6456",
+  "#a07b48",
+  "#a4aab6",
+  "#a98954",
+  "#ae7364",
+  "#b3b8c1",
+  "#b7924c",
+  "#c3806c",
+  "#c49f52",
+  "#cecfd2",
+  "#d79b80",
+  "#dab873",
+  "#e4e6e1",
+  "#e8b694",
+  "#eccc86",
+  "#f5f5ee",
+  "#fbd8b3"
+ ],
+ "feet": {
+  "middle": 17.0,
+  "row": 80
+ },
+ "anchor": [
+  30,
+  81
+ ],
+ "key": "green",
+ "howZoom": 11,
+ "read": {
+  "method": "redrawn beside its ruler",
+  "cellPx": [
+   13.0,
+   13.0
+  ],
+  "lattice": {
+   "cell": 13.0,
+   "offset": [
+    -0.0,
+    -0.0
+   ],
+   "equal": 2264,
+   "cells": 2264,
+   "share": 1.0
+  },
+  "ownLattice": {
+   "shift": [
+    0.0,
+    -0.5
+   ],
+   "flat": 16189,
+   "flatUnshifted": 16193,
+   "cells": 16384
+  },
+  "key": [
+   0,
+   255,
+   0
+  ],
+  "edge": {
+   "keyMixed": {
+    "removed": 0,
+    "darkened": 2
+   },
+   "keyTinted": 0,
+   "keyNear": 0,
+   "keyHoles": 0,
+   "keyInked": 0,
+   "keySpill": {
+    "removed": 0,
+    "recoloured": 0
+   },
+   "islandCells": 0
+  },
+  "outline": {
+   "line": [
+    30,
+    19,
+    15
+   ],
+   "specks": 15,
+   "bareCells": 89,
+   "lineCellsAdded": 104,
+   "closed": true,
+   "offset": [
+    1,
+    0
+   ],
+   "mode": "rule"
+  }
+ },
+ "rulerEqualShare": 1.0,
+ "heightRows": 79,
+ "masterHeightRows": 81,
+ "solesBelowMasters": -1.04,
+ "warnings": [],
+ "source": {
+  "image": "art/inbox/assassin-redraw-take1-onkey.png",
+  "sha256": "fba8a9f29edd5d1e31b6457ad7cb1f071f38201612e40cce4957d567c8724081"
+ },
+ "files": {
+  "sprite": "assassin.png",
+  "how": "assassin-how.png",
+  "review": "assassin-review.png",
+  "grounds": "assassin-grounds.png"
+ },
+ "note": "Redrawn beside its ruler, which was made from the approved design at the planned height: one pixel of this sprite is one pixel of the game. Look at the review picture and at the sprite's edge on every ground before anything is made from it.",
+ "ruler": {
+  "finish": "pixel",
+  "colors": 32,
+  "size": [
+   60,
+   81
+  ],
+  "colours": 22,
+  "targetHeight": 83,
+  "heightAsked": 83,
+  "heightMade": 81,
+  "lowered": []
+ },
+ "anchorFromFeet": [
+  17.5,
+  81
+ ],
+ "anchorNote": "pose-local: forge read only the rear foot; set by hand midway between the two boots (2026-12-24). Rebuilding the master overwrites this: set it again."
+}

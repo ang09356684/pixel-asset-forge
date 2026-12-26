@@ -1,0 +1,237 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "1.0.0"
+ },
+ "name": "rogue_attack",
+ "frames": {
+  "path": "frames/rogue-attack-final",
+  "sha256": "d0399ed7e218782bb6fd213753ef63e0ef0eabf683c3c369fd9dff2b73f85866"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  9,
+  9,
+  95,
+  97
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": null,
+ "closedOutline": false,
+ "bodyLock": null,
+ "walkView": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 5,
+  "gateOverridden": false
+ },
+ "drift": [
+  1.1161,
+  1.1133,
+  1.0961,
+  1.1133,
+  1.0961,
+  1.2038,
+  1.2626,
+  1.4375,
+  1.4249,
+  1.0774,
+  1.097,
+  1.0774,
+  0.0
+ ],
+ "clipDrift": [
+  1.1161,
+  1.1133,
+  1.0961,
+  1.1133,
+  1.0961,
+  1.2038,
+  1.2626,
+  1.4375,
+  1.4249,
+  1.0774,
+  1.097,
+  1.0774,
+  0.0
+ ],
+ "torn": [],
+ "paintedAgain": null,
+ "warnings": [
+  "the drawings differ from the sprite on 109 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 144): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2007,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1971,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1933,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1971,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 1933,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 0,
+   "cells": 2229,
+   "videoFrame": 5
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 1,
+   "edgeCellsMadeLine": 0,
+   "cells": 2233,
+   "videoFrame": 6
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2278,
+   "videoFrame": 7
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2235,
+   "videoFrame": 8
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2109,
+   "videoFrame": 9
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2075,
+   "videoFrame": 10
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2109,
+   "videoFrame": 11
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2144,
+   "videoFrame": 12
+  }
+ ],
+ "durationsMs": [
+  100,
+  120,
+  160,
+  70,
+  90,
+  60,
+  50,
+  90,
+  260,
+  110,
+  170,
+  60,
+  80
+ ],
+ "totalMs": 1420,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "custom:cast_start",
+   "atMs": 220
+  },
+  {
+   "name": "hit",
+   "atMs": 600
+  },
+  {
+   "name": "custom:yank",
+   "atMs": 1000
+  }
+ ],
+ "frameSize": [
+  86,
+  88
+ ],
+ "anchor": [
+  28.0,
+  87.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1227,
+  1204,
+  1204,
+  1204,
+  2374,
+  1766,
+  2763,
+  1363,
+  3249,
+  1521,
+  1521,
+  2764,
+  2858
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

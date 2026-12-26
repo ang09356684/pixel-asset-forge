@@ -1,0 +1,26 @@
+{
+  "name": "skeleton_soldier_2",
+  "subject": "a skeleton soldier, full body",
+  "identity": "a walking skeleton of bone-white and pale ivory bones with a bare grinning skull with dark empty eye sockets; a ragged dark red scarf wrapped around the neck with torn ends hanging behind; one dented dark-iron pauldron on the rear shoulder; a visible ribcage and spine; a cracked brown leather belt with a ragged dark red-brown cloth loincloth hanging in front; thin bone arms and legs with bony feet; he holds a short curved single-edged falchion of rusty dark-red steel with a small iron crossguard in his forward hand, and a round wooden shield with an iron rim and a central iron boss strapped to his rear forearm",
+  "pose": "ready stance: crouched a little with knees bent and feet apart, flat on the ground, the falchion held low in front of him in the forward hand with its tip pointing forward, the round shield held in front of his rear side at waist height",
+  "recap": "skeleton soldier with a bare grinning skull, a ragged dark red scarf, a dark-iron pauldron, a ragged loincloth, a short rusty falchion and a round wooden shield with an iron rim",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/skeleton_soldier_2-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky)",
+    "copy": "skull, bones, body proportions, scarf, armour, colours, the falchion and the round shield design"
+  },
+  "opaque_parts": "the scarf ends, the falchion and the shield",
+  "extra_bans": [
+    "second weapon",
+    "blood",
+    "motion trail or slash effect",
+    "magic glow, sparkles or particles",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

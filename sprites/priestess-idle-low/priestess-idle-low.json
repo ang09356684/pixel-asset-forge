@@ -1,0 +1,28 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/priestess-fix_poses.py",
+ "kind": "pose",
+ "name": "priestess-idle-low",
+ "masterAt": [
+  0,
+  -1
+ ],
+ "anchor": [
+  24.0,
+  82
+ ],
+ "size": [
+  63,
+  82
+ ],
+ "cells": 2876,
+ "ring": [
+  54,
+  13
+ ],
+ "anchorNote": "the master's: the middle of both boots",
+ "handFix": {
+  "script": "requests/priestess-fix_poses.py",
+  "what": "made from the master: the forge breath: one row of the lower legs out, the rest one cell lower"
+ }
+}

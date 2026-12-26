@@ -1,0 +1,167 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "boar-follow",
+ "size": [
+  71,
+  78
+ ],
+ "cells": 3414,
+ "colours": 49,
+ "palette": [
+  "#000000",
+  "#060303",
+  "#140c09",
+  "#1c110d",
+  "#271611",
+  "#311d16",
+  "#322b28",
+  "#3d1310",
+  "#402519",
+  "#463732",
+  "#4d2d1d",
+  "#501712",
+  "#514843",
+  "#5b3622",
+  "#5e6272",
+  "#611e15",
+  "#654f42",
+  "#663f29",
+  "#665958",
+  "#702218",
+  "#726050",
+  "#74462c",
+  "#786f6c",
+  "#804f33",
+  "#862b1e",
+  "#867872",
+  "#8c5939",
+  "#948a82",
+  "#9e6542",
+  "#9f3a2b",
+  "#a08264",
+  "#a49a94",
+  "#ad734c",
+  "#b04332",
+  "#b08f74",
+  "#b67c54",
+  "#b9a48c",
+  "#bfb4ac",
+  "#c4885e",
+  "#c85848",
+  "#cd9469",
+  "#d1c2ac",
+  "#dbd1c4",
+  "#dc2e12",
+  "#dca57a",
+  "#e4836b",
+  "#e6dcca",
+  "#eabe96",
+  "#f4a241"
+ ],
+ "feet": {
+  "middle": 43.0,
+  "row": 77
+ },
+ "anchor": [
+  48.0,
+  77
+ ],
+ "change": "his cleaver is stuck in someone who stands in front of him at the left, and he pulls it back toward himself like a man with a SAW, with BOTH HANDS on the grip: his forward arm (the arm on the viewer's left) is bent, its elbow close to his ribs, and its fist moves from where it is now only about 2 squares to the RIGHT and about 2 squares UP; his other arm (on the viewer's right) reaches ACROSS THE FRONT OF HIS BELLY, on the side toward the viewer, painted ON TOP of the belly: its elbow is bent and stays near his rear hip, the forearm with its dark-iron bracer goes from there to the LEFT, nearly level, and covers most of the skull buckle, and that fist moves from where it is now about 30 squares to the LEFT and about 3 squares UP, so that it holds the grip right behind the first fist and the two fists touch each other; the cleaver lies LEVEL, seen from the side with its whole blade, its saw teeth pointing down, and points straight to the left from the two fists, at the height of his belt; the upper corner of its front end stays exactly as far to the LEFT as it is now, but about 11 squares HIGHER; there is only ONE cleaver and he has only TWO arms and TWO hands: no arm and no hand is left hanging at his rear side; his whole head moves only about 1 square to the RIGHT and his teeth are clenched; the place beside his rear thigh where his other fist was before shows the ragged hide and the thigh behind it, and the place in front of his front knee where the cleaver was before is now empty background; the cleaver does not grow: from the crossguard to its front end it is exactly as long as it is now, about 21 squares, never longer; the cleaver keeps exactly its size, curve and design: a broad, nearly straight, dull grey-brown iron blade whose front end is cut off at a slant with one pale-steel edge, the upper corner farthest forward, a smooth upper edge, irregular saw teeth only along the lower edge, one orange-red rust spot, a small dark crossguard and a short brown grip, exactly as long as it is now (about twenty-two pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the cleaver was held before; the spiked pauldron stays only on his rear shoulder (on the viewer's right), the same size; the belt with its white skull buckle, the torn dark red cloth, the ragged hide, both legs and both bare feet stay exactly as they are now, in exactly the same place; the cleaver is NEVER lifted above his chest: in the whole attack it stays between his chest and his knees; no second weapon, no shield, no cape and no extra armour is added anywhere, and nothing is added on his front shoulder; he keeps facing left with the same boar head with the same red-pink nose disc, the same two white tusks, the same red eye and the same dark mane of bristles; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  1,
+  0
+ ],
+ "lattice": {
+  "cell": 11.0,
+  "offset": [
+   0.5,
+   -0.0
+  ],
+  "equal": 1934,
+  "cells": 3025,
+  "share": 0.6393
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1954,
+  "cellsTaken": 1916,
+  "newCells": 849,
+  "cellsEmptied": 469,
+  "extraGroups": [
+   {
+    "cells": 750,
+    "emptied": 280,
+    "box": [
+     40,
+     26,
+     85,
+     72
+    ]
+   },
+   {
+    "cells": 14,
+    "emptied": 0,
+    "box": [
+     45,
+     33,
+     50,
+     38
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1961,
+ "masterCells": 3025,
+ "masterKeptShare": 0.6483,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 3,
+  "bareCells": 12,
+  "lineCellsAdded": 12,
+  "closed": true,
+  "offset": [
+   1,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/boar-follow-take1-onkey.png",
+  "sha256": "f5d3e32a92f36da1bc2288ad1291b8df19e8f3424f11bd7d4fff3c9cb2e8c36b"
+ },
+ "files": {
+  "sprite": "boar-follow.png",
+  "review": "boar-follow-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "fixed": {
+  "tool": "requests/boar-fix_poses.py",
+  "from": "art/pixel/boar-follow-g1/boar-follow.png",
+  "cleaverFrom": "strike"
+ }
+}

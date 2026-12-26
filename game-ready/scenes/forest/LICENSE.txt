@@ -1,0 +1,7 @@
+Parallax Forest (the four PNGs here: DarkForest_*.png, renamed to their layer) by Macrune12
+Source: https://macrune12.itch.io/parallax-forest
+License: CC0 1.0 Universal (public domain dedication). Credit is appreciated but not required.
+Author's request on the page: "Even though it's CC0 licensed I would appreciate it if anyone inform me
+first when you want to use it for commercial use."
+Downloaded 2026-12-12 (itch.io name-your-own-price, $0). Files are the original 320x180 layers, unmodified.
+The game shows them at 2x (1 art pixel = 2 CSS px), layered Background < Middleground < Foreground < Shadow.

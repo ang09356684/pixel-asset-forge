@@ -1,0 +1,87 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "skeleton_soldier_2_idle",
+ "frames": {
+  "path": "frames/skeleton_soldier_2-idle-prog",
+  "sha256": "3c0d3d7fef7e4d3a4d5a928006b16f36425fa2b9e354fdd5153fb174837c88d1"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  1,
+  1,
+  55,
+  61
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": "#070605",
+ "closedOutline": true,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  0.0015,
+  0.0751
+ ],
+ "clipDrift": [
+  0.0,
+  0.0743
+ ],
+ "warnings": [],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 0,
+   "cells": 1347,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 2,
+   "edgeCellsMadeLine": 1,
+   "cells": 1337,
+   "videoFrame": 1
+  }
+ ],
+ "durationsMs": [
+  700,
+  650
+ ],
+ "totalMs": 1350,
+ "loopPolicy": "cycle",
+ "events": [],
+ "frameSize": [
+  54,
+  60
+ ],
+ "anchor": [
+  32.0,
+  59.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  1004,
+  1004
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

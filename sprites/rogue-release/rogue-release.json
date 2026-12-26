@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/rogue-fix_attack.py",
+ "kind": "pose",
+ "name": "rogue-release",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  27.0,
+  86
+ ],
+ "size": [
+  59,
+  86
+ ],
+ "cells": 2181,
+ "madeFrom": "read picture"
+}

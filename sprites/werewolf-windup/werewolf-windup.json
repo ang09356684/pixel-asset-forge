@@ -1,0 +1,164 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "werewolf-windup",
+ "size": [
+  70,
+  80
+ ],
+ "cells": 3002,
+ "colours": 51,
+ "palette": [
+  "#000000",
+  "#000100",
+  "#020202",
+  "#040404",
+  "#131314",
+  "#181719",
+  "#1c1918",
+  "#212123",
+  "#271c17",
+  "#2a2b2e",
+  "#303033",
+  "#39241c",
+  "#3e3e41",
+  "#42281d",
+  "#431919",
+  "#454548",
+  "#4a1b1c",
+  "#4a4a4c",
+  "#4e3022",
+  "#525254",
+  "#563525",
+  "#582421",
+  "#622422",
+  "#633c29",
+  "#676667",
+  "#6c6c6c",
+  "#6f442e",
+  "#762523",
+  "#767573",
+  "#775f4a",
+  "#7b4e34",
+  "#7e2724",
+  "#8a8887",
+  "#8c5c3e",
+  "#8c7053",
+  "#976543",
+  "#979491",
+  "#99463c",
+  "#a06e4b",
+  "#a28564",
+  "#a39e9a",
+  "#a49073",
+  "#ae7953",
+  "#b99b76",
+  "#bc8860",
+  "#cc9768",
+  "#ceb28b",
+  "#d0a375",
+  "#d5bc96",
+  "#ead2aa",
+  "#fab963"
+ ],
+ "feet": {
+  "middle": 58.5,
+  "row": 78
+ },
+ "anchor": [
+  59.0,
+  79
+ ],
+ "change": "he draws his claws back beside his head for a mighty blow: his upper body and his head lean BACK a very little toward the right; his forward arm (the arm on the viewer's left) is bent sharply: the elbow points forward to the left, as high as his lower jaw, and the forearm goes UP and back toward the right BEHIND his snout, so that the open hand is in the empty space above his snout, just to the left of his ears, and the palm is LEVEL with his ears; the four long claws are spread and hooked toward the left, and the highest claw is only a very little higher than the tips of his ears; the hand is beside his ears, NOT over the top of his head; nothing covers his eye, his ears, his nose or his jaws; the arm does not grow: from the shoulder to the tips of the claws it is only as long as the distance from the tips of his ears down to his belt buckle; his jaws are WIDE open in a roar with all the fangs and the red tongue showing; the place in front of his belt where the forward hand was before is now empty background; both hands stay empty, with four long curved pale claws on each; his other arm (on the viewer's right) with its plate bracer hangs at his side exactly where it is now; the bushy tail hangs DOWN behind him exactly where it is now and never reaches farther to the right; the crossed chest straps keep their design and move with the chest; the belt with its round buckle, the torn dark red cloth, both legs and both wolf feet stay exactly as they are now, in exactly the same place; no weapon, no third arm, no extra hand, no second tail and no armour is added anywhere; he keeps facing left with the same grey wolf head with the same black nose, the same amber eye, the same two pointed ears and the same shaggy dark mane; there is no claw trail, no slash, no blood splash, no dust, no glow and no particles anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  3,
+  0
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 2549,
+  "cells": 2922,
+  "share": 0.8723
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2554,
+  "cellsTaken": 636,
+  "newCells": 288,
+  "cellsEmptied": 211,
+  "extraGroups": [
+   {
+    "cells": 12,
+    "emptied": 0,
+    "box": [
+     30,
+     27,
+     35,
+     32
+    ]
+   },
+   {
+    "cells": 11,
+    "emptied": 0,
+    "box": [
+     37,
+     28,
+     43,
+     32
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2576,
+ "masterCells": 2922,
+ "masterKeptShare": 0.8816,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 5,
+  "bareCells": 6,
+  "lineCellsAdded": 8,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/werewolf-windup-take1-onkey.png",
+  "sha256": "d318e1cd44986ceb95c56cfaeb5a92402a0ad978a33a4fc4b350e2f125ad4eb4"
+ },
+ "files": {
+  "sprite": "werewolf-windup.png",
+  "review": "werewolf-windup-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

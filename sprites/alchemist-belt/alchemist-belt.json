@@ -1,0 +1,130 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "alchemist-belt",
+ "size": [
+  47,
+  82
+ ],
+ "cells": 2439,
+ "colours": 38,
+ "palette": [
+  "#140d09",
+  "#160e0b",
+  "#241714",
+  "#2c1f19",
+  "#3f251b",
+  "#433934",
+  "#46291d",
+  "#574b49",
+  "#5a3421",
+  "#64544e",
+  "#6c4128",
+  "#76351c",
+  "#766562",
+  "#7e4c2c",
+  "#8c5a36",
+  "#8e7a70",
+  "#98663b",
+  "#9fbeb8",
+  "#a0908a",
+  "#a2471d",
+  "#a97847",
+  "#b56b54",
+  "#b7a194",
+  "#b98e53",
+  "#b9cecc",
+  "#bfb3ae",
+  "#c27424",
+  "#c37b66",
+  "#c68d70",
+  "#c8b18f",
+  "#d0a156",
+  "#d9bd9d",
+  "#dfd6ca",
+  "#e2a881",
+  "#e3b664",
+  "#ebd1a8",
+  "#f7f9f3",
+  "#f9ddb4"
+ ],
+ "feet": {
+  "middle": 25.5,
+  "row": 80
+ },
+ "anchor": [
+  26.0,
+  81
+ ],
+ "change": "he reaches for the next flask at his belt: his forward arm (the arm on the viewer's right) is lowered and bent at the elbow, close to his body, and its gloved hand is closed at the top of the small brown leather pouch at his front hip (the pouch on the viewer's right, just below the belt), as if he takes something out of it; the hand is in front of the pouch and nothing sticks out of the hand; there is NO flask anywhere in the picture: the place in front of him where the raised arm, the glass, the cork and the yellow-green liquid were is completely empty and transparent, and no yellow-green is left anywhere; his head, face, eyes, hair and goggles stay exactly as they are now, in exactly the same place; his rear arm (the arm on the viewer's left) stays bent with its hand on his hip, exactly as it is now; the belt, the satchel, the amber bottle, the coat below the belt with its cream inside and its gold border, the trousers and the boots keep their design, their size, their colours and their place; no second flask, no weapon, no third arm, no hat and no extra bag is added anywhere; he keeps facing right with the same fair face with the same two dark-grey eyes, the same tousled white-grey hair and the same brass goggles pushed up on his hair; there is no glow, no light, no steam, no smoke, no bubble, drop or splash outside the glass, no magic circle, no orb, no motion lines and no particles anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  0,
+  0
+ ],
+ "lattice": {
+  "cell": 22.0,
+  "offset": [
+   0.0,
+   0.0
+  ],
+  "equal": 2326,
+  "cells": 2639,
+  "share": 0.8814
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2328,
+  "cellsTaken": 379,
+  "newCells": 68,
+  "cellsEmptied": 268,
+  "extraGroups": []
+ },
+ "masterCellsKept": 2328,
+ "masterCells": 2639,
+ "masterKeptShare": 0.8822,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   22,
+   14,
+   11
+  ],
+  "specks": 0,
+  "bareCells": 0,
+  "lineCellsAdded": 0,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/alchemist-belt-take1-onkey.png",
+  "sha256": "5f1cd38e03cf8e8bf48320cba4288010b04d854731af4b67b2e84c23daaa2626"
+ },
+ "files": {
+  "sprite": "alchemist-belt.png",
+  "review": "alchemist-belt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

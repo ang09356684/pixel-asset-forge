@@ -1,0 +1,29 @@
+{
+  "name": "undead_knight",
+  "subject": "an undead knight riding a black war horse, the rider and the whole horse, full body",
+  "identity": "the rider is a skeleton knight: a bare bone-white skull face with dark empty eye sockets and bare teeth, under a crown of short jagged dark-iron spikes; heavy dark-iron plate armour with worn pale steel edges, one big spiked pauldron on the shoulder nearer to the viewer, plate gauntlets, plate leg armour with a round knee guard, his boot in the stirrup; a torn dark plum-purple cape hanging from his shoulders behind him; the horse is a stocky coal-black war horse with a short body, a thick arched neck held upright, a short black mane, a dark-iron bridle with a small brow plate, violet eyes, a broad dark chest strap (peytral) with a pale metal rim, a row of dull violet runes and one small skull medallion at the front, a short ragged dark cloth hanging under the saddle, pale-grey leg armour on its lower legs and dark hooves, a black tail hanging straight down; the weapon is one straight double-edged sword with a plain dark steel blade with pale steel edges, a short spiked dark-iron crossguard and a dark grip",
+  "pose": "the horse stands still and square with all four hooves flat on the ground, its head up and looking left, its legs straight under its body; the rider sits upright in the saddle; his sword hand (the arm on the viewer's left, reaching forward over the horse's neck) is held in front of his chest at the height of the horse's ears and holds the sword upright, the blade rising almost straight up in the empty gap between the horse's ears and his skull, not covering his face, with the tip of the blade a little LOWER than the top of his crown; the blade is about as long as the distance from his waist to his eyes; his other hand (on the viewer's right) holds the reins low at the front of the saddle; the cape and the tail hang down close to the horse's back and hind legs and do not stream out; the whole group is compact and clearly TALLER than it is wide (about four fifths as wide as it is tall), and the highest point of the picture is the top of the crown",
+  "recap": "skeleton knight with a bare skull face, a spiked dark-iron crown, dark plate armour with one spiked pauldron and a torn plum-purple cape, holding one straight sword upright, sitting on a coal-black armoured war horse with violet eyes and a chest strap with violet runes",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/undead_knight-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact rider and horse (enlarged, so it looks blocky; its sword is not drawn there)",
+    "copy": "skull face, crown, armour, cape, horse, bridle, chest strap, colours and the proportions of rider and horse"
+  },
+  "opaque_parts": "the crown spikes, the sword, the torn cape edges, the mane and the tail",
+  "extra_bans": [
+    "purple light, flames, mist or sparks at the hooves or anywhere",
+    "glow or aura, also not on the blade or the eyes",
+    "motion trail or slash effect",
+    "second weapon, shield or lance",
+    "rearing, trotting or galloping horse",
+    "ground, grass or base under the hooves",
+    "blood",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/tide_captain-fix_attack.py",
+ "kind": "pose",
+ "name": "tide_captain-follow",
+ "masterAt": [
+  21,
+  0
+ ],
+ "anchor": [
+  48.0,
+  71
+ ],
+ "size": [
+  63,
+  72
+ ],
+ "cells": 1794,
+ "madeFrom": "read picture take 1, the upper body 2 columns forward from the sash up"
+}

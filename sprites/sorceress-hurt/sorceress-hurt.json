@@ -1,0 +1,144 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "sorceress-hurt",
+ "size": [
+  67,
+  83
+ ],
+ "cells": 3128,
+ "colours": 53,
+ "palette": [
+  "#0e0807",
+  "#1c1417",
+  "#241a1d",
+  "#302024",
+  "#382b39",
+  "#432c4f",
+  "#452e2a",
+  "#4c286b",
+  "#4d3a4a",
+  "#57342e",
+  "#5a3386",
+  "#5a4659",
+  "#6236a2",
+  "#654276",
+  "#684137",
+  "#6e41bd",
+  "#6f4b7b",
+  "#744d43",
+  "#746b3b",
+  "#805b4e",
+  "#845493",
+  "#936c9a",
+  "#94552e",
+  "#9c54d0",
+  "#a3879a",
+  "#a4745e",
+  "#a83252",
+  "#a9527c",
+  "#b17037",
+  "#b7886e",
+  "#b94846",
+  "#c1a4ae",
+  "#c66296",
+  "#c6967f",
+  "#cb8e49",
+  "#d678e3",
+  "#df667e",
+  "#df7d72",
+  "#dfb499",
+  "#e0a554",
+  "#e17e73",
+  "#e18276",
+  "#e1877b",
+  "#e1887a",
+  "#e4d5d2",
+  "#e697db",
+  "#e8c2a4",
+  "#ef92a2",
+  "#f1c364",
+  "#f8b6bd",
+  "#fddc84",
+  "#fee6fe",
+  "#fee8ce"
+ ],
+ "feet": {
+  "middle": 36.5,
+  "row": 81
+ },
+ "anchor": [
+  37.0,
+  82
+ ],
+ "change": "she is knocked back by a hit coming from the right (the side she faces): her whole upper body, head and hat tilt back toward the left edge of the picture (the shoulders move about three pixels to the left), her head tips back so her face points up, her eyes are squeezed shut and her mouth is open in a cry; her long hair flies out behind her; her free rear arm (on the viewer's left) flies out a little behind her; her knees bend a little; the golden staff stays in her forward hand (the hand on the viewer's right), upright and exactly as long, leaning back a little with her; her feet stay exactly where they are; nothing else changes",
+ "masterAt": [
+  2,
+  -3
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 1502,
+  "cells": 3132,
+  "share": 0.4796
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it",
+  "pictureEqual": 1539,
+  "cellsTaken": 1608,
+  "newCells": 257,
+  "cellsEmptied": 264
+ },
+ "masterCellsKept": 1782,
+ "masterCells": 3132,
+ "masterKeptShare": 0.569,
+ "newColours": 6,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   14,
+   8,
+   7
+  ],
+  "specks": 5,
+  "bareCells": 11,
+  "lineCellsAdded": 8,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/sorceress-hurt-r2-take2.jpg",
+  "sha256": "d7dc95da3eee812966849007dc6418fb2aa81b61ef606d1f35bc9e9dfcb31f7d"
+ },
+ "files": {
+  "sprite": "sorceress-hurt.png",
+  "review": "sorceress-hurt-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "schema": "math-grid.pixel-sprite.v2",
+ "slug": "rock_troll",
+ "side": "enemy",
+ "facing": "left",
+ "bodyHeightRows": 84,
+ "master": {
+  "path": "sprites/rock_troll/rock_troll.png",
+  "size": [
+   64,
+   84
+  ],
+  "anchor": [
+   33.0,
+   84.0
+  ]
+ },
+ "actions": {
+  "attack": {
+   "image": "attack.png",
+   "cell": [
+    84,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    60,
+    130,
+    290,
+    110,
+    170,
+    90
+   ],
+   "anchor": [
+    51.0,
+    84.0
+   ],
+   "loop": false,
+   "events": [
+    {
+     "name": "hit",
+     "atMs": 480,
+     "frame": 3
+    }
+   ],
+   "source": "sets/rock_troll-px/attack"
+  },
+  "hurt": {
+   "image": "hurt.png",
+   "cell": [
+    64,
+    84
+   ],
+   "columns": 5,
+   "frames": 5,
+   "durationsMs": [
+    40,
+    80,
+    160,
+    80,
+    80
+   ],
+   "anchor": [
+    33.0,
+    84.0
+   ],
+   "loop": false,
+   "events": [],
+   "source": "sets/rock_troll-px/hurt"
+  },
+  "idle": {
+   "image": "idle.png",
+   "cell": [
+    64,
+    84
+   ],
+   "columns": 6,
+   "frames": 6,
+   "durationsMs": [
+    860,
+    760,
+    400,
+    120,
+    240,
+    760
+   ],
+   "anchor": [
+    33.0,
+    84.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/rock_troll-px/idle"
+  },
+  "move": {
+   "image": "move.png",
+   "cell": [
+    84,
+    83
+   ],
+   "columns": 8,
+   "frames": 12,
+   "durationsMs": [
+    150,
+    150,
+    150,
+    100,
+    120,
+    115,
+    125,
+    125,
+    125,
+    105,
+    130,
+    125
+   ],
+   "anchor": [
+    48.0,
+    83.0
+   ],
+   "loop": true,
+   "events": [],
+   "source": "sets/rock_troll-px/walk"
+  }
+ },
+ "projectile": null,
+ "attackStyle": "melee",
+ "melee": {
+  "hitFrame": 3,
+  "tip": [
+   0,
+   45
+  ],
+  "reach": 51.0,
+  "bladeTips": {
+   "1": [
+    14,
+    31
+   ],
+   "2": [
+    16,
+    16
+   ],
+   "3": [
+    1,
+    43
+   ],
+   "4": [
+    11,
+    31
+   ]
+  }
+ },
+ "walk": {
+  "cellsPerCycle": 61.0,
+  "note": "how far the feet travel on the ground in one cycle of the move action (1x cells)"
+ },
+ "cleaning": {
+  "attack": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "hurt": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "idle": {
+   "cellsChanged": 0,
+   "byColour": {}
+  },
+  "move": {
+   "cellsChanged": 0,
+   "byColour": {}
+  }
+ },
+ "setRoot": "sets/rock_troll-px"
+}

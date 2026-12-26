@@ -1,0 +1,166 @@
+{
+ "schema": "video2dsprite.pixel_motion.v1",
+ "tool": {
+  "name": "pixel_motion",
+  "version": "0.7.0"
+ },
+ "name": "martial_artist_attack",
+ "frames": {
+  "path": "frames/martial_artist-attack-final",
+  "sha256": "3cb707ba91eab5bf83ebc79ac0fbf69bbb8b77cae472c446c7f3512b46882a66"
+ },
+ "picked": {
+  "mode": "named"
+ },
+ "videoFrames": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "flipped": false,
+ "trimmedTo": [
+  3,
+  5,
+  84,
+  90
+ ],
+ "headRows": null,
+ "headBox": null,
+ "line": null,
+ "closedOutline": false,
+ "bodyLock": null,
+ "keyResidue": {
+  "ownColoursOnly": true,
+  "leaningColours": 0,
+  "gateOverridden": false
+ },
+ "drift": [
+  1.1029,
+  1.3559,
+  1.5923,
+  1.091,
+  1.2011,
+  1.3776,
+  1.3818,
+  0.0021
+ ],
+ "clipDrift": [
+  1.1029,
+  1.3559,
+  1.5923,
+  1.091,
+  1.2011,
+  1.3776,
+  1.3818,
+  0.0
+ ],
+ "warnings": [
+  "the drawings differ from the sprite on 114 percent of its cells on average, after the locks (lost, added or visibly recoloured; up to 159): the clip redrew the figure; breath keeps every cell, or make a new take"
+ ],
+ "clean": [
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2219,
+   "videoFrame": 0
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2513,
+   "videoFrame": 1
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2367,
+   "videoFrame": 2
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2252,
+   "videoFrame": 3
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2369,
+   "videoFrame": 4
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2413,
+   "videoFrame": 5
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 0,
+   "edgeCellsMadeLine": 0,
+   "cells": 2367,
+   "videoFrame": 6
+  },
+  {
+   "islandCellsRemoved": 0,
+   "holesFilled": 5,
+   "edgeCellsMadeLine": 0,
+   "cells": 2357,
+   "videoFrame": 7
+  }
+ ],
+ "durationsMs": [
+  140,
+  110,
+  100,
+  80,
+  40,
+  140,
+  140,
+  180
+ ],
+ "totalMs": 930,
+ "loopPolicy": "oneshot",
+ "events": [
+  {
+   "name": "hit",
+   "atMs": 470
+  }
+ ],
+ "frameSize": [
+  81,
+  85
+ ],
+ "anchor": [
+  27.5,
+  84.0
+ ],
+ "strip": "strip.png",
+ "differenceToNext": [
+  2855,
+  3232,
+  3546,
+  2429,
+  2601,
+  1495,
+  3431,
+  2838
+ ],
+ "package": {
+  "path": "package",
+  "manifest": "package/animation.json",
+  "qa": "needs-visual-review",
+  "residueOverridden": false
+ }
+}

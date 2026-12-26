@@ -1,0 +1,247 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "werewolf",
+ "side": "enemy",
+ "facing": "left",
+ "type": "melee",
+ "walks": true,
+ "key": "green",
+ "promptLog": "requests/werewolf-index-pending.json",
+ "subject": "big muscular grey wolf-man on two legs with a shaggy dark mane, tall pointed ears, an amber eye, crossed leather straps over the chest, two bracers, a belt with a round iron buckle, a long torn dark red cloth in front and a bushy dark tail hanging down behind him, with two empty clawed hands",
+ "design": {
+  "spec": "requests/werewolf-design.json",
+  "ref": "requests/werewolf-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 80,
+  "beside": "sprites/banshee/banshee.png",
+  "rulerColors": 32,
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same grey wolf head with the same black nose, the same amber eye, the same two pointed ears and the same shaggy dark mane",
+  "weapon": null,
+  "unarmed": "狼人空手，用前面那隻爪子抓、同時張口咬；爪光和咬痕由遊戲用程式畫",
+  "keep": [
+   "both hands stay empty, with four long curved pale claws on each",
+   "his other arm (on the viewer's right) with its plate bracer hangs at his side exactly where it is now",
+   "the bushy tail hangs DOWN behind him exactly where it is now and never reaches farther to the right",
+   "the crossed chest straps keep their design and move with the chest",
+   "the belt with its round buckle, the torn dark red cloth, both legs and both wolf feet stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no weapon, no third arm, no extra hand, no second tail and no armour is added anywhere",
+  "noEffects": "there is no claw trail, no slash, no blood splash, no dust, no glow and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：舉爪",
+   "room": "9,9,7,3",
+   "tip": [
+    1,
+    22
+   ],
+   "motion": "he lifts his claws against someone in front of him: his forward arm (the arm on the viewer's left) is RAISED with the elbow bent and pointing down, so that the open hand is in the empty space to the left of his nose, as high as his eye, far ABOVE his belt, with the four claws spread and pointing up and no claw higher than the tips of his ears; there is a small empty gap between the hand and his black nose; the hand and the arm do not cover his face; the arm does not grow: from the shoulder to the tips of the claws it is only as long as the distance from the tips of his ears down to his belt buckle; his jaws open a little wider; the place in front of his belt where the forward hand was before is now empty background",
+   "take": 1
+  },
+  "windup": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：蓄力",
+   "room": "8,12,8,3",
+   "tip": [
+    6,
+    13
+   ],
+   "motion": "he draws his claws back beside his head for a mighty blow: his upper body and his head lean BACK a very little toward the right; his forward arm (the arm on the viewer's left) is bent sharply: the elbow points forward to the left, as high as his lower jaw, and the forearm goes UP and back toward the right BEHIND his snout, so that the open hand is in the empty space above his snout, just to the left of his ears, and the palm is LEVEL with his ears; the four long claws are spread and hooked toward the left, and the highest claw is only a very little higher than the tips of his ears; the hand is beside his ears, NOT over the top of his head; nothing covers his eye, his ears, his nose or his jaws; the arm does not grow: from the shoulder to the tips of the claws it is only as long as the distance from the tips of his ears down to his belt buckle; his jaws are WIDE open in a roar with all the fangs and the red tongue showing; the place in front of his belt where the forward hand was before is now empty background",
+   "take": 1
+  },
+  "strike": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：命中＝hit",
+   "room": "24,7,7,3",
+   "tip": [
+    1,
+    30
+   ],
+   "motion": "he pounces on someone who stands in front of him at the left, with his claws and his JAWS at the same time: his upper body leans FORWARD toward the left and his head is thrust forward, so that his black nose is a little farther to the left than the toes of his front foot, with the jaws WIDE open to bite, all the fangs showing; his forward arm (the arm on the viewer's left) is stretched out LEVEL toward the left at the height of the place where the two chest straps cross, BELOW the open jaws, with a clear empty gap between the lower jaw and the arm; the whole open hand is BELOW his lower jaw and ABOVE his belt buckle: the highest claw is lower than his lower jaw and the lowest claw is higher than his belt; the open hand presses forward with the four claws spread and hooked; the claws are the part of the picture that is farthest to the LEFT, about as far in front of his nose as his head is long from the nose to the ears; the arm does not grow: from the shoulder to the tips of the claws it is only as long as the distance from the tips of his ears down to his belt buckle; the place in front of his belt where the forward hand was before is now empty background",
+   "take": 1
+  },
+  "follow": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "攻擊：收勢",
+   "room": "15,7,7,3",
+   "tip": [
+    1,
+    54
+   ],
+   "motion": "he has just torn downward with his claws: his upper body and his head lean FORWARD a little toward the left; his forward arm (the arm on the viewer's left) is stretched forward and DOWN toward the lower left, so that the hand is in the empty space to the left of his front knee, clearly lower than his belt, with the four claws half closed and pointing down; the lowest claw is as high as his front knee, never lower, and the hand is to the left of the toes of his front foot by about the length of the hand with its claws; the arm does not grow: from the shoulder to the tips of the claws it is only as long as the distance from the tips of his ears down to his belt buckle; his jaws are CLOSED on his bared fangs in a snarl",
+   "take": 1
+  },
+  "hurt-light": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "none",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "clips": {
+  "walk": {
+   "file": "clips/werewolf-walk-t01-veo31lite.mp4",
+   "stripGroundLine": true,
+   "measure": true,
+   "points": 10,
+   "request": {
+    "extra": "He walks in place toward the LEFT with heavy, prowling, SHORT steps at an even pace: when a foot is set down in front, its heel lands right beside the toes of the other foot, so that there is no gap between the two feet and they are clearly closer together than in the first frame; the feet are never as far apart as in the first frame while he walks. Both legs and both feet keep exactly the grey fur colours of the first frame for the whole clip: the leg that passes behind the other one never turns darker, brown or black; he keeps exactly the same three-quarter view facing left as in the first frame for the whole clip and never turns toward the camera or away. The torn dark red cloth, the brown leather straps and the bracers keep exactly the colours of the first frame for the whole clip. His two thick wolf legs step in turn: the front leg and the back leg swing forward and back one after the other, the knees bend, and one foot is always flat on the ground line; the rear foot never kicks up behind him. He does not run, never goes down on four legs and does not lean farther forward than in the first frame. Both arms keep the pose of the first frame and swing only a little: the forward hand (on the viewer's left) never reaches farther forward than in the first frame and the other hand stays beside his rear thigh; both hands stay empty with long pale claws. The wolf head keeps its shape and stays level, the jaws a little open. The bushy tail hangs DOWN close to the rear leg and sways only a very little; it is never lifted, never streams out behind him and never reaches farther to the right than in the first frame. The torn dark red cloth sways a little. No dust, no stones, no shadow, no ground line and no effects appear."
+   }
+  },
+  "walk-body": {
+   "file": "clips/werewolf-walk-t01-veo31lite.mp4",
+   "job": "jobs/werewolf-px-walk",
+   "frames": "frames/werewolf-walk-ground"
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    640,
+    600,
+    460,
+    120,
+    130,
+    620
+   ],
+   "eyes": "23,11:24,11:23,12",
+   "lid": "#454548"
+  },
+  "walk": {
+   "kind": "clip",
+   "clip": "walk-body",
+   "loop": "cycle",
+   "pick": [
+    86,
+    88,
+    90,
+    92,
+    94,
+    110,
+    113,
+    115,
+    117,
+    120
+   ],
+   "ms": [
+    89,
+    89,
+    91,
+    96,
+    91,
+    99,
+    79,
+    69,
+    108,
+    89
+   ]
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,24,12,4"
+   },
+   "jumpOk": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 80
+    },
+    {
+     "pose": "windup",
+     "ms": 170
+    },
+    {
+     "pose": "strike",
+     "ms": 90,
+     "event": "hit"
+    },
+    {
+     "pose": "follow",
+     "ms": 130
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "36,24,12,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "melee",
+  "extraArgs": [
+   "--key",
+   "#00ff00",
+   "--walk-stride",
+   "46"
+  ]
+ }
+}

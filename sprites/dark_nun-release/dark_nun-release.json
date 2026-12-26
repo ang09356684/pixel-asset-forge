@@ -1,0 +1,157 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dark_nun-release",
+ "size": [
+  73,
+  76
+ ],
+ "cells": 2149,
+ "colours": 50,
+ "palette": [
+  "#0f0b0e",
+  "#141115",
+  "#211c25",
+  "#291216",
+  "#332c39",
+  "#381018",
+  "#392a22",
+  "#463e50",
+  "#4a414f",
+  "#4e3227",
+  "#521a22",
+  "#52495f",
+  "#5a3a2b",
+  "#625771",
+  "#661c25",
+  "#663b2d",
+  "#6b452e",
+  "#6f6471",
+  "#724e34",
+  "#736682",
+  "#754448",
+  "#7d5944",
+  "#805537",
+  "#82747f",
+  "#82768f",
+  "#895e3c",
+  "#948792",
+  "#96663c",
+  "#995b55",
+  "#9a7853",
+  "#9c2430",
+  "#9f949e",
+  "#a57543",
+  "#aa7772",
+  "#ada2aa",
+  "#b2824c",
+  "#b9b3b4",
+  "#bb8f5c",
+  "#be8a80",
+  "#ca9992",
+  "#cac2c3",
+  "#cca162",
+  "#d9ac60",
+  "#dcd6d5",
+  "#e1b0a4",
+  "#ebc574",
+  "#f0d0b8",
+  "#fae4d3",
+  "#fbde88",
+  "#fcfafa"
+ ],
+ "feet": {
+  "middle": 47.0,
+  "row": 75
+ },
+ "anchor": [
+  47.5,
+  76
+ ],
+ "change": "she hurls a spell toward the left with a sharp thrust of the cross: her forward arm (the arm on the viewer's left, the one that holds the cross) is stretched out straight toward the left edge at the height of her shoulder, so that her fist is about four pixels further to the LEFT and about nine pixels higher than now, with the wide sleeve swinging back under her forearm; she holds the handle at the same point as now, and the cross is tipped far FORWARD and points at an enemy on the left, almost LEVEL, only about twenty degrees above level, so that the top of the cross is about sixteen pixels further to the LEFT than her fist and at the height of her collar, the foremost point of the whole picture; the lower end of the handle runs back along her forearm; the whole cross is visible from its top to the lower end of its handle; her upper body leans a little forward into the thrust: her shoulders and her head, together with the veil and the halo, move about two pixels to the LEFT, with exactly the same face, the same open dark-red eyes and the same halo; her rear arm (on the viewer's right) swings back a little but not further to the right than the veil; the cross keeps exactly its size, curve and design: one plain solid gold Latin cross on one long thin straight gold handle, all one piece, exactly as long as it is now (about twenty-five pixels from the lower end of its handle to the tip, NOT longer); nothing is left in the place where the cross was held before; the gold halo is solid metal and keeps exactly its shape, its size and its spikes, fixed to the back of her veil; her habit from the belt down to the hem stays exactly as it is now, in exactly the same place, with the hem flat on the ground; no second cross, no chain, no book, no third arm and no extra armour is added anywhere; she keeps facing left with the same pale face, the same silver-white fringe, the same black veil and the same gold spiked halo; there is no magic circle, no glow, no light, no flame, no smoke, no orb and no particles anywhere, also not on the cross, the halo or her hands; her feet stay where they are; nothing else changes",
+ "masterAt": [
+  19,
+  0
+ ],
+ "lattice": {
+  "cell": 21.975,
+  "offset": [
+   1.02,
+   0.82
+  ],
+  "equal": 1758,
+  "cells": 2091,
+  "share": 0.8407
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 1763,
+  "cellsTaken": 526,
+  "newCells": 209,
+  "cellsEmptied": 145,
+  "extraGroups": [
+   {
+    "cells": 97,
+    "emptied": 0,
+    "box": [
+     57,
+     47,
+     68,
+     63
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 1774,
+ "masterCells": 2091,
+ "masterKeptShare": 0.8484,
+ "newColours": 0,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   15,
+   11,
+   14
+  ],
+  "specks": 2,
+  "bareCells": 5,
+  "lineCellsAdded": 5,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dark_nun-release-take1-onkey.png",
+  "sha256": "7505462c04c8b5e20bf00003caf4d7ca78ec9af4415bf62d425c9173f277fee1"
+ },
+ "files": {
+  "sprite": "dark_nun-release.png",
+  "review": "dark_nun-release-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ },
+ "handFix": {
+  "script": "requests/dark_nun-fix_poses.py",
+  "what": "cross 27 -> 24 cells; head and upper body lean 2 cells to the left"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dark_lord-follow",
+ "size": [
+  83,
+  75
+ ],
+ "cells": 2581,
+ "colours": 46,
+ "palette": [
+  "#000000",
+  "#000100",
+  "#0a0a0a",
+  "#0e0e0d",
+  "#1a100f",
+  "#1c1616",
+  "#221a1a",
+  "#261010",
+  "#291f1f",
+  "#2b2727",
+  "#352e2d",
+  "#382721",
+  "#3a1515",
+  "#3d393c",
+  "#42312c",
+  "#451716",
+  "#4c3732",
+  "#4e423e",
+  "#504b4b",
+  "#595453",
+  "#5c2623",
+  "#5f3e34",
+  "#63605e",
+  "#641a18",
+  "#664d46",
+  "#6e6965",
+  "#725b56",
+  "#741f1d",
+  "#7a746f",
+  "#7d201e",
+  "#805242",
+  "#807b76",
+  "#8c6556",
+  "#8f8a85",
+  "#966c5a",
+  "#9e8682",
+  "#a09691",
+  "#a67664",
+  "#a9a29c",
+  "#ae9182",
+  "#b8aea8",
+  "#c0a28c",
+  "#c8c0b9",
+  "#d4d0cb",
+  "#e0dcd6",
+  "#e43c2c"
+ ],
+ "feet": {
+  "middle": 51.5,
+  "row": 74
+ },
+ "anchor": [
+  52.0,
+  75
+ ],
+ "change": "he has just finished a fast downward slash toward the left: his forward arm (the arm on the viewer's left) is stretched forward and down toward the lower left, so that his fist is at the height of his belt, about eight pixels in front of it, and the sabre points DOWN and forward toward the lower left in the empty space in front of his knee, not covering his leg, its tip a little higher than the soles of his boots; his upper body leans forward a little toward the left; the place in front of his chest where the sabre was held before is now empty background; the sabre keeps exactly its size, curve and design: one short broad curved single-edged sabre with a dark steel blade, a pale steel edge, a thin dark-red line along the middle of the blade and a small spiked dark-iron crossguard, exactly as long as it is now (about twenty-six pixels from the crossguard to the tip, NOT longer); nothing is left in the place where the sabre was held before; his helmet keeps exactly its shape and size, with the same two horns, the same closed visor and the same small red eye, and no part of it opens; his legs, knee guards, boots, armour skirt, the cloth panel in front and the torn cape stay exactly as they are now, in exactly the same place; his rear arm (on the viewer's right) with its empty gauntlet and the spiked pauldron keep their design and stay beside his body; no second sabre and no extra armour is added anywhere; he keeps facing left with the same closed horned helmet, the same visor and the same small red eye; there is no slash trail, no crescent, no glow, no light, no sparks and no smoke anywhere; his feet stay where they are; nothing else changes",
+ "masterAt": [
+  13,
+  0
+ ],
+ "lattice": {
+  "cell": 20.0,
+  "offset": [
+   -0.5,
+   -0.5
+  ],
+  "equal": 2126,
+  "cells": 2538,
+  "share": 0.8377
+ },
+ "taken": {
+  "how": "the new part outside the silhouette and what hangs together with it; and every other differing group of 10 cells or more",
+  "pictureEqual": 2136,
+  "cellsTaken": 662,
+  "newCells": 270,
+  "cellsEmptied": 227,
+  "extraGroups": [
+   {
+    "cells": 135,
+    "emptied": 3,
+    "box": [
+     57,
+     43,
+     77,
+     66
+    ]
+   }
+  ]
+ },
+ "masterCellsKept": 2146,
+ "masterCells": 2538,
+ "masterKeptShare": 0.8455,
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 2,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   0,
+   0,
+   0
+  ],
+  "specks": 1,
+  "bareCells": 1,
+  "lineCellsAdded": 1,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dark_lord-follow-take1-onkey.png",
+  "sha256": "86bda1c5c0200bf906605e85a3f0771a3509b6ce4c5f52a75f97b180180c41e1"
+ },
+ "files": {
+  "sprite": "dark_lord-follow.png",
+  "review": "dark_lord-follow-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_relaxed.py",
+  "minShare": 0.45
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dancer-fix_dance.py",
+ "kind": "pose",
+ "name": "dancer-dance-dip-back",
+ "masterAt": [
+  0,
+  -3
+ ],
+ "anchor": [
+  25.0,
+  79
+ ],
+ "size": [
+  58,
+  80
+ ],
+ "cells": 2382,
+ "madeFrom": "raise, the body three rows lower; 1 columns forward"
+}

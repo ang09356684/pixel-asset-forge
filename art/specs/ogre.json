@@ -1,0 +1,37 @@
+{
+  "name": "ogre",
+  "subject": "a big heavy ogre brute, an original monster character, standing on the ground, full body",
+  "identity": "a huge, broad, heavily muscled ogre with a thick heavy belly, a VERY BIG head set low between his shoulders, a high, almost bald, sloping forehead and long thick arms whose fists hang beside his thighs; the figure from the top of the head to the soles is only just under three heads tall; MUTED TAN, sandy-brown skin with darker brown shading; a broad ugly face with a heavy brow, a wide flat nose, a wide mouth a little OPEN in a snarl, dark inside with a small touch of red-orange, short thick ivory tusks rising from the lower jaw at both corners of the mouth, one small ROUNDED ear on the side of the head, a narrow strip of short dark brown hair on top between the horns, and one small bright RED-ORANGE eye that can be seen clearly under the brow; two SHORT thick dark-grey horns at the top of the forehead that curve upward and rise only a little above the head (about one sixth of the height of the head); one big rounded dark-iron pauldron on his REAR shoulder (on the viewer's right) with one taller pointed spike on top and two shorter spikes behind it, its pale worn rim ending in a small curl at the front, and nothing on his front shoulder; one thin dark cord that runs from the front of the pauldron down across the bare chest, with a few small brown and bone-coloured beads hanging from it at the middle of the chest; a wide iron bracer on each forearm with pale worn edges; a dark-brown leather belt with pale metal studs, one big round iron skull buckle at the front and a few small pale bones hanging from the belt on both sides of the buckle; a ragged DARK RED loincloth with torn ends, the front piece reaching a little below the knees and the rear piece a little longer, one small faint pale worn mark on the front piece; bare thick thighs, dark-grey iron-and-leather shin guards with two pale metal bands each, bare feet with big toes; the weapon is one heavy one-handed iron mace: a thick reddish-brown wooden handle and at its end ONE big round dark-iron ball with short thick pale-tipped spikes all around it, the ball without its spikes about two thirds as wide as his head; skin, leather, iron and red cloth are painted in clearly different lightness, so that the arms, the belly, the belt and the legs can be told apart",
+  "pose": "exactly the pose of the attached image: standing heavily on both feet, the feet apart and flat on the ground, the knees a little bent, the body turned three-quarters toward the left, the back a little hunched and the big head pushed a little forward to the left; his forward arm (the arm on the viewer's left) hangs down, that fist is beside his front thigh, just below the height of the belt, and grips the mace, and the mace points FORWARD and DOWN from the fist toward the lower left, about forty degrees below level, so that the spiked ball is in front of him at the height of his front knee, with a small empty gap between the ball and his front leg and its lowest spike clearly ABOVE the ground, about at the middle of his shin; the mace points partly toward the viewer, so only a short piece of the handle can be seen between the fist and the ball, exactly as short as in the attached image; the whole ball is visible and it is the part of the figure that is farthest to the LEFT; his other arm (on the viewer's right) hangs at his side with the empty hand in a loose fist beside his rear thigh; the whole figure together with the mace is a little TALLER than it is wide (about six parts wide to seven parts tall), and the highest points of the picture are the tips of the two short horns",
+  "recap": "huge tan-skinned ogre brute with a very big head, a heavy brow, an open snarling mouth with short ivory tusks, one red-orange eye, two short dark-grey horns, one spiked dark-iron pauldron on the rear shoulder, iron bracers, a skull belt buckle with small bones and a ragged dark red loincloth, holding one heavy iron mace with a round spiked ball low in front of him at the height of his front knee",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#00FF00",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/ogre-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character in exactly this pose (enlarged, so it looks blocky)",
+    "copy": "pose, the way the mace is held and how far it reaches, face, red-orange eye, open mouth, tusks, horns, ear, strip of hair, body proportions, skin colour, pauldron, chest cord with its beads, bracers, belt, skull buckle, small bones, dark red loincloth, shin guards, bare feet, the spiked ball of the mace and colours"
+  },
+  "opaque_parts": "the horns, the tusks, the spikes of the mace and of the pauldron and the torn edges of the loincloth",
+  "extra_bans": [
+    "second weapon",
+    "shield",
+    "two-handed grip, sword, blade or hammer",
+    "chain on the mace",
+    "motion trail or slash effect",
+    "dust, stones or cracks at the feet",
+    "glow, sparkles or particles, also not in the eye",
+    "blood",
+    "green, yellow-green or moss colour anywhere on the figure",
+    "third arm or extra hand",
+    "tail",
+    "cape",
+    "long hair or beard",
+    "ground, grass or base under the feet",
+    "white specks or white outline around the figure",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

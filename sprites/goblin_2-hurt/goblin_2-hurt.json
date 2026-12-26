@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/goblin_2-hurt_from_master.py",
+ "kind": "pose",
+ "name": "goblin_2-hurt",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  45.5,
+  76
+ ],
+ "size": [
+  71,
+  77
+ ],
+ "cells": 2850,
+ "madeFrom": "the master: head 6-4, chin and shoulder 3-1 to the right; eye shut, the windup's open mouth"
+}

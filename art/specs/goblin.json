@@ -1,0 +1,27 @@
+{
+  "name": "goblin",
+  "subject": "a small stocky goblin warrior, full body",
+  "identity": "stocky little goblin with a big head, short legs and olive-green skin, small glowing orange eyes under a heavy brow, a wide grin with small pointed teeth, and large pointed ears with pink insides that stick out sideways; a dented dark-iron skull cap with a short ridge of spikes along the top and rivets around the rim, worn low over the brow; one round spiked steel pauldron on the rear shoulder and a plain steel bracer on the rear forearm; a dark brown leather tunic with crossed brown leather straps over the chest and a brown belt with a big square silver buckle; a ragged grey-blue cloth flap hanging from the belt in front over a ragged brown leather kilt; bare green knees; brown leather boots wrapped with straps, with pale claw-like toenails showing at the front; he holds one short curved single-edged blade (a crude goblin scimitar of dull grey steel with a rust-brown edge, a small iron crossguard and a brown wrapped grip) in his forward hand",
+  "pose": "ready stance: crouched a little with knees bent and feet apart, flat on the ground, the curved blade held low in front of him in the forward hand with its tip pointing forward and slightly up, the rear hand clenched in a fist beside the hip",
+  "recap": "small stocky goblin warrior with olive-green skin, big pointed ears, a spiked dark-iron skull cap, a spiked steel shoulder pauldron, a brown leather tunic with crossed straps and a short curved rusty scimitar",
+  "facing": "left",
+  "class": "mob",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "he",
+  "identity_ref": {
+    "path": "../refs/goblin-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks soft and blocky)",
+    "copy": "face, ears, helmet, body proportions, costume, colours, shoulder pauldron and the curved blade design"
+  },
+  "opaque_parts": "ears, helmet spikes, pauldron spikes and the blade",
+  "extra_bans": [
+    "shield",
+    "second blade",
+    "no blood",
+    "no motion trail or slash effect",
+    "no magic glow, sparkles or particles",
+    "no pixelation, no blocky pixels, no blur"
+  ]
+}

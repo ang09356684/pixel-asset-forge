@@ -1,0 +1,186 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "dragoon-coil",
+ "size": [
+  97,
+  77
+ ],
+ "cells": 3115,
+ "colours": 62,
+ "palette": [
+  "#1e130f",
+  "#311c17",
+  "#38282e",
+  "#3e343d",
+  "#461b25",
+  "#4a4044",
+  "#4d1e29",
+  "#54202c",
+  "#545568",
+  "#5a282c",
+  "#5c5e70",
+  "#653a25",
+  "#69272f",
+  "#754232",
+  "#772535",
+  "#7d4736",
+  "#884e38",
+  "#8e543b",
+  "#8f2b3d",
+  "#9397a6",
+  "#974d3e",
+  "#985b3d",
+  "#992e41",
+  "#a5663b",
+  "#a68684",
+  "#a83444",
+  "#ac8e8b",
+  "#ae6f43",
+  "#b39478",
+  "#b97a3e",
+  "#bca29a",
+  "#c08341",
+  "#c14050",
+  "#c68050",
+  "#c84854",
+  "#cc4e58",
+  "#cc6b52",
+  "#cccdd4",
+  "#ce8b4a",
+  "#cfb9aa",
+  "#d1beb1",
+  "#d79759",
+  "#d85761",
+  "#dda25b",
+  "#de941e",
+  "#dee0e5",
+  "#e6ae5b",
+  "#e73257",
+  "#eaa582",
+  "#ee687b",
+  "#ef7882",
+  "#f0c26c",
+  "#f1c8a8",
+  "#f2b593",
+  "#f6f8fb",
+  "#f7cd78",
+  "#f7d282",
+  "#f7efda",
+  "#fbda8f",
+  "#fede78",
+  "#ffdfc0",
+  "#fff4cd"
+ ],
+ "feet": {
+  "middle": 36.5,
+  "row": 76
+ },
+ "anchor": [
+  36.5,
+  76
+ ],
+ "change": "She draws the lance BACK and gathers her strength for a charge. Her feet are apart, both flat on the ground, the front foot (on the viewer's right) about 32 squares in front of the rear foot (on the viewer's left). BOTH knees are bent, the rear knee deeply, and most of her weight rests on the REAR leg; her belt is about 9 squares closer to the ground than on the first figure and nearer to the rear foot. Her upper body is upright and TWISTED to the back: the shoulder nearer to the viewer is pulled back to the left. On the first figure only one hand holds the lance; here BOTH hands hold it, and no hand is empty: two fists in BROWN leather gloves, each clearly seen as one brown patch about 5 squares wide on the red shaft. The rear arm is pulled far back, its elbow behind her back, and its fist closes around the shaft behind her rear hip, lower than her belt; the front arm lies bent across her belly, and its fist closes around the shaft in front of her breastplate, about 26 squares in front of the rear fist. The lance is one straight slanting line in FRONT of her body, about 28 degrees, that RISES to the right: the small golden cap is at the far left behind her, about 22 squares above the ground, the shaft rises past her hip and her breastplate, and the golden guard and the whole silver blade are up in front of her on the right, the tip about as high as her chin and about 30 squares in front of her front foot. Her head is upright, her chin is a little pulled in, and she looks to the right past the shaft; neither the shaft nor a hand covers her face",
+ "masterAt": [
+  8,
+  -5
+ ],
+ "lattice": {
+  "cell": 13.0,
+  "offset": [
+   -0.0,
+   -0.0
+  ],
+  "equal": 2726,
+  "cells": 2726,
+  "share": 1.0
+ },
+ "ownLattice": {
+  "shift": [
+   0.0,
+   0.0
+  ],
+  "flat": 14716,
+  "flatUnshifted": 14716,
+  "cells": 14720
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 78
+  },
+  "measured": {
+   "lift": 1.0,
+   "top": 78.0
+  },
+  "x": 0.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 28.5,
+   "pose": 37.0
+  },
+  "front": 60.5,
+  "back": 36.5,
+  "topCell": 78,
+  "lowestCell": 1
+ },
+ "head": {
+  "box": "12,0,40,21",
+  "without": [
+   "12,11,20,21"
+  ],
+  "likeness": 0.951,
+  "turnForward": 0.0,
+  "at": [
+   10,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 0
+ },
+ "newColours": 8,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 5,
+  "bareCells": 38,
+  "lineCellsAdded": 41,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/dragoon-coil-take1-onkey.png",
+  "sha256": "09714be8441f086e7c47854b17d50a9c3039028eea5cf569b99b69ff610d000a"
+ },
+ "files": {
+  "sprite": "dragoon-coil.png",
+  "review": "dragoon-coil-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

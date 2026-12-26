@@ -1,0 +1,232 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "ballista_engineer",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a sturdy young siege engineer with short wild ash-grey hair and brass goggles on his forehead, a brown leather vest, rolled-up cream-white sleeves, a long light-tan coat skirt with a gold edge and a small steel pack, holding one heavy hand-held crossbow with a strong curved steel bow",
+ "key": "green",
+ "promptLog": "requests/ballista_engineer-index-pending.json",
+ "design": {
+  "spec": "art/specs/ballista_engineer.json",
+  "ref": "art/refs/ballista_engineer-rest-narrow.png",
+  "take": 1
+ },
+ "master": {
+  "design": "art/master/ballista_engineer-heavy",
+  "take": 2,
+  "request": "art/pixel/ballista_engineer-ask-h83-r2",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/alchemist/alchemist.png",
+  "words": {
+   "size": "the framing of the FIRST image is kept: nothing is zoomed in, cropped or moved to the middle, the first figure stays small in the lower LEFT corner, two squares from the left edge, and the upper third of the picture stays completely empty; counted in squares, the whole second figure is {rows} squares tall from the top of the hair to the soles and about {columns} squares wide, and his head from the top of the hair to the chin is about 23 squares tall",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible below the fringe, and each eye is at least TWO squares tall: a dark brown pupil two squares tall with one square of eye white beside it, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; the goggles stay on his forehead, clearly above the eyes; no lock of hair and no part of the outline crosses a pupil.",
+   "more": "The hair has the ash grey of the SECOND image and is never black: exactly three clearly different greys. EACH glass of the goggles is one pale light-blue patch at least THREE squares wide inside a gold ring. EACH rolled-up sleeve is one cream-white patch at least FOUR squares wide, the tan coat skirt is clearly lighter than the vest and the trousers, and the blue panel is one solid blue stripe THREE squares wide. The belt buckle is ONE round ring in a very pale gold, at least FOUR squares wide. The pack is one simple box in two greys with a gold frame. The crossbow is a HEAVY one and reads as ONE clear shape at once: the stock is SIX squares thick, brown with one gold line along its top and its bottom; the two arms of the steel bow are one unbroken curve at least THREE squares thick, light grey with a lighter line along it and a dark outline on both sides, one arm above and one below the stock, against the empty background; the bow string is one unbroken, light cream line ONE square wide from the tip of each arm to the stock; the head of the bolt is one solid pale steel triangle at least FIVE squares wide at its base, half light and half medium grey, with a dark outline. There is no foot loop and no other thin wire at the front of the crossbow."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "steel",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--set-root",
+   "$WS/sets/ballista_engineer-px",
+   "--master",
+   "$WS/sprites/ballista_engineer/ballista_engineer.png"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same fair face with the same two open brown eyes, the same short wild ash-grey hair, the same brass goggles with light-blue glasses on his forehead",
+  "weapon": {
+   "noun": "crossbow",
+   "design": "a thick, straight, brass-framed brown stock, one strong curved steel bow across its front end with one arm above and one arm below the stock, and one huge bolt with a broad pointed steel head in its groove",
+   "lengthCells": 34,
+   "lengthFrom": "the rear end of its stock",
+   "heldIn": "his forward hand (the hand on the viewer's right)"
+  },
+  "keep": [
+   "the pack on his back, the coat skirt below the belt, the belt, the blue panel, the trousers and both boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second weapon, no second bolt, no third arm and no extra ornament is added anywhere",
+  "noEffects": "there is no muzzle flash, no smoke, no steam, no glow, no light, no laser, no aiming line, no sparks, no motion lines and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    41,
+    38
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "舉槍：抬到腰前（來回共用）",
+   "room": "8,8,18,3",
+   "motion": "he begins to lift the heavy crossbow: he has brought it up in front of his belt with BOTH hands and holds it LEVEL: his rear hand (the hand on the viewer's left) is closed around the rear end of the stock close in front of his belly, its elbow close to his ribs; his forward hand (the hand on the viewer's right) carries the stock from below just behind the steel bow; the crossbow runs straight and horizontally to the RIGHT at the height of his belt, and the point of its bolt is about thirty-four pixels to the right of the middle between his feet; nothing covers his face; the place in front of his thigh where the crossbow was before now shows the coat, the trousers or empty background; his head, face, eyes, hair and goggles stay exactly as they are now, in exactly the same place"
+  },
+  "aim": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    40,
+    32
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "瞄準停住＝cast_start（弓臂的光和弦由特效畫）",
+   "room": "8,8,22,3",
+   "motion": "he aims the heavy crossbow at an enemy at the right: the crossbow is exactly LEVEL and points to the RIGHT at the height of the middle of his chest, clearly BELOW his chin; his rear hand (the hand on the viewer's left) is closed around the rear end of the stock and presses it against his ribs, the rear end of the stock and this hand are about six pixels to the right of the middle between his feet, its elbow is bent and NOT further to the left than the pack on his back; his forward hand (the hand on the viewer's right) carries the stock from below just behind the steel bow, about twenty-six pixels to the right of the middle between his feet, that arm is a little bent and is NOT longer than now; the steel bow stands upright across the front end of the stock and is seen from the side as one smooth curve: its middle bulges to the RIGHT, its two arms are equally long and sweep back to the left, one ends about twelve pixels above the middle of the stock and the other about twelve pixels below it, the bow keeps the size it has now; NO string is drawn between the two ends; the upper arm of the bow stands in the empty space to the RIGHT of his face and does not reach higher than his chin; the point of the bolt is about thirty-eight pixels to the right of the middle between his feet and NOT further; the crossbow is as long as now, not longer; neither the crossbow nor a hand touches or covers his face: his chin, his mouth and both eyes are completely free; the place in front of his thigh where the crossbow was before now shows the coat, the trousers or empty background; his head, face, eyes, hair and goggles stay exactly as they are now, in exactly the same place"
+  },
+  "fire": {
+   "emitter": [
+    39,
+    32
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "開火＝hit（後座由遊戲往後推）"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,10,24,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "aim",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "fire",
+     "ms": 240,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 60
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

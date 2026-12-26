@@ -1,0 +1,25 @@
+{
+  "name": "spellblade",
+  "subject": "a young spellblade knight woman, full body",
+  "identity": "long golden-blond hair tied in a high ponytail with loose bangs and side locks, a calm determined face with blue eyes; ornate plate armour in deep blue and silver with gold trim: breastplate, layered pauldrons, gauntlets, tassets and greaves; a long deep-blue cape that splits into two tails with gold edging; a white and gold tabard between the tassets; armoured boots with gold toe caps; she holds a slender straight longsword with a gold crossguard in her rear hand",
+  "pose": "relaxed ready stance: standing upright, feet shoulder-width apart and flat on the ground, the sword held low at her side in the rear hand with the blade pointing down and back, the forward arm relaxed and slightly bent",
+  "recap": "young spellblade knight woman with a golden-blond high ponytail, deep-blue and silver plate armour with gold trim, a long blue cape and a slender longsword",
+  "facing": "right",
+  "class": "hero",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": "a 2D fantasy battle game",
+  "pronoun": "she",
+  "identity_ref": {
+    "path": "../refs/spellblade-rest-ref.png",
+    "what": "a small low-resolution game sprite of this exact character (enlarged, so it looks blocky and has stray white specks)",
+    "copy": "face, hairstyle, body proportions, armour, cape, colours and the sword design"
+  },
+  "opaque_parts": "hair, cape, armour and sword",
+  "extra_bans": [
+    "no magic circle",
+    "no magic glow, sparkles or particles",
+    "no pixelation, no blocky pixels, no blur",
+    "no white specks around the figure"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/shaman-fix_poses.py",
+ "kind": "pose",
+ "name": "shaman-hurt-light",
+ "masterAt": [
+  0,
+  0
+ ],
+ "anchor": [
+  35.0,
+  76
+ ],
+ "size": [
+  58,
+  76
+ ],
+ "cells": 2371,
+ "handFix": {
+  "script": "requests/shaman-fix_poses.py",
+  "what": "made from the master: sheared to the right (horns 3, head 2, chest 1), eye narrowed"
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "bard",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "promptLog": "requests/bard-redo-index-pending.json",
+ "subject": "a young travelling bard with long chestnut-brown hair, a green cap with one cream feather, a short green cape, a cream shirt and a dark-green tunic, holding a big wooden lute with both hands",
+ "design": {
+  "spec": "art/specs/bard.json",
+  "ref": "art/refs/bard-style-ref.png",
+  "take": 1,
+  "still": "art/inbox/bard-take1.png"
+ },
+ "master": {
+  "height": 83,
+  "beside": "sprites/priestess/priestess.png",
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same fair face with the same large dark-brown eyes, the same long chestnut-brown hair and the same green cap with its one cream feather",
+  "weapon": {
+   "noun": "lute",
+   "design": "one big wooden lute with a round honey-coloured body, one round dark sound hole, one straight thick dark-brown neck at least three pixels wide and one chunky head wider than the neck; its flat front always faces the viewer, exactly as large as now, and no separate strings are drawn",
+   "lengthCells": 48,
+   "lengthFrom": "the lower end of its round body",
+   "heldIn": "her forward hand (the hand on the viewer's right), which grips its neck",
+   "stillClause": "the lute does not move at all: it stays in front of her belly in exactly the same place and at exactly the same angle as now, its neck pointing up to the right, held by her forward hand (the hand on the viewer's right) at the same point of the neck as now"
+  },
+  "keep": [
+   "the cape, the belt, the tunic, the trousers and the boots keep their design, their size and their colours"
+  ],
+  "noAdded": "no second instrument, no staff, no plectrum, no third arm, no strap, no ribbons and no extra jewellery is added anywhere",
+  "noEffects": "there is no magic circle, no glow, no light, no musical note, no sound wave, no flame, no smoke, no orb and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "施法：撥弦的手舉起",
+   "room": "10,8,10,3",
+   "motion": "she gathers herself for a strong chord: her rear arm (the arm on the viewer's left) bends sharply at the elbow and lifts its hand up and away from the strings, so that this hand, open with slightly curved fingers, is in front of her rear shoulder at the height of her collar, a little to the LEFT of her hair, with the cream sleeve hanging from the raised forearm; the front of the lute with its sound hole is now completely free, with no hand on it; her forward arm and the hand on the neck of the lute stay exactly as they are now; her head, face, eyes, hair and cap stay exactly as they are now, in exactly the same place",
+   "take": 1
+  },
+  "cast": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：琴往前推出＝hit",
+   "room": "8,8,18,3",
+   "emitter": [
+    58,
+    20
+   ],
+   "motion": "she pushes the whole lute forward toward the right and holds it there: the lute moves as ONE rigid piece: its round body, its neck, its head and both hands on it all move by the same distance, six pixels further to the RIGHT and three pixels higher than now, at exactly the same angle as now. The round body moves too, it does not stay behind: its left edge is now straight below her left eye (the eye on the viewer's left), the tunic, the belt and the skirt that it covered at the left are uncovered and drawn, and its right edge now reaches past her waist into the space in front of her. The neck between the round body and her hand is exactly as short as now, it is not stretched; her forward arm (the arm on the viewer's right) is almost straight and its hand grips the neck at the same point as now; her rear arm (the arm on the viewer's left) reaches forward across her body and its hand lies flat on the strings beside the sound hole, at the same point of the lute as now; her head, face, eyes, hair and cap stay exactly as they are now, in exactly the same place",
+   "round": 2,
+   "take": 1
+  },
+  "release": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：手往下刷弦、停住＝cast_start（來回共用）",
+   "room": "8,8,20,3",
+   "emitter": [
+    55,
+    23
+   ],
+   "motion": "she strikes the strings and sends the sound toward the right: the lute moves as ONE rigid piece: its round body, its neck, its head and both hands on it all move by the same distance, twelve pixels further to the RIGHT and three pixels higher than now, at exactly the same angle as now. The round body moves too, it does not stay behind: its left edge is now straight below her left eye (the eye on the viewer's left), the tunic, the belt and the skirt that it covered at the left are uncovered and drawn, and its right edge now reaches past her waist into the space in front of her. The neck between the round body and her hand is exactly as short as now, it is not stretched; her forward arm (the arm on the viewer's right) is straight and its hand grips the neck at the same point as now; her rear arm (the arm on the viewer's left) reaches forward and its hand has just swept DOWN across the strings and is now below the sound hole at the lower edge of the round body, its fingers spread; her upper body leans forward into the stroke: her shoulders and her head with the cap, the feather and the hair move about two pixels to the RIGHT, without any other change to them",
+   "take": 1
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "eyes": "23,14:24,14:25,14:29,14:30,14:23,16:24,16:25,16:29,16:30,16",
+   "lid": "#fcdaad"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "release",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "cast",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "release",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "nature",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ }
+}

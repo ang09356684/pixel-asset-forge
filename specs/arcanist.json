@@ -1,0 +1,218 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "arcanist",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a slim young arcane scholar with ash-brown hair, round glasses and a flat square dark ink-blue academic cap with a golden tassel, a long ink blue-grey coat with broad gold edges and cream-white lapels, holding one big open book in his rear hand",
+ "key": "green",
+ "promptLog": "requests/arcanist-index-pending.json",
+ "design": {
+  "take": 1,
+  "spec": "art/specs/arcanist.json",
+  "ref": "art/refs/arcanist-rest-ref.png"
+ },
+ "master": {
+  "take": 1,
+  "request": "art/pixel/arcanist-ask-h83",
+  "height": 83,
+  "rulerColors": 32,
+  "line": "#1e130f",
+  "beside": "sprites/scholar/scholar.png",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the upper corner of the cap to the soles and about {columns} squares wide, and his head from the top of the cap to the chin is about 27 squares tall",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible through the clear lenses of the glasses, and each eye is at least TWO squares tall: a dark brown pupil two squares tall with one square of eye white beside it, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; the frame of the glasses is ONE square wide and dark brown, it runs AROUND the eyes and never across a pupil, and the lenses are clear; no lock of hair and no part of the outline crosses a pupil.",
+   "more": "The hair has the ash brown of the SECOND image: exactly three clearly different browns, a very dark brown in the gaps between the locks, an ash brown on the locks and a light rosy brown as a band of sheen across the fringe, so that the single locks can be told apart. The cap is ink BLUE in three clear steps and never black: its flat upper face is the lightest one, so that the square shape can be seen at once. The cord is TWO squares wide and the tassel is one solid golden shape at least THREE squares wide. The coat is ink blue-grey in three clear steps, and its gold edge is one unbroken line. EACH lapel and EACH stripe on the trousers is one cream-white patch at least THREE squares wide. The belt buckle is ONE round ring in a very pale gold, at least FOUR squares wide and clearly lighter than the belt around it. The book is one clear shape: a dark brown cover, and above it the cream-white pages as one unbroken light band at least THREE squares high, without any writing; one dark line, one square wide, separates it from the coat. Three things of the SECOND image are left out: there is only ONE cord with ONE tassel on the cap, no second short tassel; the hem and the tails of the coat are plain, with nothing on them but their gold edge, no crescents and no other signs; and no strap hangs down from the front of the belt."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "holy",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--set-root",
+   "$WS/sets/arcanist-px",
+   "--master",
+   "$WS/sprites/arcanist/arcanist.png"
+  ]
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same fair face with the same two open brown eyes behind the same round clear glasses, the same tousled ash-brown hair, the same square academic cap with its golden cord and tassel",
+  "weapon": {
+   "noun": "open book",
+   "design": "one big, thick, open book with a dark brown leather cover with gold corners and plain cream-white pages without any writing",
+   "lengthCells": 20,
+   "lengthFrom": "its left corner, straight across both pages,",
+   "heldIn": "his rear hand (the hand on the viewer's left)"
+  },
+  "keep": [
+   "the cap, its golden cord and its tassel stay exactly as they are now, in exactly the same place",
+   "the coat below the belt, the belt, the pouch, the trousers and both boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second book, no loose page, no staff, no pen, no third arm and no extra ornament is added anywhere",
+  "noEffects": "there are no flying pages, no letters, no runes, no magic circle, no glow, no light, no orb, no sparkles and no particles anywhere"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "施法：抬手（來回共用）"
+  },
+  "cast": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    54,
+    30
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：前手托起、掌心朝上，書移到肚子前＝cast_start（書頁和金色符號由特效畫）",
+   "room": "10,8,14,3",
+   "motion": "he begins to cast from his book: his forward arm (the arm on the viewer's right) is raised in front of him to the right, the elbow a little bent and in front of his body, about seventeen pixels to the right of the middle between his feet and a little lower than the hand; its open EMPTY hand lies flat with the palm turned UP to the sky and the slender fingers together and pointing to the right, nothing lies on it and nothing is above it; the hand is a little below the height of his chin, at the height of his collar, and the palm is about twenty-six pixels to the right of the middle between his feet; the space above the hand and between the hand and his face is wide and completely empty; his rear hand (the hand on the viewer's left) has lowered the open book to the middle of his body: he holds it from below close in front of his belly, just above the belt, open to the top and to the right, so that its two cream-white pages are clearly seen; the book stays completely below his chest and covers neither his face nor his collar; the place in front of his rear shoulder where the book was before now shows the coat and the sleeve; his head, face, glasses, eyes, hair and cap stay exactly as they are now, in exactly the same place"
+  },
+  "release": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    57,
+    28
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：前手往前推直＝hit",
+   "room": "10,8,20,3",
+   "motion": "he sends his spell forward: his forward arm (the arm on the viewer's right) is stretched out completely STRAIGHT in front of him to the right at the height of his chest, the arm is NOT longer than now: the palm of its open EMPTY hand is about twenty-eight pixels to the right of the middle between his feet and the tips of its fingers about thirty-three; the palm is turned to the right and the slender fingers are spread; the wide sleeve hangs down from this arm; his rear hand (the hand on the viewer's left) has lowered the open book to the middle of his body: he holds it from below close in front of his belly, just above the belt, open to the top and to the right, so that its two cream-white pages are clearly seen; the book stays completely below his chest and covers neither his face nor his collar; the place in front of his rear shoulder where the book was before now shows the coat and the sleeve; his head, face, glasses, eyes, hair and cap stay exactly as they are now, in exactly the same place"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "10,10,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 220,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}

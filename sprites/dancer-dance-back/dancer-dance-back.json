@@ -1,0 +1,20 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "requests/dancer-fix_dance.py",
+ "kind": "pose",
+ "name": "dancer-dance-back",
+ "masterAt": [
+  -5,
+  -3
+ ],
+ "anchor": [
+  20.0,
+  79
+ ],
+ "size": [
+  64,
+  80
+ ],
+ "cells": 2450,
+ "madeFrom": "back, take 1, the stretched sleeve 2 columns shorter; 9 columns forward"
+}

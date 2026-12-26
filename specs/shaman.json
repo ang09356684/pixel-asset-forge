@@ -1,0 +1,185 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "shaman",
+ "side": "enemy",
+ "facing": "left",
+ "type": "cast",
+ "walks": false,
+ "subject": "a muscular tribal shaman with a horned beast skull mask and a fur mantle, holding a wooden staff with a teal gemstone",
+ "design": {
+  "spec": "art/specs/shaman.json",
+  "ref": "art/refs/shaman-rest-ref.png",
+  "take": 1,
+  "still": "art/inbox/shaman-take1-short.png"
+ },
+ "master": {
+  "height": 76,
+  "beside": "sprites/fire_mage/fire_mage.png",
+  "take": 1
+ },
+ "prompt": {
+  "pronoun": "he",
+  "identity": "the same ivory beast skull mask with the same small teal eyes, the same two curved horns and the same dark teal mane",
+  "weapon": {
+   "noun": "staff",
+   "design": "one plain straight brown wooden shaft with a small fork at its top that holds one round teal gemstone, and three short feathers just below it, all one piece",
+   "lengthCells": 49,
+   "lengthFrom": "its lower end",
+   "heldIn": "his forward hand (the hand on the viewer's left)"
+  },
+  "keep": [
+   "the horns, the fur mantle and the bone necklace keep exactly their shape and size",
+   "his legs, his loincloth and his boots stay exactly as they are now, in exactly the same place"
+  ],
+  "noAdded": "no second staff, no cord, no chain, no shield, no cape, no third arm and no extra armour is added anywhere",
+  "noEffects": "there is no magic circle, no glow, no light, no flame, no smoke, no orb and no particles anywhere, also not on the gemstone, the eyes, the body paint or his hands"
+ },
+ "poses": {
+  "raise": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：舉起木杖（來回共用）",
+   "room": "12,16,12,3",
+   "motion": "he raises his staff high for a spell: his forward arm (the arm on the viewer's left, the one that holds the staff) bends at the elbow and lifts the staff straight up in front of him, so that his fist is at the height of his chin; he holds the staff at the same point as now and it stands almost UPRIGHT, its top tilted only a little back toward him, so that the gemstone is clearly HIGHER than the tips of the horns; the staff does not touch the mask or the horns; the whole staff is visible; his head, the skull mask, the horns, the mane and the fur mantle stay exactly as they are now, in exactly the same place; his rear arm stays as it is",
+   "take": 1,
+   "given": true
+  },
+  "cast": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：伸出木杖停住＝cast_start",
+   "room": "16,16,12,3",
+   "motion": "he casts a spell toward the left and holds the staff out in front of him: his forward arm (the arm on the viewer's left, the one that holds the staff) is stretched out toward the left edge at the height of his shoulder; he holds the staff at the same point as now and it leans FORWARD to the left by about twelve degrees from upright, so that the gemstone is further to the left than his fist and at the height of the base of his horns; the whole staff is visible; his head, the skull mask, the horns, the mane and the fur mantle stay exactly as they are now, in exactly the same place; his rear arm stays as it is",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    5,
+    6
+   ]
+  },
+  "release": {
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：推出＝hit",
+   "room": "20,16,12,3",
+   "motion": "he hurls a spell toward the left with a sharp thrust of the staff: his forward arm (the arm on the viewer's left, the one that holds the staff) is stretched out toward the left edge at the height of his chest; he holds the staff at the same point as now and it is tipped FORWARD, about forty degrees from upright, so that the gemstone points at an enemy on the left and is the foremost point of the whole picture, at the height of his mask, and the lower end of the staff points back down in front of his thigh; the whole staff is visible; his upper body leans a little forward into the thrust: his shoulders and his head, together with the horns, the mane and the fur mantle, move about two pixels to the LEFT",
+   "take": 1,
+   "given": true,
+   "emitter": [
+    5,
+    15
+   ]
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：輕（母圖改，不送圖片）",
+   "given": true
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "label": "受傷：重（母圖改，不送圖片）",
+   "given": true
+  }
+ },
+ "actions": {
+  "idle": {
+   "kind": "program",
+   "loop": "cycle",
+   "sequence": "b,d,b,bk,b,d",
+   "ms": [
+    700,
+    650,
+    380,
+    120,
+    200,
+    650
+   ],
+   "eyes": "32,13:33,13",
+   "lid": "#1e1816"
+  },
+  "attack": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "34,18,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "raise",
+     "ms": 160
+    },
+    {
+     "pose": "cast",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 160,
+     "event": "hit"
+    },
+    {
+     "pose": "raise",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ],
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "hurt": {
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "34,18,22,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "nature",
+  "extraArgs": [
+   "--rare-max",
+   "0"
+  ]
+ }
+}

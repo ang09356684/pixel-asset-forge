@@ -1,0 +1,170 @@
+{
+ "schema": "generate2dsprite.pixel_look.v2",
+ "tool": "pixel_look",
+ "kind": "pose",
+ "name": "martial_artist-hook",
+ "size": [
+  55,
+  81
+ ],
+ "cells": 2367,
+ "colours": 44,
+ "palette": [
+  "#174044",
+  "#182727",
+  "#1e130f",
+  "#1f6c6c",
+  "#227d76",
+  "#235a5f",
+  "#244a51",
+  "#245057",
+  "#24857b",
+  "#3f231d",
+  "#512e20",
+  "#5d3721",
+  "#673d23",
+  "#78452b",
+  "#80492c",
+  "#805c3c",
+  "#8b653d",
+  "#8f7356",
+  "#90693f",
+  "#967b5e",
+  "#985a36",
+  "#9a6f40",
+  "#9d8266",
+  "#a95c3f",
+  "#b88f56",
+  "#b97c2a",
+  "#bb945c",
+  "#bba484",
+  "#bc7548",
+  "#c6882c",
+  "#cab694",
+  "#cf7a16",
+  "#d4972f",
+  "#d68560",
+  "#da8e68",
+  "#ddba86",
+  "#dea434",
+  "#dfe6ef",
+  "#e7a074",
+  "#eebc43",
+  "#f4c751",
+  "#f8efd3",
+  "#fed09b",
+  "#fffdf8"
+ ],
+ "feet": {
+  "middle": 25.5,
+  "row": 80
+ },
+ "anchor": [
+  6.5,
+  81
+ ],
+ "change": "He turns his WHOLE body into a HOOK PUNCH with his REAR arm (the arm whose fist is at the waist on the first figure). The front foot (on the viewer's right) is flat on the ground, the front knee is a little bent and carries his weight. The rear foot (on the viewer's left) has been drawn in, about 22 squares behind the front foot: it stands only on its toes, the heel is lifted HIGH, and the bent rear knee points to the right. His hips are about 3 squares lower than on the first figure. His hips and shoulders have turned round: the shoulder of the rear arm has come to the FRONT and points to the right, his chest is turned away from the viewer, and a part of his back in the teal-green jacket is seen. His upper body is upright and leans back to the left only a little, about 6 degrees. The rear arm swings round in FRONT of his chest: the elbow is lifted to the height of the shoulder and a little bent, and the forearm points to the right and rises a little. Its hand is a closed FIST at the height of his chin but far in front of his face, and it is the part of the figure that is farthest to the RIGHT, about 8 squares in front of the toes of his front foot. The other arm is pulled back to the left: its elbow is bent and its fist is at his waist, on the left side of his body. His head is upright and he looks to the right; the punching arm stays lower than his mouth and nothing covers his face",
+ "masterAt": [
+  -18,
+  -2
+ ],
+ "lattice": {
+  "cell": 12.975,
+  "offset": [
+   0.19,
+   1.94
+  ],
+  "equal": 2350,
+  "cells": 2352,
+  "share": 0.9991
+ },
+ "ownLattice": {
+  "shift": [
+   3.5,
+   0.0
+  ],
+  "flat": 17530,
+  "flatUnshifted": 16742,
+  "cells": 17536
+ },
+ "stand": {
+  "asked": {
+   "lift": 0,
+   "top": 80
+  },
+  "measured": {
+   "lift": 0.0,
+   "top": 81.0
+  },
+  "x": 19.0,
+  "movedByHand": 0,
+  "feetMiddle": {
+   "stance": 24.5,
+   "pose": 25.5
+  },
+  "front": 48.5,
+  "back": 6.5,
+  "topCell": 81,
+  "lowestCell": 0
+ },
+ "head": {
+  "box": "13,0,36,24",
+  "without": [
+   "13,13,16,24",
+   "13,22,20,24",
+   "28,24,36,24"
+  ],
+  "likeness": 0.758,
+  "turnForward": 0.0,
+  "at": [
+   7,
+   0
+  ],
+  "byHand": false,
+  "clearedAround": 8
+ },
+ "newColours": 3,
+ "edge": {
+  "keyMixed": {
+   "removed": 0,
+   "darkened": 0
+  },
+  "keyTinted": 0,
+  "keyNear": 0,
+  "keyHoles": 0,
+  "keyInked": 0,
+  "keySpill": {
+   "removed": 0,
+   "recoloured": 0
+  },
+  "islandCells": 0
+ },
+ "outline": {
+  "line": [
+   30,
+   19,
+   15
+  ],
+  "specks": 6,
+  "bareCells": 10,
+  "lineCellsAdded": 13,
+  "closed": true,
+  "offset": [
+   0,
+   0
+  ],
+  "mode": "rule"
+ },
+ "source": {
+  "image": "art/inbox/martial_artist-hook-take1-onkey.png",
+  "sha256": "f34eaafa6fb068993d9ac8f73e2b1c6fb5430d437cb368ceb9595c05fdea8444"
+ },
+ "files": {
+  "sprite": "martial_artist-hook.png",
+  "review": "martial_artist-hook-review.png"
+ },
+ "reader": {
+  "tool": "tools/pose_beside.py",
+  "tolerance": 2
+ }
+}

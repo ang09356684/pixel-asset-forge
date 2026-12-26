@@ -1,0 +1,228 @@
+{
+ "schema": "forge.character.v1",
+ "slug": "huntress",
+ "side": "player",
+ "facing": "right",
+ "type": "cast",
+ "walks": false,
+ "subject": "a slim young huntress with a long honey-blond ponytail, a big white and orange-brown feather in a bunch of green leaves on her hair, cream-white sleeves and breeches, a green bodice, leaf-shaped skirt and long cloak, holding one slender dark-wood bow with golden curled tips and green leaves",
+ "key": "magenta",
+ "promptLog": "requests/huntress-index-pending.json",
+ "design": {
+  "spec": "art/specs/huntress.json",
+  "ref": "art/refs/huntress-rest-ref.png",
+  "take": 1
+ },
+ "master": {
+  "height": 83,
+  "rulerColors": 32,
+  "beside": "sprites/archer/archer.png",
+  "take": 2,
+  "request": "art/pixel/huntress-ask-h83-r4",
+  "line": "#1e130f",
+  "words": {
+   "size": "counted in squares, the whole second figure is {rows} squares tall from the tip of the feather to the soles and about {columns} squares wide, and its head from the top of the hair to the chin is about 20 squares tall; every square is filled with ONE flat colour, and inside a square there is no finer line, no smaller dot and no gradient",
+   "face": "The face reads at this size, as pixel artists draw it: BOTH eyes are open and clearly visible below the fringe, and each eye is at least TWO squares tall: under one dark upper lash a green iris two squares tall, its upper square deep green and its lower square BRIGHT leaf green, with one square of eye white beside it, the far eye just as green as the near eye, a little larger than in the SECOND image where the size needs it, never a dot or a line smaller than one square; no lock of hair and no part of the outline crosses an iris.",
+   "more": "The hair is painted in exactly three clearly different blonds: a warm brown in the gaps between the locks, a honey blond on the locks and a light straw yellow along their upper edges, so that the single locks and the ponytail can be told apart. The bowstring is one unbroken light cream line TWO squares wide, straight from the upper tip of the bow to its lower tip. The deepest shadows inside the figure are deep green and deep brown. The green clothes are shaded in clear steps: the bright parts of the shoulder cape, the bodice, the skirt and the cloak are at least TWO steps lighter than their deep green folds, a fresh leaf green. The cream-white parts stay easy to see at this size: the collar, EACH of the two puffed sleeves and the breeches are cream-white patches at least THREE squares wide."
+  }
+ },
+ "game": {
+  "style": "cast",
+  "ramp": "nature",
+  "extraArgs": [
+   "--rare-max",
+   "0",
+   "--set-root",
+   "$WS/sets/huntress-px",
+   "--master",
+   "$WS/sprites/huntress/huntress.png"
+  ]
+ },
+ "prompt": {
+  "pronoun": "she",
+  "identity": "the same fair face with the same two open green eyes, the same honey-blond hair with its fringe and its long ponytail, and the same bunch of leaves with the big upright feather",
+  "weapon": {
+   "noun": "bow",
+   "design": "one slender recurve bow of dark brown wood with golden edges, both tips curled into a small golden hook, a few small yellow-green leaves and an emerald above and below the grip",
+   "lengthCells": 60,
+   "lengthFrom": "its lower tip",
+   "heldIn": "her forward hand (the hand on the viewer's right)"
+  },
+  "keep": [
+   "the quiver, the shoulder cape with its cream-white collar, the bodice, the belt with its pouches, the skirt, the breeches, the cloak and the boots keep their design, their size, their colours and their place"
+  ],
+  "noAdded": "no arrow on the bow, in the air or in a hand, no second bow, no third arm and no hood is added anywhere; the only arrows in the picture are the ends in the quiver",
+  "noEffects": "there is no glow, no light, no magic circle, no orb, no flying leaves, no sparkles, no motion lines and no particles anywhere"
+ },
+ "poses": {
+  "lift": {
+   "take": 1,
+   "given": true,
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：弓舉到一半（來回共用）",
+   "room": "10,8,14,3",
+   "motion": "she lifts the bow, half way up to aiming: her forward arm (the arm on the viewer's right, the one that holds the bow) is raised, a little bent at the elbow, its gloved hand around the grip about TEN pixels HIGHER and about FOUR pixels further to the RIGHT than now; the bow moves as ONE rigid piece together with the hand and stands upright, its bowstring one straight, unbroken line, as thick and as light cream as it is now, with NO dark outline along it; her rear arm (the arm on the viewer's left) is bent, its elbow pointing to the left, its hand in front of her chest with two fingers touching the bowstring; there is NO arrow; nothing covers her face; her head, face, eyes, hair and feather stay exactly as they are now, in exactly the same place"
+  },
+  "draw": {
+   "take": 1,
+   "given": true,
+   "emitter": [
+    47,
+    34
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "label": "施法：拉滿弓停住＝cast_start（弦上沒有箭，箭由特效畫）",
+   "room": "10,12,18,3",
+   "motion": "she stands with the bow FULLY DRAWN, aiming to the right, but with NO arrow. Both hands are at ONE height, level with the green brooch at her collar, well BELOW her chin: her forward arm (the arm on the viewer's right, the one that holds the bow) is stretched out STRAIGHT and level to the right, its gloved hand still closed around the grip; the bow stands exactly UPRIGHT in that hand, about twenty-seven pixels to the right of the middle between her feet, which is about SIXTEEN pixels HIGHER and about EIGHT pixels further to the RIGHT than that hand is now, its curled upper tip about as high as the tip of her feather and its lower tip at the height of her knees; her rear arm (the arm on the viewer's left) is bent in front of her upper chest, its elbow at the height of her shoulder and pointing to the left, its hand in front of the green brooch, two fingers hooked around the bowstring; those fingers are about SEVEN pixels BELOW her chin and about twenty-four pixels to the left of the hand on the bow; the bowstring runs from the upper tip straight to those fingers and from them straight to the lower tip, one sharp corner, two straight, unbroken lines, as thick and as light cream as the bowstring is now, with NO dark outline along them, and its upper half passes through the empty space to the RIGHT of her face; the space between the two hands is EMPTY: no arrow, no shaft and no line lies there; neither a hand nor an arm nor the bowstring touches or covers her face: her chin, her mouth and both eyes are completely free; her head, face, eyes, hair and feather stay exactly as they are now, in exactly the same place"
+  },
+  "release": {
+   "take": 1,
+   "emitter": [
+    47,
+    34
+   ],
+   "weapon": "moves",
+   "changed": "groups",
+   "given": true,
+   "label": "施法：弦彈直、後手張開＝hit（箭離手）"
+  },
+  "hurt-light": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：輕（母圖改，不送圖片）"
+  },
+  "hurt": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "受傷：重（母圖改，不送圖片）"
+  },
+  "idle-low": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：上半身低 1 格（母圖改）"
+  },
+  "idle-blink": {
+   "weapon": "still",
+   "changed": "groups",
+   "given": true,
+   "label": "待機：眨眼（母圖改）"
+  }
+ },
+ "actions": {
+  "idle": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "cycle",
+   "base": {
+    "room": "4,3,4,3"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 640
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    },
+    {
+     "pose": "master",
+     "ms": 420
+    },
+    {
+     "pose": "idle-blink",
+     "ms": 120
+    },
+    {
+     "pose": "master",
+     "ms": 260
+    },
+    {
+     "pose": "idle-low",
+     "ms": 600
+    }
+   ]
+  },
+  "attack": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "jumpOk": [
+    [
+     0,
+     1
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "base": {
+    "room": "10,12,18,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 60
+    },
+    {
+     "pose": "lift",
+     "ms": 160
+    },
+    {
+     "pose": "draw",
+     "ms": 380,
+     "event": "custom:cast_start"
+    },
+    {
+     "pose": "release",
+     "ms": 220,
+     "event": "hit"
+    },
+    {
+     "pose": "lift",
+     "ms": 100
+    },
+    {
+     "pose": "master",
+     "ms": 90
+    }
+   ]
+  },
+  "hurt": {
+   "closedOutline": false,
+   "kind": "compose",
+   "loop": "oneshot",
+   "base": {
+    "room": "6,10,16,4"
+   },
+   "frames": [
+    {
+     "pose": "master",
+     "ms": 40
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 70
+    },
+    {
+     "pose": "hurt",
+     "ms": 150
+    },
+    {
+     "pose": "hurt-light",
+     "ms": 80
+    },
+    {
+     "pose": "master",
+     "ms": 80
+    }
+   ]
+  }
+ }
+}
